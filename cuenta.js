@@ -22,6 +22,9 @@ const toBlob = v => !v ? null : v instanceof Blob ? v : v.buf ? new Blob([v.buf]
 const localKeys = () => tx('readonly', s => s.getAllKeys()), getP = async k => toBlob(await tx('readonly', s => s.get(k))), putP = async (k, b) => { const buf = await b.arrayBuffer(); return tx('readwrite', s => s.put({ buf, type: b.type || 'image/jpeg' }, k)); };
 const snap = () => { const o = {}; KEYS.forEach(k => { const v = localStorage.getItem(k); if (v != null) o[k] = v; }); return o; };
 /* cada dato lleva la hora de su último cambio: entre dispositivos gana el cambio más reciente, nunca se pisa con algo antiguo */
+const OWNER = 'espejo_owner', KEEP = ['espejo_lang', 'espejo_cc'];
+/* al cambiar de cuenta en el mismo dispositivo, se vacía lo local: cada cuenta solo ve lo suyo */
+async function wipeLocal() { KEYS.filter(k => !KEEP.includes(k)).forEach(k => localStorage.removeItem(k)); localStorage.removeItem('espejo_ts'); Object.keys(localStorage).filter(k => k.startsWith('espejo_sync_')).forEach(k => localStorage.removeItem(k)); try { await tx('readwrite', s => s.clear()); } catch (e) {} }
 const TS = 'espejo_ts', getTs = () => { try { return JSON.parse(localStorage.getItem(TS)) || {}; } catch (e) { return {}; } };
 let user = null, busy = false, prev = null, remoteFotos = null;
 function status(m) { const e = $('#accSt'); if (e) e.textContent = m || ''; }
@@ -71,11 +74,16 @@ function render() {
     if (r.error) return status(T('err') + r.error.message);
     if (mode === 'up' && !r.data.session) status(T('conf'));
   });
-  const o = $('#accOut'); if (o) o.addEventListener('click', async () => { await sync(); await sb.auth.signOut(); });
+  const o = $('#accOut'); if (o) o.addEventListener('click', async () => { status(T('wait')); await sync(); await wipeLocal(); localStorage.removeItem(OWNER); await sb.auth.signOut(); location.reload(); });
 }
 sb.auth.onAuthStateChange((ev, session) => {
   const was = user && user.id; user = session ? session.user : null; render();
-  if (user && was !== user.id) setTimeout(sync, 0);
+  if (user && was !== user.id) setTimeout(async () => {
+    const owner = localStorage.getItem(OWNER);
+    if (owner && owner !== user.id) { await wipeLocal(); localStorage.setItem(OWNER, user.id); prev = snap(); await sync(); location.reload(); return; }
+    if (!owner) localStorage.setItem(OWNER, user.id); /* lo que había sin cuenta pasa a esta cuenta */
+    await sync();
+  }, 0);
 });
 document.addEventListener('click', e => { if (e.target.closest('[data-lang]')) setTimeout(render, 50); });
 prev = snap();
