@@ -65,7 +65,7 @@
 
 <section id="t-armario" class="wrap" hidden>
   <div class="sec-h"><h2 data-t="closet_h">Tu armario</h2><p id="closetCount"></p></div>
-  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><button type="submit" class="sm" data-t="add">Añadir</button></form>
+  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
 </section>
