@@ -141,3 +141,8 @@ footer p{margin:4px 0}
 .qnav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
 .qnav button[disabled]{opacity:.4}
 @media(max-width:500px){.qopts{grid-template-columns:1fr}}
+
+.tipday{background:#efe9df;border-left:3px solid var(--acc);padding:10px 12px;font-size:14px;line-height:1.5;margin:10px 0}
+.guide{margin-bottom:18px}.guide summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:22px;list-style-position:outside}
+.guide ol{margin:12px 0 4px 20px;padding:0;line-height:1.55;font-size:15px}.guide li{margin-bottom:6px}
+.ccard .ph.cut{background:#fff}.ccard .ph.cut img{object-fit:contain!important;padding:8%}

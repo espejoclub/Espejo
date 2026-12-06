@@ -50,9 +50,10 @@
     <div><div class="shot" id="shot"><label class="btn" for="selfie">Hacer o subir la foto</label></div><input id="selfie" type="file" accept="image/*" hidden></div>
     <div class="today">
       <h3 data-t="wearing">¿Qué llevas hoy?</h3>
-      <p class="small" data-t="wearing_p">Toca las prendas que llevas. Si alguna es nueva, añádela abajo y se guarda en tu armario.</p>
+      <p class="small" data-t="wearing_p">Toca las prendas que llevas. Si alguna es nueva, añádela abajo con su foto y se guarda en tu armario.</p>
+      <p class="tipday" data-t="tip_day">Truco: sube cada prenda justo antes de ponértela, extendida sobre la cama o colgada en una pared lisa. Así se ve perfecta en tu armario.</p>
       <div class="pick" id="pick"></div>
-      <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
+      <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
       <button type="button" id="saveDay" style="margin-top:14px" data-t="save_day">Guardar el día</button>
       <p class="status" id="daySt"></p>
     </div>
@@ -65,6 +66,17 @@
 
 <section id="t-armario" class="wrap" hidden>
   <div class="sec-h"><h2 data-t="closet_h">Tu armario</h2><p id="closetCount"></p></div>
+  <details class="panel guide" id="guia"><summary data-t="g_h">Cómo digitalizar tus prendas para que queden perfectas</summary>
+    <ol>
+      <li data-t="g1">Haz una foto a la prenda: extendida sobre la cama, el suelo o colgada en una pared lisa, con buena luz y sin nada alrededor.</li>
+      <li data-t="g2">Ábrela con Google Lens (en la app de Google o en Google Fotos, botón «Lens»; en iPhone también desde la app de Google).</li>
+      <li data-t="g3">Busca entre los resultados tu misma prenda (o la más parecida) en una tienda, con la foto sobre fondo blanco.</li>
+      <li data-t="g4">Mantén pulsada esa foto y elige «Guardar en Fotos» (o haz una captura y recórtala).</li>
+      <li data-t="g5">Aquí, pulsa «Foto de la prenda» y elige esa imagen. Espejo recorta el fondo sola.</li>
+      <li data-t="g6">Si no la encuentras con Lens, sube tu propia foto: el recorte funciona mejor con fondo liso y de un color distinto al de la prenda.</li>
+    </ol>
+    <p class="tipday" data-t="g_tip">Lo más fácil: sube día a día lo que te vas poniendo. Y si te ves con ganas, hazlo por secciones: primero todos los jerséis, luego todos los pantalones, después vestidos, zapatos, bolsos…</p>
+  </details>
   <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
