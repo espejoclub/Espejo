@@ -101,3 +101,14 @@ footer p{margin:4px 0}
 .ccard .ph{aspect-ratio:3/4;display:flex;margin-bottom:8px}
 .ccard .del{align-self:flex-start;background:transparent;color:var(--mut);border:0;padding:0;min-height:32px;text-decoration:underline;text-transform:none;letter-spacing:0;font-size:13px}
 @media(max-width:800px){.mirror{grid-template-columns:1fr}.shot{max-height:70vh}.addf{grid-template-columns:1fr 1fr}.addf input{grid-column:1/-1}}
+
+/* estilos e inspiración */
+.stycard{background:#fff;border:1px solid var(--line);padding:16px 18px;margin:-6px 0 10px;font-size:14px}
+.stycard:empty{display:none}.stycard h3{font-size:24px;margin-bottom:4px}.stycard p{margin:4px 0}
+.igrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+.igrid div{aspect-ratio:3/4;position:relative;background:var(--stone);overflow:hidden}
+.igrid img{width:100%;height:100%;object-fit:cover;display:block}
+.igrid button{position:absolute;top:6px;right:6px;min-height:30px;width:30px;padding:0;background:rgba(255,255,255,.9);color:var(--ink);border:0;font-size:16px}
+.dna{margin-top:20px}.dna:empty{display:none}
+.dna .pal{display:flex;gap:6px;margin:8px 0}.dna .pal span{flex:1;height:40px}
+@media(max-width:800px){.igrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
