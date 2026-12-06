@@ -32,9 +32,9 @@ section[hidden]{display:none}
 .chips button{flex:none;min-height:38px;background:#fff;color:var(--ink);border:1px solid var(--line);letter-spacing:.06em}
 .chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 /* collage */
-.board{background:var(--stone);aspect-ratio:4/5;display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:8% 9%}
+.board{background:#fff;aspect-ratio:4/5;position:relative;overflow:hidden}
 .col{display:flex;flex-direction:column;gap:6%;justify-content:center;min-height:0}
-.pc{display:flex;min-height:0;text-decoration:none}
+.pc{position:absolute;display:flex;text-decoration:none}
 .pc img,.ph img,.th img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;display:block}
 .tile{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.3}
 .tile small{display:block;letter-spacing:0;text-transform:none;font-size:11px;opacity:.85;margin-top:4px}
