@@ -1,7 +1,7 @@
 /* Espejo · cuentas y copia en la nube (Supabase). Sin cuenta, todo sigue funcionando solo en el dispositivo. */
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const sb = createClient('https://tkehibbffgjazoegwuoz.supabase.co', 'sb_publishable_5Q6ClI-hlSY7SPGqmZj0XQ_94rPVbJf');
-const KEYS = ['espejo_gusto','espejo_nogusta','espejo_favprecio','espejo_looksfav','espejo_vistos','espejo_armario','espejo_diario','espejo_favs','espejo_insp','espejo_paleta','espejo_perfil','espejo_cc','espejo_lang'];
+const KEYS = ['espejo_gusto','espejo_nogusta','espejo_favprecio','espejo_looksfav','espejo_looksno','espejo_vistos','espejo_armario','espejo_diario','espejo_favs','espejo_insp','espejo_paleta','espejo_perfil','espejo_cc','espejo_lang'];
 const en = () => (localStorage.getItem('espejo_lang') || '"es"').includes('en');
 const T = k => ({
   h: en() ? 'Your account' : 'Tu cuenta',
