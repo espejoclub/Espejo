@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espejo · Looks y rebajas de boutique</title>
+<meta name="description" content="Looks creados para tu estilo con prendas de calidad rebajadas en boutiques y tiendas de diseñador.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <a class="logo" href="#looks">Espejo</a>
+  <nav><a href="#looks" data-tab="looks" data-t="nav_looks">Looks</a><a href="#rebajas" data-tab="rebajas" data-t="nav_sale">Rebajas</a><a href="#favoritos" data-tab="favoritos" data-t="nav_favs">Favoritos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Mi perfil</a></nav>
+  <div class="hctl">
+    <select id="pais" data-ta="country" aria-label="País"></select>
+    <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  </div>
+</header>
+<div class="ann" data-t="ann">Prendas de diseñador rebajadas, elegidas para tu estilo</div>
+
+<main>
+<section id="t-looks">
+  <div class="hero"><div class="txt">
+    <h1 data-t="hero_h">Looks creados para ti</h1>
+    <p data-t="hero_p">Piezas de diseñador rebajadas en boutiques y tiendas que envían a tu país, combinadas en looks listos para comprar.</p>
+    <div class="acts"><a class="btn" href="#looks-lista" data-t="see_looks">Ver looks</a><a class="btn ol" href="#rebajas" data-t="see_sale">Ver rebajas</a></div>
+  </div><div class="hero-board" id="heroBoard" aria-hidden="true"></div></div>
+  <div class="wrap">
+    <div class="sec-h" id="looks-lista"><h2 data-t="moments_h">Looks para cada momento</h2></div>
+    <div class="chips" id="occChips"></div>
+    <div id="lookList"></div>
+    <div style="text-align:center;margin:10px 0 40px"><button type="button" id="shuffle" class="ol" data-t="shuffle">Otras combinaciones</button></div>
+  </div>
+</section>
+
+<section id="t-rebajas" class="wrap" hidden>
+  <div class="sec-h"><h2 data-t="sale_h">Rebajas de diseñador</h2><p id="oCount"></p></div>
+  <p class="note" data-t="sale_note">Boutiques y tiendas de tu zona primero. Los precios y tallas pueden cambiar: compruébalos siempre en la tienda.</p>
+  <p class="hidden-line"><label><input type="checkbox" id="oAll"> <span data-t="show_all">Ver también lo que no encaja</span></label><span id="oHidden"></span></p>
+  <div class="chips" id="catChips"></div>
+  <div id="oList"></div>
+</section>
+
+<section id="t-favoritos" class="wrap" hidden>
+  <div class="sec-h"><h2 data-t="favs_h">Tus favoritos</h2></div>
+  <div id="favList"></div>
+</section>
+
+<section id="t-perfil" class="wrap" hidden>
+  <div class="sec-h"><h2 data-t="perf_h">Tu talla y tu presupuesto</h2></div>
+  <form class="panel" id="perfForm">
+    <p class="small" data-t="perf_p">Se guarda solo en este móvil u ordenador. Así solo verás prendas que te sirvan.</p>
+    <div class="row">
+      <div><label for="tRopa" data-t="size_clothes">Talla de ropa</label><select id="tRopa"></select></div>
+      <div><label for="tVaq" data-t="size_jeans">Talla de vaquero</label><select id="tVaq"></select></div>
+      <div><label for="tCal" data-t="size_shoes">Número de calzado</label><select id="tCal"></select></div>
+    </div>
+    <p class="small" style="margin-top:18px" data-t="max_p">Precio máximo por prenda, en euros (vacío = sin límite)</p>
+    <div class="row" id="maxRow"></div>
+    <button type="submit" style="margin-top:16px" data-t="save">Guardar</button>
+    <p class="status" id="perfSt"></p>
+  </form>
+</section>
+</main>
+
+<footer><p data-t="footer">Espejo · tu estilo, prendas de calidad y las mejores rebajas en un solo sitio</p><p class="small" data-t="disclosure">Algunos enlaces pueden ser de afiliado: si compras, Espejo puede recibir una pequeña comisión sin coste para ti.</p></footer>
+<script src="app.js"></script>
+</body></html>
