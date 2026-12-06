@@ -169,3 +169,9 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .hscroll::-webkit-scrollbar{display:none}.hscroll .card{scroll-snap-align:start}
 @media(max-width:600px){.hscroll{grid-auto-columns:46%}}
 .salestrip .sec-h .lnk{white-space:nowrap}
+
+.ph{position:relative}
+.tags{position:absolute;left:8px;bottom:8px;display:flex;flex-direction:column;gap:4px;z-index:1;align-items:flex-start}
+.tag{font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 7px;background:#fff;color:var(--ink)}
+.tag.new{background:var(--ink);color:#fff}.tag.hot{background:#e8b84a;color:#1c1b19}.tag.drop{background:#3e5a3f;color:#fff}.tag.last{background:#fff;color:var(--sale);border:1px solid var(--sale)}
+#ordChips,#maxChips{margin-bottom:12px}
