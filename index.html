@@ -102,8 +102,11 @@
   <p class="small" id="modeNote"></p>
   <p class="hidden-line"><label><input type="checkbox" id="oAll"> <span data-t="show_all">Ver también lo que no encaja</span></label><span id="oHidden"></span></p>
   <div class="chips" id="catChips"></div>
-  <div class="chips" id="ordChips"></div>
-  <div class="prange"><label><span id="pMinL">Precio mínimo</span><input id="pMin" type="number" inputmode="decimal" min="0" placeholder="0"></label><span class="dash">–</span><label><span id="pMaxL">Precio máximo</span><input id="pMax" type="number" inputmode="decimal" min="0" placeholder="∞"></label><button type="button" class="ol sm" id="pClear" data-t="p_clear">Quitar</button></div>
+  <details class="filters" id="filtros"><summary><span data-t="filter">Filtrar</span> <span class="fcount" id="fCount"></span></summary>
+    <p class="small" data-t="sort_by">Ordenar por</p>
+    <div class="chips" id="ordChips"></div>
+    <div class="prange"><label><span id="pMinL">Precio mínimo</span><input id="pMin" type="number" inputmode="decimal" min="0" placeholder="0"></label><span class="dash">–</span><label><span id="pMaxL">Precio máximo</span><input id="pMax" type="number" inputmode="decimal" min="0" placeholder="∞"></label><button type="button" class="ol sm" id="pClear" data-t="p_clear">Quitar</button></div>
+  </details>
   <div id="newBox"></div>
   <div id="becauseBox"></div>
   <div id="oList"></div>

@@ -186,3 +186,11 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .prange label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:4px}
 .prange input{width:120px;min-height:42px;border:1px solid var(--line);background:#fff;padding:0 10px;font-size:16px}
 .prange .dash{padding-bottom:10px}
+
+.filters{border:1px solid var(--line);background:#fff;margin:0 0 18px}
+.filters summary{cursor:pointer;padding:12px 16px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;list-style:none;display:flex;align-items:center;gap:8px}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary::before{content:'';width:16px;height:12px;background:linear-gradient(var(--ink),var(--ink)) 0 0/100% 1.5px no-repeat,linear-gradient(var(--ink),var(--ink)) 0 50%/70% 1.5px no-repeat,linear-gradient(var(--ink),var(--ink)) 0 100%/40% 1.5px no-repeat}
+.filters[open] summary{border-bottom:1px solid var(--line)}
+.filters>*:not(summary){margin-left:16px;margin-right:16px}.filters .prange{margin-bottom:16px}
+.fcount{background:var(--sale);color:#fff;border-radius:9px;font-size:10px;padding:2px 6px}.fcount:empty{display:none}
