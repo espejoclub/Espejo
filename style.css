@@ -150,3 +150,10 @@ footer p{margin:4px 0}
 h3.because{font-size:26px;margin:18px 0 12px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;font-size:14px;opacity:0;transition:.25s;z-index:60;pointer-events:none;max-width:90vw}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+
+.nofav{position:absolute;top:46px;right:6px;z-index:1;min-height:36px;width:36px;padding:0;background:rgba(255,255,255,.9);color:var(--ink);border:0;display:flex;align-items:center;justify-content:center}
+.nofav svg{width:20px;height:20px}.nofav[aria-pressed=true]{background:var(--ink);color:#fff}
+.swimg{aspect-ratio:4/5;max-height:46vh;margin:12px auto 0;background:#fff;display:flex}
+.swimg img{width:100%;height:100%;object-fit:contain}
+.qnav button svg{width:16px;height:16px;vertical-align:-3px;fill:currentColor}
+.qnav button[data-sw="-1"] svg{fill:none}
