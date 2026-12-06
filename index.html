@@ -55,7 +55,8 @@
     <div class="today">
       <h3 data-t="wearing">¿Qué llevas hoy?</h3>
       <p class="small" data-t="wearing_p">Toca las prendas que llevas. Si alguna es nueva, añádela abajo con su foto y se guarda en tu armario.</p>
-      <p class="tipday" data-t="tip_day">Truco: sube cada prenda justo antes de ponértela, extendida sobre la cama o colgada en una pared lisa. Así se ve perfecta en tu armario.</p>
+      <p class="tipday" data-t="tip_day">Hazte la foto de cuerpo entero, con buena luz: reconocemos tus prendas solas y las guardamos en tu armario. Si alguna no sale, añádela abajo.</p>
+      <div id="detect"></div>
       <div class="pick" id="pick"></div>
       <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
       <button type="button" id="saveDay" style="margin-top:14px" data-t="save_day">Guardar el día</button>

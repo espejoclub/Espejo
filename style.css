@@ -194,3 +194,10 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .filters[open] summary{border-bottom:1px solid var(--line)}
 .filters>*:not(summary){margin-left:16px;margin-right:16px}.filters .prange{margin-bottom:16px}
 .fcount{background:var(--sale);color:#fff;border-radius:9px;font-size:10px;padding:2px 6px}.fcount:empty{display:none}
+
+#detect:not(:empty){border:1px solid var(--line);background:#fff;padding:16px;margin:12px 0 18px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:10px 0 14px}
+.dcard{display:flex;flex-direction:column;gap:6px}.dcard.off{opacity:.4}
+.dimg{aspect-ratio:3/4;background:#f3f0ea;display:flex}.dimg img{width:100%;height:100%;object-fit:contain;padding:6%}
+.dcard input,.dcard select{min-height:38px;border:1px solid var(--line);background:#fff;padding:0 8px;font-size:15px;width:100%}
+.dsame{display:flex;gap:6px;align-items:center;margin:0}
