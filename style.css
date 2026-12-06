@@ -177,3 +177,6 @@ h3.because{font-size:26px;margin:18px 0 12px}
 #ordChips,#maxChips{margin-bottom:12px}
 
 #t-looks.solo .hero,#t-looks.solo .salestrip{display:none}#t-looks.solo .simbox{margin-top:10px}
+
+.lookwrap{position:relative}.lookfav{top:10px;right:10px;width:44px;min-height:44px}.lookfav svg{width:22px;height:22px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-bottom:10px}
