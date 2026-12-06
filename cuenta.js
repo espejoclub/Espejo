@@ -74,11 +74,12 @@ function render() {
     if (r.error) return status(T('err') + r.error.message);
     if (mode === 'up' && !r.data.session) status(T('conf'));
   });
-  const o = $('#accOut'); if (o) o.addEventListener('click', async () => { status(T('wait')); await sync(); await wipeLocal(); localStorage.removeItem(OWNER); await sb.auth.signOut(); location.reload(); });
+  const o = $('#accOut'); if (o) o.addEventListener('click', async () => { status(T('wait')); await sync(); await wipeLocal(); localStorage.removeItem(OWNER); localStorage.setItem('espejo_noquiz', '1'); await sb.auth.signOut(); location.reload(); });
 }
 sb.auth.onAuthStateChange((ev, session) => {
   const was = user && user.id; user = session ? session.user : null; render();
   if (user && was !== user.id) setTimeout(async () => {
+    localStorage.removeItem('espejo_noquiz');
     const owner = localStorage.getItem(OWNER);
     if (owner && owner !== user.id) { await wipeLocal(); localStorage.setItem(OWNER, user.id); prev = snap(); await sync(); location.reload(); return; }
     if (!owner) localStorage.setItem(OWNER, user.id); /* lo que había sin cuenta pasa a esta cuenta */

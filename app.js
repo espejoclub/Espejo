@@ -328,7 +328,7 @@ function renderSim(){chips($('#simCat'),[['look',t('sim_look')],...CATK.map(k=>[
 $('#simIn').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;$('#simRes').innerHTML=`<p class="small">${t('sim_wait')}</p>`;
   try{const b=await shrink(f,700);simData={url:URL.createObjectURL(b),cols:await photoColors(b)}}catch(err){simData=null}e.target.value='';renderSim()});
 
-setTimeout(()=>{if(!gusto.q){qStep=0;qAns={};renderQuiz()}else if(gusto.occ&&occ==='todo'){occ=gusto.occ;render()}},600);
+setTimeout(()=>{if(!gusto.q&&!localStorage.getItem('espejo_noquiz')){qStep=0;qAns={};renderQuiz()}else if(gusto.occ&&occ==='todo'){occ=gusto.occ;render()}},600);
 /* ---------- recorte del fondo (en el móvil, sin servidores) ----------
    1) toma el color del fondo en los bordes; 2) rellena desde los bordes todo lo parecido;
    3) limpia huecos y suaviza el borde; 4) recorta a la prenda. Si el fondo no es liso, deja la foto como está. */
