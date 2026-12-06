@@ -28,7 +28,7 @@ section[hidden]{display:none}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .sec-h{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:48px 0 20px}
 .sec-h h2{font-size:clamp(30px,3.6vw,40px)}.sec-h p{margin:0;color:var(--mut);font-size:13px}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:22px;padding-bottom:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:26px;padding:4px 2px 12px}
 .chips button{flex:none;min-height:38px;background:#fff;color:var(--ink);border:1px solid var(--line);letter-spacing:.06em}
 .chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 /* collage */
@@ -123,3 +123,5 @@ footer p{margin:4px 0}
 .rec{margin:0 0 14px;font-size:15px;line-height:1.5}
 @media(max-width:600px){.simbox{padding:16px}}
 .simtop .pal{display:flex;gap:6px}.simtop .pal span{width:34px;height:34px}
+
+#styChips{margin-bottom:18px}.stycard:not(:empty){margin-bottom:34px}
