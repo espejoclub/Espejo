@@ -187,19 +187,19 @@ function renderTaste(){const el=$('#tasteBox');if(!el)return;const tt=topTaste(3
 /* ---------- looks por reglas ---------- */
 function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let x=Math.imul(s^s>>>15,1|s);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296}}
 const KW={cena:/terciopelo|velvet|sat[eé]n|satin|seda|silk|lentejuelas|sequin|tafet|taffeta/i,evento:/lentejuelas|sequin|gown|largo|maxi|sat[eé]n|satin|terciopelo|velvet/i,finde:/vaquero|jeans|ganchillo|crochet|lino|linen|punto|knit/i,oficina:/midi|crep[eé]|crepe|lana|wool|cachemir|cashmere|pantal/i};
-function makeLooks(){const r=rng(seed*7919+occ.length),v=visible(),by=c=>v.filter(p=>p.categoria===c).sort(()=>r()-.5);
+function makeLooks(){const off=seed-1,r=rng(seed*7919+occ.length),v=visible(),by=c=>v.filter(p=>p.categoria===c).sort(()=>r()-.5);
   const kw=KW[occ],st=STYLES.find(x=>x.id===sty),score=p=>(kw&&kw.test(p.nombre+' '+(p.nombreEn||''))?2:0)+itemScore(p,st);
   const best=arr=>arr.sort((a,b)=>score(b)-score(a)+(r()-.5)*.6),noMod=p=>p.foto!=='modelo'&&okUrl(p.img);
   const NEU=['neutral','dark','light','earth'],fams=p=>{const f=famOf((p.color||'')+' '+p.nombre);return f.length?f:['neutral']};
   const harm=(p,base)=>{const f=fams(p),bf=base.flatMap(fams),isN=f.every(x=>NEU.includes(x)),baseN=bf.every(x=>NEU.includes(x));return (isN?2:0)+(f.some(x=>!NEU.includes(x)&&bf.includes(x))?2:0)-(!isN&&!baseN&&!f.some(x=>bf.includes(x))?4:0)+(noMod(p)?3:0)};
-  const pickH=(arr,base,i)=>{if(!arr.length)return null;const c=arr.filter(x=>!usedX.has(x.id)).slice(0,12).sort((a,b)=>harm(b,base)-harm(a,base));const x=c[i%Math.min(2,c.length)]||arr[0];usedX.add(x.id);return x};const usedX=new Set();
+  const pickH=(arr,base,i)=>{if(!arr.length)return null;const c=arr.filter(x=>!usedX.has(x.id)).slice(0,16).map(x=>[x,harm(x,base)+r()*1.5]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);const x=c[(i+off)%Math.min(4,c.length)]||arr[0];usedX.add(x.id);return x};const usedX=new Set();
   const pref=a=>[...a.filter(noMod),...a.filter(x=>!noMod(x))];
   const dresses=pref(best(by('vestido'))),tops=pref(best(by('top'))),bottoms=pref(best(by('bottom').concat(by('falda')))),coats=best(by('abrigo')),shoes=best(by('calzado')),bags=best(by('bolso')),acc=best(by('accesorio'));
   const looks=[],used=new Set(),titles=t('lk_titles')[occ]||t('lk_titles').todo,tips=t('lk_tip');
-  const pick=(arr,i)=>arr.length?arr[i%arr.length]:null;
+  const pick=(arr,i)=>arr.length?arr[(i+off*3)%arr.length]:null;
   for(let i=0;i<3;i++){let base=[];const sep=(occ==='oficina'||occ==='finde')&&tops.length&&bottoms.length;
     if(sep||!dresses.length){const tp=pick(tops,i),bt=pick(bottoms,i);if(tp&&bt&&harm(bt,[tp])>-2)base=[tp,bt]}
-    if(!base.length){const d=dresses.find(x=>!used.has(x.id))||pick(dresses,i);if(d)base=[d]}
+    if(!base.length){const d=dresses.slice(off*3%Math.max(1,dresses.length)).concat(dresses).find(x=>!used.has(x.id))||pick(dresses,i);if(d)base=[d]}
     if(!base.length)break;base.forEach(x=>used.add(x.id));
     const extra=[(occ!=='playa'&&(occ==='cena'||i!==1))?pickH(coats,base,i):null,pickH(shoes,base,i),pickH(bags,base,i),i%2===0?pickH(acc,base,i):null].filter(Boolean);
     const pz=[...base,...extra];if(pz.length<2)continue;
