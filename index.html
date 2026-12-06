@@ -8,7 +8,7 @@
 </head><body>
 <header>
   <a class="logo" href="#looks">Espejo</a>
-  <nav><a href="#looks" data-tab="looks" data-t="nav_looks">Looks</a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#inspiracion" data-tab="inspiracion" data-t="nav_insp">Inspiración</a><a href="#rebajas" data-tab="rebajas" data-t="nav_sale">Rebajas</a><a href="#favoritos" data-tab="favoritos" data-t="nav_favs">Favoritos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Mi perfil</a></nav>
+  <nav><a href="#looks" data-tab="looks" data-t="nav_looks">Looks</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Rebajas</span><span class="nbadge" id="saleBadge"></span></a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#inspiracion" data-tab="inspiracion" data-t="nav_insp">Inspiración</a><a href="#favoritos" data-tab="favoritos" data-t="nav_favs">Favoritos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Mi perfil</a></nav>
   <div class="hctl">
     <select id="pais" data-ta="country" aria-label="País"></select>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -21,8 +21,12 @@
   <div class="hero"><div class="txt">
     <h1 data-t="hero_h">Looks creados para ti</h1>
     <p data-t="hero_p">Piezas de diseñador rebajadas en boutiques y tiendas que envían a tu país, combinadas en looks listos para comprar.</p>
-    <div class="acts"><a class="btn" href="#looks-lista" data-t="see_looks">Ver looks</a><a class="btn ol" href="#espejo" data-t="mir_cta">Foto de hoy</a></div>
+    <div class="acts"><a class="btn" href="#looks-lista" data-t="see_looks">Ver looks</a><a class="btn sale" href="#rebajas" data-t="see_sale">Ver rebajas</a><a class="btn ol" href="#espejo" data-t="mir_cta">Foto de hoy</a></div>
   </div><div class="hero-board" id="heroBoard" aria-hidden="true"></div></div>
+  <div class="wrap salestrip">
+    <div class="sec-h"><h2><span data-t="strip_h">Rebajas para ti</span> <span class="upto" id="stripUpto"></span></h2><a class="lnk" href="#rebajas" data-t="strip_all">Ver todas</a></div>
+    <div class="hscroll" id="stripList"></div>
+  </div>
   <div class="wrap">
     <div class="simbox" id="parecidas">
       <h2 data-t="sim_h">¿Has visto algo que te encanta?</h2>
