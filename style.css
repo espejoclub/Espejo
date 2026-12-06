@@ -125,3 +125,8 @@ footer p{margin:4px 0}
 .simtop .pal{display:flex;gap:6px}.simtop .pal span{width:34px;height:34px}
 
 #styChips{margin-bottom:18px}.stycard:not(:empty){margin-bottom:34px}
+/* botones de ocasión y estilo: en ordenador van en varias filas, sin barra; en el móvil se deslizan sin barra visible */
+.chips{scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+@media(min-width:700px){.chips{flex-wrap:wrap;overflow:visible;row-gap:10px}}
+#occChips{margin-bottom:30px}#styChips{margin-bottom:28px;padding-bottom:6px}
+.stycard:not(:empty){margin-bottom:40px}
