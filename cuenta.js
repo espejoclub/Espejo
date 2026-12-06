@@ -18,7 +18,8 @@ const $ = s => document.querySelector(s);
 /* fotos del dispositivo */
 let dbp; const idb = () => dbp ||= new Promise((res, rej) => { const r = indexedDB.open('espejo', 1); r.onupgradeneeded = () => r.result.createObjectStore('fotos'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
 const tx = async (m, f) => { const d = await idb(); return new Promise((res, rej) => { const t = d.transaction('fotos', m), q = f(t.objectStore('fotos')); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); };
-const localKeys = () => tx('readonly', s => s.getAllKeys()), getP = k => tx('readonly', s => s.get(k)), putP = (k, b) => tx('readwrite', s => s.put(b, k));
+const toBlob = v => !v ? null : v instanceof Blob ? v : v.buf ? new Blob([v.buf], { type: v.type || 'image/jpeg' }) : null;
+const localKeys = () => tx('readonly', s => s.getAllKeys()), getP = async k => toBlob(await tx('readonly', s => s.get(k))), putP = async (k, b) => { const buf = await b.arrayBuffer(); return tx('readwrite', s => s.put({ buf, type: b.type || 'image/jpeg' }, k)); };
 const snap = () => { const o = {}; KEYS.forEach(k => { const v = localStorage.getItem(k); if (v != null) o[k] = v; }); return o; };
 /* cada dato lleva la hora de su último cambio: entre dispositivos gana el cambio más reciente, nunca se pisa con algo antiguo */
 const TS = 'espejo_ts', getTs = () => { try { return JSON.parse(localStorage.getItem(TS)) || {}; } catch (e) { return {}; } };
