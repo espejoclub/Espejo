@@ -24,6 +24,14 @@
     <div class="acts"><a class="btn" href="#looks-lista" data-t="see_looks">Ver looks</a><a class="btn ol" href="#espejo" data-t="mir_cta">Foto de hoy</a></div>
   </div><div class="hero-board" id="heroBoard" aria-hidden="true"></div></div>
   <div class="wrap">
+    <div class="simbox" id="parecidas">
+      <h2 data-t="sim_h">¿Has visto algo que te encanta?</h2>
+      <p class="small" data-t="sim_p">Sube la foto de una prenda o de un look: te busco 5 opciones de calidad rebajadas y miro si ya tienes algo parecido en tu armario.</p>
+      <p class="small" data-t="sim_cat">¿Qué es?</p>
+      <div class="chips" id="simCat"></div>
+      <label class="btn" for="simIn" data-t="sim_btn">Subir foto</label><input id="simIn" type="file" accept="image/*" hidden>
+      <div id="simRes"></div>
+    </div>
     <div class="sec-h" id="looks-lista"><h2 data-t="moments_h">Looks para cada momento</h2></div>
     <p class="small" data-t="occ_l">Ocasión</p>
     <div class="chips" id="occChips"></div>

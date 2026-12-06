@@ -112,3 +112,14 @@ footer p{margin:4px 0}
 .dna{margin-top:20px}.dna:empty{display:none}
 .dna .pal{display:flex;gap:6px;margin:8px 0}.dna .pal span{flex:1;height:40px}
 @media(max-width:800px){.igrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.simbox{border:1px solid #e2ddd3;background:#fff;padding:22px;margin:28px 0 36px}
+.simbox h2{font-size:30px;margin:0 0 6px}
+.simtop{display:flex;gap:16px;align-items:center;margin:18px 0 6px}
+.simtop img{width:92px;height:120px;object-fit:cover}
+.simmsg{border-left:3px solid var(--acc);background:#f8f6f1;padding:12px 14px;margin:16px 0;font-size:15px;line-height:1.5}
+.simmsg.ok{border-color:#3e5a3f}
+.simbox h3{font-size:24px;margin:22px 0 10px}
+.rec{margin:0 0 14px;font-size:15px;line-height:1.5}
+@media(max-width:600px){.simbox{padding:16px}}
+.simtop .pal{display:flex;gap:6px}.simtop .pal span{width:34px;height:34px}
