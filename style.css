@@ -146,3 +146,7 @@ footer p{margin:4px 0}
 .guide{margin-bottom:18px}.guide summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:22px;list-style-position:outside}
 .guide ol{margin:12px 0 4px 20px;padding:0;line-height:1.55;font-size:15px}.guide li{margin-bottom:6px}
 .ccard .ph.cut{background:#fff}.ccard .ph.cut img{object-fit:contain!important;padding:8%}
+
+h3.because{font-size:26px;margin:18px 0 12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;font-size:14px;opacity:0;transition:.25s;z-index:60;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1;transform:translate(-50%,0)}
