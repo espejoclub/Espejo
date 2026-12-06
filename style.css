@@ -175,3 +175,5 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .tag{font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 7px;background:#fff;color:var(--ink)}
 .tag.new{background:var(--ink);color:#fff}.tag.hot{background:#e8b84a;color:#1c1b19}.tag.drop{background:#3e5a3f;color:#fff}.tag.last{background:#fff;color:var(--sale);border:1px solid var(--sale)}
 #ordChips,#maxChips{margin-bottom:12px}
+
+#t-looks.solo .hero,#t-looks.solo .salestrip{display:none}#t-looks.solo .simbox{margin-top:10px}
