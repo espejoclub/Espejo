@@ -20,39 +20,43 @@ let dbp; const idb = () => dbp ||= new Promise((res, rej) => { const r = indexed
 const tx = async (m, f) => { const d = await idb(); return new Promise((res, rej) => { const t = d.transaction('fotos', m), q = f(t.objectStore('fotos')); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); };
 const localKeys = () => tx('readonly', s => s.getAllKeys()), getP = k => tx('readonly', s => s.get(k)), putP = (k, b) => tx('readwrite', s => s.put(b, k));
 const snap = () => { const o = {}; KEYS.forEach(k => { const v = localStorage.getItem(k); if (v != null) o[k] = v; }); return o; };
-let user = null, last = '', busy = false;
+/* cada dato lleva la hora de su último cambio: entre dispositivos gana el cambio más reciente, nunca se pisa con algo antiguo */
+const TS = 'espejo_ts', getTs = () => { try { return JSON.parse(localStorage.getItem(TS)) || {}; } catch (e) { return {}; } };
+let user = null, busy = false, prev = null, remoteFotos = null;
 function status(m) { const e = $('#accSt'); if (e) e.textContent = m || ''; }
+function stamp() { const now = snap(), ts = getTs(), t = Date.now(); if (prev) KEYS.forEach(k => { if (now[k] !== prev[k]) ts[k] = t; }); prev = now; localStorage.setItem(TS, JSON.stringify(ts)); return { now, ts }; }
 async function syncPhotos() {
-  const { data: rem } = await sb.storage.from('fotos').list(user.id, { limit: 1000 });
+  let changed = false;
+  const { data: rem, error } = await sb.storage.from('fotos').list(user.id, { limit: 1000 });
+  if (error) throw error;
   const remote = new Set((rem || []).map(f => f.name)), local = new Set(await localKeys());
-  for (const k of local) if (!remote.has(k)) { const b = await getP(k); if (b) await sb.storage.from('fotos').upload(`${user.id}/${k}`, b, { upsert: true, contentType: 'image/jpeg' }); }
-  for (const n of remote) if (!local.has(n)) { const { data } = await sb.storage.from('fotos').download(`${user.id}/${n}`); if (data) await putP(n, data); }
+  for (const k of local) if (!remote.has(k)) { const b = await getP(k); if (b) { const r = await sb.storage.from('fotos').upload(`${user.id}/${k}`, b, { upsert: true, contentType: 'image/jpeg' }); if (r.error) throw r.error; } }
+  for (const n of remote) if (!local.has(n)) { const { data } = await sb.storage.from('fotos').download(`${user.id}/${n}`); if (data) { await putP(n, data); changed = true; } }
+  return changed;
 }
-async function push(force) {
-  if (!user || busy) return; const s = JSON.stringify(snap()); if (!force && s === last) return;
-  busy = true; status(T('sync'));
-  try { const { error } = await sb.from('espejo_datos').upsert({ user_id: user.id, datos: JSON.parse(s), actualizado: new Date().toISOString() }); if (error) throw error; last = s; await syncPhotos(); status(T('ok')); }
-  catch (e) { status(T('err') + (e.message || e)); } busy = false;
-}
-async function firstSync() {
-  const { data, error } = await sb.from('espejo_datos').select('datos').eq('user_id', user.id).maybeSingle();
-  if (error) { status(T('err') + error.message); return; }
-  const mark = 'espejo_sync_' + user.id;
-  if (data && data.datos && Object.keys(data.datos).length && !localStorage.getItem(mark)) {
-    /* primera vez en este dispositivo: trae lo de la cuenta y suma lo que hubiera aquí */
-    const loc = snap(), rem = data.datos;
+async function sync() {
+  if (!user || busy) return; busy = true;
+  try {
+    const { now, ts } = stamp();
+    const { data, error } = await sb.from('espejo_datos').select('datos').eq('user_id', user.id).maybeSingle();
+    if (error) throw error;
+    const rem = (data && data.datos) || {}, rv = rem.v || {}, rts = rem.ts || {};
+    /* datos antiguos (sin horas): se suman a lo local la primera vez */
+    if (!rem.v) Object.keys(rem).forEach(k => { if (KEYS.includes(k) && typeof rem[k] === 'string') { rv[k] = rem[k]; rts[k] = 0; } });
+    let pulled = false; const out = {}, outTs = {};
     for (const k of KEYS) {
-      if (rem[k] == null) continue;
-      if (loc[k] == null) { localStorage.setItem(k, rem[k]); continue; }
-      try { const a = JSON.parse(rem[k]), b = JSON.parse(loc[k]);
-        if (Array.isArray(a) && Array.isArray(b)) { const ids = new Set(a.map(x => x && x.id || JSON.stringify(x))); localStorage.setItem(k, JSON.stringify(a.concat(b.filter(x => !ids.has(x && x.id || JSON.stringify(x)))))); }
-        else if (a && b && typeof a === 'object' && !Array.isArray(a)) localStorage.setItem(k, JSON.stringify(Object.assign({}, b, a)));
-        else localStorage.setItem(k, rem[k]);
-      } catch (e) { localStorage.setItem(k, rem[k]); }
+      const lt = ts[k] || 0, rt = rts[k] ?? -1;
+      if (rv[k] != null && (now[k] == null || rt > lt)) { if (now[k] !== rv[k]) { localStorage.setItem(k, rv[k]); pulled = true; } out[k] = rv[k]; outTs[k] = rt; }
+      else if (now[k] != null) { out[k] = now[k]; outTs[k] = lt; }
     }
-    await syncPhotos(); localStorage.setItem(mark, '1'); await push(true); location.reload(); return;
-  }
-  localStorage.setItem(mark, '1'); await push(true);
+    if (pulled) { const t2 = getTs(); Object.assign(t2, outTs); localStorage.setItem(TS, JSON.stringify(t2)); prev = snap(); }
+    if (JSON.stringify(out) !== JSON.stringify(rv) || JSON.stringify(outTs) !== JSON.stringify(rts)) {
+      const r = await sb.from('espejo_datos').upsert({ user_id: user.id, datos: { v: out, ts: outTs }, actualizado: new Date().toISOString() }); if (r.error) throw r.error; }
+    const got = await syncPhotos();
+    status(T('ok'));
+    if ((pulled || got) && !document.querySelector('input:focus,select:focus')) location.reload();
+  } catch (e) { status(T('err') + (e.message || e)); }
+  busy = false;
 }
 function render() {
   const box = $('#cuenta'); if (!box) return;
@@ -66,13 +70,14 @@ function render() {
     if (r.error) return status(T('err') + r.error.message);
     if (mode === 'up' && !r.data.session) status(T('conf'));
   });
-  const o = $('#accOut'); if (o) o.addEventListener('click', async () => { await push(true); await sb.auth.signOut(); });
+  const o = $('#accOut'); if (o) o.addEventListener('click', async () => { await sync(); await sb.auth.signOut(); });
 }
 sb.auth.onAuthStateChange((ev, session) => {
   const was = user && user.id; user = session ? session.user : null; render();
-  if (user && was !== user.id) setTimeout(firstSync, 0);
+  if (user && was !== user.id) setTimeout(sync, 0);
 });
 document.addEventListener('click', e => { if (e.target.closest('[data-lang]')) setTimeout(render, 50); });
-setInterval(() => push(false), 15000);
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') push(false); });
+prev = snap();
+setInterval(() => { if (user) sync(); else stamp(); }, 8000);
+document.addEventListener('visibilitychange', () => { if (user) sync(); });
 render();
