@@ -74,3 +74,30 @@ footer{margin-top:80px;border-top:1px solid var(--line);padding:30px max(4vw,16p
 footer p{margin:4px 0}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:800px){header{grid-template-columns:1fr auto;padding-top:10px}nav{grid-column:1/-1;grid-row:2}.hero{grid-template-columns:1fr}.stl{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hctl select{max-width:130px}}
+
+/* mi espejo y armario */
+.mirror{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.shot{background:var(--stone);aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot .btn{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.today h3{font-size:26px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.pick button{min-height:38px;background:#fff;color:var(--ink);border:1px solid var(--line);letter-spacing:.04em;text-transform:none;font-size:13px;gap:6px}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+.addf{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:8px;align-items:center}
+.idea{background:#fff;border:1px solid var(--line);padding:18px;margin:28px 0 0}
+.idea h3{font-size:24px;margin-bottom:6px}.idea p{margin:4px 0}
+.alert{border-left:3px solid var(--acc);padding:6px 0 6px 14px;margin:14px 0;font-size:14px}
+.calnav{display:flex;gap:8px;align-items:center;font-size:14px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal .dw{font-size:11px;color:var(--mut);text-align:center}
+.cal .d{aspect-ratio:3/4;background:var(--stone);position:relative;overflow:hidden;font-size:11px}
+.cal .d span{position:absolute;top:3px;left:5px;z-index:1}
+.cal .d img{width:100%;height:100%;object-fit:cover;display:block}
+.cal .d.has span{color:#fff;text-shadow:0 0 3px rgba(0,0,0,.6)}
+.cal .d.today{outline:2px solid var(--acc);outline-offset:-2px}
+.ccard{display:flex;flex-direction:column;gap:3px;font-size:14px}
+.ccard .ph{aspect-ratio:3/4;display:flex;margin-bottom:8px}
+.ccard .del{align-self:flex-start;background:transparent;color:var(--mut);border:0;padding:0;min-height:32px;text-decoration:underline;text-transform:none;letter-spacing:0;font-size:13px}
+@media(max-width:800px){.mirror{grid-template-columns:1fr}.shot{max-height:70vh}.addf{grid-template-columns:1fr 1fr}.addf input{grid-column:1/-1}}
