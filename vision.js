@@ -100,3 +100,13 @@ export async function classify(blob) {
   for (const ct of cats) { const m = MAP[(ct.categoryName || '').toLowerCase()]; if (m && ct.score > .12) return { cat: m[0], es: m[1], en: m[2], fem: m[3], score: ct.score }; }
   return null;
 }
+/* ¿sale una persona en la foto? (cara, pelo o mucha piel). Sirve para no usar fotos con modelo en los outfits */
+export async function personIn(blob) {
+  const { seg } = await load(); const im = await decode(blob); const c = document.createElement('canvas'); const k = Math.min(1, 384 / Math.max(im.naturalWidth, im.naturalHeight));
+  c.width = Math.max(1, Math.round(im.naturalWidth * k)); c.height = Math.max(1, Math.round(im.naturalHeight * k)); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+  const r = seg.segment(c); const m = r.categoryMask.getAsUint8Array(); const n = m.length; let hair = 0, body = 0, face = 0;
+  for (let i = 0; i < n; i++) { const v = m[i]; if (v === 1) hair++; else if (v === 2) body++; else if (v === 3) face++; }
+  r.close && r.close();
+  const f = face / n, h = hair / n, b = body / n;
+  return f > 0.004 || h > 0.012 || b > 0.07;
+}

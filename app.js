@@ -295,6 +295,16 @@ const findCat=(L,id)=>all.find(p=>p.id===id)||gonePz(L,id);
 function snapLook(L){L.snap=L.snap||{};lookCatIds(L).forEach(id=>{const p=all.find(x=>x.id===id);if(p)L.snap[id]=slim(p)});return L}
 function resolveLook(L){if(L.items)return L.items.map(x=>x.src==='w'?(()=>{const i=closet.find(c=>c.id===x.id);return i?ownItem(i):null})():findCat(L,x.id)).filter(Boolean);return (L.ids||[]).map(id=>findCat(L,id)).filter(Boolean)}
 /* las prendas que salen del catálogo se quedan en tus outfits guardados (solo la foto, sin enlace de compra) */
+
+/* revisa en segundo plano las fotos del catálogo: si sale una persona, esa prenda no se usa en los outfits (queda en Chollos) */
+let PERS=ls.get('espejo_persona',{});
+function markPersons(){let ch=0;all.forEach(p=>{if(PERS[p.img]===true&&p.foto!=='modelo'){p.foto='modelo';p._pers=1;ch++}});return ch}
+async function scanPersons(){if(window._scanBusy)return;const sd=navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||''));if(sd)return;
+  const todo=all.filter(p=>okUrl(p.img)&&p.foto!=='modelo'&&PERS[p.img]===undefined&&['vestido','top','bottom','falda','chaqueta','abrigo','calzado','bolso','accesorio'].includes(p.categoria)).slice(0,40);if(!todo.length)return;
+  window._scanBusy=1;let m=null;try{m=await getVis()}catch(e){}if(!m||!m.personIn){window._scanBusy=0;return}let found=0;
+  for(const p of todo){try{const r=await fetch('https://images.weserv.nl/?url='+encodeURIComponent(p.img.replace(/^https?:\/\//,''))+'&w=384&h=480&fit=inside&output=jpg',{mode:'cors'});if(!r.ok)throw 0;const v=await m.personIn(await r.blob());PERS[p.img]=v;if(v)found++}catch(e){}
+    await new Promise(r=>setTimeout(r,250))}
+  ls.set('espejo_persona',PERS);window._scanBusy=0;if(found&&markPersons()){lkCache=null;render()}}
 async function keepLookPieces(){if(!all.length||!looksFav.length)return;looksFav.forEach(snapLook);let miss=looksFav.some(L=>lookCatIds(L).some(id=>!all.find(p=>p.id===id)&&!(L.snap&&L.snap[id])));
   if(miss){try{const d=await (await fetch('data/archivo.json',{cache:'no-cache'})).json(),A={};(d.prendas||[]).forEach(p=>A[p.id]=p);looksFav.forEach(L=>lookCatIds(L).forEach(id=>{if(!L.snap[id]&&A[id])L.snap[id]=slim(fixCat(Object.assign({},A[id])))}))}catch(e){}}
   ls.set('espejo_looksfav',looksFav)}
@@ -963,5 +973,5 @@ showTab();applyLang();
 fetch('data/catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{all=Array.isArray(d.prendas)?d.prendas.map(fixCat):[];all.forEach(p=>{if(p.precios){p._eur=p.precioEUR;Object.defineProperty(p,'precioEUR',{get(){const lp=localPrice(p);return lp&&lp.eur?lp.eur:p._eur},configurable:true})}});updated=d.actualizado||'';
   /* la primera visita no marca nada como nuevo; desde entonces, lo que no habías visto sale como «Nueva» */
   const today0=new Date().toISOString().slice(0,10);if(!vistos){vistos={_primera:today0};all.forEach(p=>vistos[p.id]=today0)}all.forEach(p=>{if(!vistos[p.id])vistos[p.id]=today0});ls.set('espejo_vistos',vistos);
-  render();if(!closet.length){try{renderCloset();renderHoy()}catch(e){}}keepLookPieces().then(()=>{lkCache=null;render()});const nd=all.filter(drop).length;if(nd)setTimeout(()=>toast(t('drop_toast',nd)),900)}).catch(()=>{$('#oList').innerHTML=`<p class="empty">${t('empty_sale')}</p>`});
+  markPersons();render();if(!closet.length){try{renderCloset();renderHoy()}catch(e){}}setTimeout(()=>{(window.requestIdleCallback||setTimeout)(()=>scanPersons())},9000);keepLookPieces().then(()=>{lkCache=null;render()});const nd=all.filter(drop).length;if(nd)setTimeout(()=>toast(t('drop_toast',nd)),900)}).catch(()=>{$('#oList').innerHTML=`<p class="empty">${t('empty_sale')}</p>`});
 })();
