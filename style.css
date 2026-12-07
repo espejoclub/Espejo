@@ -231,3 +231,16 @@ h3.because{font-size:26px;margin:18px 0 12px}
 #tonoSel{display:block;margin-top:8px;min-height:42px}
 .filters>#ordChips{margin-left:16px;margin-right:16px}.filters .szc{padding-left:2px}
 .fclear{display:flex;justify-content:flex-end;border-top:1px solid var(--line);padding:12px 0 14px;margin-top:4px}
+
+.dghero{background:var(--ink);color:#f4efe7;padding:34px 26px;margin:18px 0 24px}
+.dghero h2{color:#fff;font-size:40px;margin:6px 0 10px}.dghero .kick{color:#d9c7b5}
+.dgprice{font-family:'Cormorant Garamond',serif;font-size:28px;margin:0 0 10px}.dgprice span:first-child{font-size:64px;font-style:italic;color:#fff}
+.dggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.dgcard{border:1px solid var(--line);background:#fff;padding:18px;position:relative}.dgcard h3{font-size:24px;margin:0}
+.dgred{position:absolute;top:12px;right:12px;background:var(--sale);color:#fff;font-size:11px;letter-spacing:.06em;padding:3px 8px;text-transform:uppercase}
+.dgstars{color:#c9962c;letter-spacing:1px}.dgrev{font-size:13px;font-style:italic;margin:6px 0;color:var(--ink)}
+.dgrevf{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.dgrevf input{flex:1;min-height:36px;border:1px solid var(--line);padding:0 8px}
+.dgreq{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:10px 0;font-size:14px;flex-wrap:wrap}
+#dgReqs:not(:empty){border:1px solid var(--line);background:#fff;padding:16px;margin-top:18px}#dgReqs h3{margin:0 0 8px;font-size:22px}
+.dgjoin{display:grid;gap:8px;margin-top:10px}.dgjoin input,.dgjoin textarea{min-height:42px;border:1px solid var(--line);padding:8px 10px;font:inherit;background:#fff}
+.guide-s{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:22px}
