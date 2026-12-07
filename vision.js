@@ -23,7 +23,7 @@ const MAP = {
   'purse': ['bolso', 'Bolso', 'Bag', 0], 'backpack': ['bolso', 'Mochila', 'Backpack', 1], 'mailbag': ['bolso', 'Bolso bandolera', 'Crossbody bag', 0], 'wallet': ['bolso', 'Cartera', 'Clutch', 1],
   'stole': ['accesorio', 'Pañuelo', 'Scarf', 0], 'feather boa': ['accesorio', 'Pañuelo', 'Scarf', 0], 'sunglasses': ['accesorio', 'Gafas de sol', 'Sunglasses', 1], 'sunglass': ['accesorio', 'Gafas de sol', 'Sunglasses', 1], 'cowboy hat': ['accesorio', 'Sombrero', 'Hat', 0], 'sombrero': ['accesorio', 'Sombrero', 'Hat', 0], 'necklace': ['accesorio', 'Collar', 'Necklace', 0]
 };
-const OK = { top: ['top', 'abrigo', 'vestido'], bottom: ['bottom', 'falda'], dress: ['vestido', 'abrigo'], feet: ['calzado'] };
+const OK = { top: ['top'], bottom: ['bottom', 'falda'], dress: ['vestido'], feet: ['calzado'] };
 const DEF = { top: ['top', 'Parte de arriba', 'Top', 1], bottom: ['bottom', 'Pantalón', 'Trousers', 0], dress: ['vestido', 'Vestido', 'Dress', 0], feet: ['calzado', 'Zapatos', 'Shoes', 0] };
 function decode(blob) { return new Promise((res, rej) => { const u = URL.createObjectURL(blob), im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = u; }); }
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
@@ -43,7 +43,15 @@ export async function analyze(blob, palette) {
   for (let y = y0 + Math.round(span * .28); y < y0 + Math.round(span * .7); y += 2) { const a = band(y - step * 3, y), b = band(y, y + step * 3); if (a && b) { const d = dist(a, b); if (d > best) { best = d; cut = y; } } }
   /* calzado: la franja de abajo si cambia de color */
   let feet = -1; const fy = y0 + Math.round(span * .9), fa = band(fy - step * 3, fy), fb = band(fy, y1 + 1); if (fa && fb && dist(fa, fb) > 55) feet = fy;
-  const parts = best > 42 ? [['top', y0, cut], ['bottom', cut, feet > 0 ? feet : y1 + 1]] : [['dress', y0, feet > 0 ? feet : y1 + 1]];
+  /* piernas: si en la parte baja la ropa forma dos columnas separadas, es un pantalón (aunque sea del mismo color que la parte de arriba) */
+  const runs = y => { let r = 0, inn = false, gap = 0; for (let x = 0; x < W; x++) { const on = at(x, y) === 4; if (on && !inn) { if (r === 0 || gap > W * .015) r++; inn = true; } if (!on) { if (inn) gap = 0; inn = false; gap++; } } return r; };
+  let legStart = -1, legRows = 0, tot = 0;
+  for (let y = y0 + Math.round(span * .45); y <= y1 - Math.round(span * .05); y += 2) { tot++; if (runs(y) >= 2) { legRows++; if (legStart < 0) legStart = y; } }
+  const legs = tot > 0 && legRows / tot > .45;
+  let parts;
+  if (best > 42) parts = [['top', y0, cut], ['bottom', cut, feet > 0 ? feet : y1 + 1]];
+  else if (legs) { const c2 = Math.max(y0 + Math.round(span * .3), legStart - Math.round(span * .12)); parts = [['top', y0, c2], ['bottom', c2, feet > 0 ? feet : y1 + 1]]; }
+  else parts = [['dress', y0, feet > 0 ? feet : y1 + 1]];
   if (feet > 0) parts.push(['feet', feet, Math.min(H, y1 + 1)]);
   const out = [];
   for (const [kind, a, b] of parts) {
@@ -55,9 +63,10 @@ export async function analyze(blob, palette) {
     const od = og.getImageData(0, 0, cw, ch); for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const Y = y + cy; if (!(Y >= a && Y < b && at(x + cx, Y) === 4)) od.data[(y * cw + x) * 4 + 3] = 0; } og.putImageData(od, 0, 0);
     /* tipo de prenda */
     let info = DEF[kind];
+    if (kind === 'bottom' && !legs) info = ['falda', 'Falda', 'Skirt', 1];
     if (cls) { try { const wc = document.createElement('canvas'); wc.width = cw; wc.height = ch; const wg = wc.getContext('2d'); wg.fillStyle = '#fff'; wg.fillRect(0, 0, cw, ch); wg.drawImage(o, 0, 0);
       const cats = cls.classify(wc).classifications[0].categories;
-      for (const ct of cats) { const m = MAP[(ct.categoryName || '').toLowerCase()]; if (m && ct.score > .06 && OK[kind].includes(m[0])) { info = m; break; } } } catch (e) {} }
+      for (const ct of cats) { const m = MAP[(ct.categoryName || '').toLowerCase()]; if (m && ct.score > .2 && OK[kind].includes(m[0])) { info = m; break; } } } catch (e) {} }
     const mean = cs.map(v => v / n); let ci = 0, cd = 1e9; (palette || []).forEach((h, i) => { if (i === 13) return; const p = [1, 3, 5].map(j => parseInt(h.slice(j, j + 2), 16)), d = dist(p, mean); if (d < cd) { cd = d; ci = i; } });
     const blob2 = await new Promise(res => o.toBlob(res, 'image/png'));
     out.push({ blob: blob2, cat: info[0], es: info[1], en: info[2], fem: info[3], color: ci });

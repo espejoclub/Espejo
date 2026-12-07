@@ -58,7 +58,7 @@
       <p class="tipday" data-t="tip_day">Hazte la foto de cuerpo entero, con buena luz: reconocemos tus prendas solas y las guardamos en tu armario. Si alguna no sale, añádela abajo.</p>
       <div id="detect"></div>
       <div class="pick" id="pick"></div>
-      <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
+      <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><input id="aMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
       <button type="button" id="saveDay" style="margin-top:14px" data-t="save_day">Guardar el día</button>
       <p class="status" id="daySt"></p>
     </div>
@@ -82,7 +82,7 @@
     </ol>
     <p class="tipday" data-t="g_tip">Lo más fácil: sube día a día lo que te vas poniendo. Y si te ves con ganas, hazlo por secciones: primero todos los jerséis, luego todos los pantalones, después vestidos, zapatos, bolsos…</p>
   </details>
-  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
+  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
 </section>

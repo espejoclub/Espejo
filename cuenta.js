@@ -34,7 +34,7 @@ async function syncPhotos() {
   const { data: rem, error } = await sb.storage.from('fotos').list(user.id, { limit: 1000 });
   if (error) throw error;
   const gone = JSON.parse(localStorage.getItem('espejo_borradas') || '[]');
-  const remote = new Set((rem || []).map(f => f.name)), local = new Set(await localKeys());
+  const remote = new Set((rem || []).filter(f => f.id).map(f => f.name)), local = new Set(await localKeys());
   const del = gone.filter(k => remote.has(k)); if (del.length) { await sb.storage.from('fotos').remove(del.map(k => `${user.id}/${k}`)); del.forEach(k => remote.delete(k)); }
   gone.forEach(k => remote.delete(k));
   for (const k of local) if (!remote.has(k)) { const b = await getP(k); if (b) { const r = await sb.storage.from('fotos').upload(`${user.id}/${k}`, b, { upsert: true, contentType: 'image/jpeg' }); if (r.error) throw r.error; } }
@@ -65,6 +65,14 @@ async function sync() {
   } catch (e) { status(T('err') + (e.message || e)); }
   busy = false;
 }
+/* Google Lens con la foto: se sube a tu carpeta privada y se crea un enlace que caduca en 10 minutos */
+window.espejoLens = async blob => {
+  if (!user) return null;
+  const dir = `${user.id}/lens`, name = `${dir}/${Date.now()}.${blob.type === 'image/png' ? 'png' : 'jpg'}`;
+  try { const { data: old } = await sb.storage.from('fotos').list(dir, { limit: 100 }); if (old && old.length) await sb.storage.from('fotos').remove(old.filter(f => f.id).map(f => `${dir}/${f.name}`)); } catch (e) {}
+  const up = await sb.storage.from('fotos').upload(name, blob, { upsert: true, contentType: blob.type || 'image/jpeg' }); if (up.error) return null;
+  const { data } = await sb.storage.from('fotos').createSignedUrl(name, 600); return data && data.signedUrl;
+};
 function render() {
   const box = $('#cuenta'); if (!box) return;
   box.innerHTML = user
@@ -80,7 +88,7 @@ function render() {
   const o = $('#accOut'); if (o) o.addEventListener('click', async () => { status(T('wait')); await sync(); await wipeLocal(); localStorage.removeItem(OWNER); localStorage.setItem('espejo_noquiz', '1'); await sb.auth.signOut(); location.reload(); });
 }
 sb.auth.onAuthStateChange((ev, session) => {
-  const was = user && user.id; user = session ? session.user : null; render();
+  const was = user && user.id; user = session ? session.user : null; window.espejoUser = !!user; render();
   if (user && was !== user.id) setTimeout(async () => {
     localStorage.removeItem('espejo_noquiz');
     const owner = localStorage.getItem(OWNER);
