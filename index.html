@@ -8,7 +8,7 @@
 </head><body>
 <header>
   <a class="logo" href="#looks">Espejo</a>
-  <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
+  <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#probador" data-tab="probador" data-t="nav_prob">Probador</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
   <div class="hctl">
     <select id="pais" data-ta="country" aria-label="País"></select>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -21,7 +21,7 @@
   <div class="hero"><div class="txt">
     <h1 data-t="hero_h">Looks creados para ti</h1>
     <p data-t="hero_p">Piezas de diseñador rebajadas en boutiques y tiendas que envían a tu país, combinadas en looks listos para comprar.</p>
-    <div class="acts"><a class="btn" href="#looks-lista" data-t="see_looks">Ver looks</a><a class="btn sale" href="#rebajas" data-t="see_sale">Ver chollos</a><a class="btn ol" href="#espejo" data-t="mir_cta">Foto de hoy</a></div>
+    <div class="acts"><a class="btn" href="#probador" data-t="see_looks">Ver looks</a><a class="btn sale" href="#rebajas" data-t="see_sale">Ver chollos</a><a class="btn ol" href="#espejo" data-t="mir_cta">Foto de hoy</a></div>
   </div><div class="hero-board" id="heroBoard" aria-hidden="true"></div></div>
   <div class="wrap featstories">
     <button type="button" class="fst fst-cover" data-story="mes"><span class="k" data-t="fs_k1">Nuevo · cada mes</span><span class="t" data-t="st_mes">Mi portada del mes</span><span class="d" data-t="fs_d1">Tus looks del mes en una portada de revista, lista para stories.</span></button>
@@ -31,24 +31,7 @@
     <div class="sec-h"><h2><span data-t="strip_h">Chollos para ti</span> <span class="upto" id="stripUpto"></span></h2><a class="lnk" href="#rebajas" data-t="strip_all">Ver todas</a></div>
     <div class="hscroll" id="stripList"></div>
   </div>
-  <div class="wrap">
-    <div class="simbox" id="parecidas">
-      <h2 data-t="sim_h">¿Has visto algo que te encanta?</h2>
-      <p class="small" data-t="sim_p">Sube la foto de una prenda o de un look: te busco 5 opciones de calidad rebajadas y miro si ya tienes algo parecido en tu armario.</p>
-      <p class="small" data-t="sim_cat">¿Qué es?</p>
-      <div class="chips" id="simCat"></div>
-      <label class="btn" for="simIn" data-t="sim_btn">Subir foto</label><input id="simIn" type="file" accept="image/*" hidden>
-      <div id="simRes"></div>
-    </div>
-    <div class="sec-h" id="looks-lista"><h2 data-t="moments_h">Looks para cada momento</h2></div>
-    <p class="small" data-t="occ_l">Ocasión</p>
-    <div class="chips" id="occChips"></div>
-    <p class="small" data-t="sty_l">Estilo</p>
-    <div class="chips" id="styChips"></div>
-    <div class="stycard" id="styCard"></div>
-    <div id="lookList"></div>
-    <div style="text-align:center;margin:10px 0 40px"><button type="button" id="shuffle" class="ol" data-t="shuffle">Otras combinaciones</button></div>
-  </div>
+  <div class="wrap homelook" id="homeLook"></div>
 </section>
 
 <section id="t-espejo" class="wrap" hidden>
@@ -70,7 +53,6 @@
   <div class="idea" id="idea"></div>
   <div class="panel surprise" id="surprise"></div>
   <div class="panel" id="retos"></div>
-  <div class="panel" id="votarBox"></div>
   <div id="alerts"></div>
   <div class="sec-h"><h2 data-t="cal_h">Tu diario de looks</h2><div class="calnav"><button type="button" class="ol sm" id="calPrev" aria-label="Mes anterior">‹</button><span id="calTitle"></span><button type="button" class="ol sm" id="calNext" aria-label="Mes siguiente">›</button></div></div>
   <div class="cal" id="cal"></div>
@@ -132,6 +114,30 @@
     <form class="dgform dgjoin" id="dgJoin"><input name="nombre" required data-tp="dg_name" placeholder="Tu nombre o el de tu marca"><input name="ciudad" required data-tp="dg_city" placeholder="Ciudad"><select name="pais" class="dgpais" aria-label="País"></select><label class="small"><input type="checkbox" name="red_espejo" checked> <span data-t="dg_red">Me uno a la Red Espejo: 40 € por hasta 200 prendas</span></label><input name="precio_texto" id="dgPrice" hidden data-tp="dg_ownprice" placeholder="Tu precio (p. ej. 60 € la sesión)"><input name="servicios" data-tp="dg_serv" placeholder="Qué ofreces (digitalizar, ordenar, asesoría…)"><input name="contacto" required data-tp="dg_contact" placeholder="Teléfono, email o @instagram"><textarea name="bio" maxlength="600" data-tp="dg_bio" placeholder="Cuéntate en dos líneas"></textarea><button class="sm" data-t="dg_join_btn">Aparecer en el directorio</button><p class="status"></p></form>
     <button type="button" class="ol sm" id="dgDel" hidden data-t="dg_del">Borrar mi ficha</button>
   </details>
+</section>
+<section id="t-probador" hidden>
+  <div class="wrap">
+    <div class="sec-h prob-h"><h2 data-t="nav_prob">Probador</h2><p class="small" data-t="prob_p">Looks hechos para ti, crea los tuyos y pregunta a tus amigas cuál te pones.</p></div>
+    <div class="subnav probnav"><a href="#" data-scroll="looks-lista" data-t="pn_looks">Looks para ti</a><a href="#" data-scroll="crear" data-t="pn_create">Crea tu look</a><a href="#" data-scroll="votar" data-t="pn_vote">¿Cuál me pongo?</a><a href="#" data-scroll="parecidas" data-t="pn_search">Buscar por foto</a></div>
+    <div class="sec-h" id="looks-lista"><h2 data-t="moments_h">Looks para cada momento</h2></div>
+    <p class="small" data-t="occ_l">Ocasión</p>
+    <div class="chips" id="occChips"></div>
+    <p class="small" data-t="sty_l">Estilo</p>
+    <div class="chips" id="styChips"></div>
+    <div class="stycard" id="styCard"></div>
+    <div id="lookList"></div>
+    <div style="text-align:center;margin:10px 0 40px"><button type="button" id="shuffle" class="ol" data-t="shuffle">Otras combinaciones</button></div>
+    <div class="panel creator" id="crear"></div>
+    <div class="panel" id="votar"><div id="votarBox"></div></div>
+    <div class="simbox" id="parecidas">
+      <h2 data-t="sim_h">¿Has visto algo que te encanta?</h2>
+      <p class="small" data-t="sim_p">Sube la foto de una prenda o de un look: te busco 5 opciones de calidad rebajadas y miro si ya tienes algo parecido en tu armario.</p>
+      <p class="small" data-t="sim_cat">¿Qué es?</p>
+      <div class="chips" id="simCat"></div>
+      <label class="btn" for="simIn" data-t="sim_btn">Subir foto</label><input id="simIn" type="file" accept="image/*" hidden>
+      <div id="simRes"></div>
+    </div>
+  </div>
 </section>
 <section id="t-rebajas" class="wrap" hidden>
   <div class="sec-h"><h2 data-t="sale_h">Chollos de diseñador</h2><p id="oCount"></p></div>
