@@ -244,3 +244,4 @@ h3.because{font-size:26px;margin:18px 0 12px}
 #dgReqs:not(:empty){border:1px solid var(--line);background:#fff;padding:16px;margin-top:18px}#dgReqs h3{margin:0 0 8px;font-size:22px}
 .dgjoin{display:grid;gap:8px;margin-top:10px}.dgjoin input,.dgjoin textarea{min-height:42px;border:1px solid var(--line);padding:8px 10px;font:inherit;background:#fff}
 .guide-s{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:22px}
+.storycard{max-width:420px;padding:14px}.storyrail{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.storyrail::-webkit-scrollbar{display:none}.storyrail img{width:100%;display:block;scroll-snap-align:center}
