@@ -88,7 +88,7 @@ async function renderMail() {
 function render() {
   const box = $('#cuenta'); if (!box) return;
   box.innerHTML = user
-    ? `<h3>${T('h')}</h3><p class="small">${T('as')} <b style="color:var(--ink)">${user.email}</b></p><p class="status" id="accSt"></p><button type="button" class="ol sm" id="accOut">${T('out')}</button> <button type="button" class="ol sm" id="accDel">${en() ? 'Delete my account' : 'Borrar mi cuenta'}</button>`
+    ? `<h3>${T('h')}</h3><p class="small">${T('as')} <b style="color:var(--ink)">${user.email}</b></p><p class="status" id="accSt"></p><button type="button" class="ol sm" id="accOut">${T('out')}</button>`
     : `<h3>${T('h')}</h3><p class="small">${T('p')}</p><form id="accForm" class="addf"><input id="accMail" type="email" autocomplete="email" placeholder="${T('mail')}" aria-label="${T('mail')}" required><input id="accPass" type="password" autocomplete="current-password" minlength="6" placeholder="${T('pass')}" aria-label="${T('pass')}" required><button type="submit" class="sm" data-m="in">${T('in')}</button><button type="submit" class="ol sm" data-m="up">${T('up')}</button></form><label class="small" style="display:flex;gap:8px;margin-top:8px"><input type="checkbox" id="accOk"> <span>${en() ? 'To create an account I accept the' : 'Para crear cuenta acepto la'} <a class="lnk" href="/privacidad.html" target="_blank">${en() ? 'privacy policy and terms' : 'política de privacidad y las condiciones'}</a></span></label><p class="status" id="accSt"></p><p class="small">${T('priv')}</p>`;
   const f = $('#accForm');
   if (f) f.addEventListener('submit', async e => {
@@ -98,6 +98,7 @@ function render() {
     if (r.error) return status(T('err') + r.error.message);
     if (mode === 'up' && !r.data.session) status(T('conf'));
   });
+  const dz = $('#accDanger'); if (dz) dz.innerHTML = user ? `<a class="lnk small" href="/privacidad.html">${en() ? 'Privacy & terms' : 'Privacidad y condiciones'}</a> · <button type="button" class="lnkbtn small" id="accDel">${en() ? 'Delete my account' : 'Borrar mi cuenta'}</button>` : `<a class="lnk small" href="/privacidad.html">${en() ? 'Privacy & terms' : 'Privacidad y condiciones'}</a>`;
   const dl = $('#accDel'); if (dl) dl.addEventListener('click', async () => {
     if (!dl.dataset.armed) { dl.dataset.armed = 1; dl.textContent = en() ? 'Sure? This deletes everything' : '¿Seguro? Se borra todo'; return; }
     status(T('wait'));

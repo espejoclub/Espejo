@@ -8,7 +8,7 @@
 </head><body>
 <header>
   <a class="logo" href="#looks">Espejo</a>
-  <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#probador" data-tab="probador" data-t="nav_prob">Probador</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
+  <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#probador" data-tab="probador" data-t="nav_prob">Probador</a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
   <div class="hctl">
     <select id="pais" data-ta="country" aria-label="País"></select>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -167,13 +167,12 @@
 </section>
 
 <section id="t-perfil" class="wrap" hidden>
+  <div class="sec-h"><h2 data-t="nav_profile">Perfil</h2></div>
   <div class="panel" id="cuenta" style="margin-bottom:28px"></div>
-  <div class="panel" id="amigas" style="margin-bottom:28px"></div>
-  <div class="panel" id="correosBox" style="margin-bottom:28px"></div>
-  <a class="btn ol" href="#favoritos" style="margin-bottom:24px;display:inline-flex" data-t="go_favs">Mis favoritos</a>
+  <h3 class="psec" data-t="ps_style">Tu estilo</h3>
   <div class="panel" id="tasteBox" style="margin-bottom:28px"></div>
   <div class="panel" style="margin-bottom:28px"><label for="tonoSel" data-t="tono_l">Tono de tu estilista</label><select id="tonoSel"><option value="carinosa" data-t="tono_c">Cariñosa</option><option value="sincera" data-t="tono_s">Sincera sin filtros</option><option value="gamberra" data-t="tono_g">Amiga gamberra</option></select></div>
-  <div class="sec-h"><h2 data-t="perf_h">Tu talla y tu presupuesto</h2></div>
+  <h3 class="psec" data-t="perf_h">Tu talla y tu presupuesto</h3>
   <form class="panel" id="perfForm">
     <p class="small" data-t="perf_p">Se guarda en este móvil u ordenador y, si tienes cuenta, también en tu cuenta. Así solo verás prendas que te sirvan.</p>
     <div class="row">
@@ -186,6 +185,12 @@
     <button type="submit" style="margin-top:16px" data-t="save">Guardar</button>
     <p class="status" id="perfSt"></p>
   </form>
+  <h3 class="psec" data-t="ps_saved">Lo que has guardado</h3>
+  <div class="panel" id="favPrev" style="margin-bottom:28px"></div>
+  <h3 class="psec" data-t="ps_social">Amigas y correos</h3>
+  <div class="panel" id="amigas" style="margin-bottom:28px"></div>
+  <div class="panel" id="correosBox" style="margin-bottom:28px"></div>
+  <div id="accDanger" class="accdanger"></div>
 </section>
 </main>
 
