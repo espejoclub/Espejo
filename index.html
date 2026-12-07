@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://espejo-dri.pages.dev/og.jpg">
 </head><body>
 <header>
-  <a class="logo" href="#inicio">Espejo</a>
+  <a class="logo" href="/" onclick="event.preventDefault();location.replace(location.pathname);">Espejo</a>
   <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#probador" data-tab="probador" data-t="nav_prob">Probador</a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Lookbook</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#tejidos" data-tab="tejidos" data-t="sub_fab">Tejidos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
   <div class="hctl">
     <select id="pais" data-ta="country" aria-label="País"></select>
