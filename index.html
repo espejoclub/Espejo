@@ -106,8 +106,8 @@
   <details class="filters" id="filtros"><summary><span data-t="filter">Filtrar</span> <span class="fcount" id="fCount"></span></summary>
     <p class="small" data-t="sort_by">Ordenar por</p>
     <div class="chips" id="ordChips"></div>
-    <p class="small" data-t="f_sizes">Tus tallas (se guardan en tu perfil)</p>
-    <div class="row fsizes"><div><label for="fRopa" data-t="size_clothes">Talla de ropa</label><select id="fRopa"></select></div><div><label for="fVaq" data-t="size_jeans">Talla de vaquero</label><select id="fVaq"></select></div><div><label for="fCal" data-t="size_shoes">Número de calzado</label><select id="fCal"></select></div></div>
+    <p class="small" data-t="f_sizes">Tus tallas: puedes marcar varias (se guardan en tu perfil)</p>
+    <div class="row fsizes"><div><label data-t="size_clothes">Talla de ropa</label><div class="chips szc" id="fRopa"></div></div><div><label data-t="size_jeans">Talla de vaquero</label><div class="chips szc" id="fVaq"></div></div><div><label data-t="size_shoes">Número de calzado</label><div class="chips szc" id="fCal"></div></div></div>
     <div class="prange"><label><span id="pMinL">Precio mínimo</span><input id="pMin" type="number" inputmode="decimal" min="0" placeholder="0"></label><span class="dash">–</span><label><span id="pMaxL">Precio máximo</span><input id="pMax" type="number" inputmode="decimal" min="0" placeholder="∞"></label><button type="button" class="ol sm" id="pClear" data-t="p_clear">Quitar</button></div>
   </details>
   <div id="newBox"></div>
@@ -129,9 +129,9 @@
   <form class="panel" id="perfForm">
     <p class="small" data-t="perf_p">Se guarda en este móvil u ordenador y, si tienes cuenta, también en tu cuenta. Así solo verás prendas que te sirvan.</p>
     <div class="row">
-      <div><label for="tRopa" data-t="size_clothes">Talla de ropa</label><select id="tRopa"></select></div>
-      <div><label for="tVaq" data-t="size_jeans">Talla de vaquero</label><select id="tVaq"></select></div>
-      <div><label for="tCal" data-t="size_shoes">Número de calzado</label><select id="tCal"></select></div>
+      <div><label data-t="size_clothes">Talla de ropa</label><div class="chips szc" id="tRopa"></div></div>
+      <div><label data-t="size_jeans">Talla de vaquero</label><div class="chips szc" id="tVaq"></div></div>
+      <div><label data-t="size_shoes">Número de calzado</label><div class="chips szc" id="tCal"></div></div>
     </div>
     <p class="small" style="margin-top:18px" data-t="max_p">Precio máximo por prenda, en euros (vacío = sin límite)</p>
     <div class="row" id="maxRow"></div>

@@ -210,3 +210,5 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .cimg{aspect-ratio:3/4;display:flex;background:#f6f3ee;overflow:hidden}.cimg img{width:100%;height:100%;object-fit:contain}.cimg .tile{font-size:9px}
 .cpr{color:var(--sale)}
 .fsizes{margin-bottom:14px}.fsizes select{width:100%}
+.szc{flex-wrap:wrap;overflow:visible;margin-bottom:6px}.szc button{min-height:34px;font-size:12px;letter-spacing:.02em;text-transform:none;padding:0 10px}
+.row:has(.szc){display:flex;flex-direction:column;gap:10px}
