@@ -350,3 +350,4 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .demo{position:relative;margin-top:12px;opacity:.92}.demotag{position:absolute;top:8px;left:8px;z-index:3;background:var(--ink);color:#fff;font:11px Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px}
 .demogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#fff;padding:36px 10px 10px}.demoit{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--mute,#6b6259);text-transform:uppercase;letter-spacing:.06em}.demoit img{width:100%;aspect-ratio:4/5;object-fit:contain;mix-blend-mode:multiply}
 .cempty{background:var(--panel,#f4efe7);padding:22px 20px}.cempty h3{margin:0 0 10px}.cempty ol{margin:0 0 16px;padding-left:20px;line-height:1.6}.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.btnrow .btn{cursor:pointer}
+.acctbtn.cur{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink)}
