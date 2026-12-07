@@ -62,7 +62,8 @@ document.addEventListener('submit', async e => {
     st.textContent = r.error ? T('No se ha podido enviar: ', 'Couldn’t send: ') + r.error.message : T('¡Cita pedida! Una digitalizador@ de tu ciudad te escribirá para cerrar el día.', 'Booked! A digitiser in your city will contact you to set the date.'); if (!r.error) f.reset(); renderReqs();
   } else if (f.id === 'dgJoin') {
     const red = f.red_espejo.checked, row = { nombre: f.nombre.value.trim(), ciudad: f.ciudad.value.trim(), pais: f.pais.value || 'ES', red_espejo: red, precio_texto: red ? null : f.precio_texto.value.trim(), precio_eur: red ? RED_PRICE : (parseFloat(f.precio_texto.value.replace(',', '.')) || null), servicios: f.servicios.value.trim(), contacto: f.contacto.value.trim(), bio: f.bio.value.trim() };
-    const r = mine ? await sb.from('digitalizadoras').update(row).eq('id', mine.id) : await sb.from('digitalizadoras').insert(row);
+    /* si ya tienes ficha (aunque no se hubiera cargado aún), se actualiza en vez de crear otra */
+    const r = await sb.from('digitalizadoras').upsert({ ...row, user_id: uid() }, { onConflict: 'user_id' });
     st.textContent = r.error ? T('No se ha podido guardar: ', 'Couldn’t save: ') + r.error.message : T('¡Listo! Ya apareces en el directorio.', 'Done! You’re now in the directory.'); load();
   } else {
     const r = await sb.from('resenas').insert({ digi_id: f.dataset.rev, nota: +f.nota.value, texto: f.texto.value.trim() }); if (r.error) alert(r.error.message); load();

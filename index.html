@@ -51,6 +51,7 @@
     <div class="sec-h"><h2><span data-t="strip_h">Chollos para ti</span> <span class="upto" id="stripUpto"></span></h2><a class="lnk" href="#rebajas" data-t="strip_all">Ver todas</a></div>
     <div class="hscroll" id="stripList"></div>
   </div>
+  <div class="wrap" id="trainBox"></div>
   <div class="wrap homelook" id="homeLook"></div>
 </section>
 
@@ -106,6 +107,7 @@
   </details>
   <p class="small" data-t="c_multi">Puedes elegir varias fotos a la vez: cada una será una prenda del tipo que elijas.</p>
   <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" multiple hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
+  <div id="batchBox"></div>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
   <div class="panel" id="sell" style="margin-top:28px"></div>
@@ -118,6 +120,8 @@
   <p class="note" data-t="insp_p">Sube aquí todas las fotos de outfits que te gusten (capturas de Instagram, Pinterest, revistas…), sin ordenarlas. Espejo saca tu paleta de colores y los estilos que más se repiten, y los usa para elegir tus outfits. Las fotos se quedan en tu dispositivo.</p>
   <label class="btn" for="inspIn" data-t="insp_add">Subir fotos</label><input id="inspIn" type="file" accept="image/*" multiple hidden>
   <p class="status" id="inspSt"></p>
+  <div id="inspGoal"></div>
+  <div id="inspTag"></div>
   <div class="dna" id="dna"></div>
   <div class="igrid" id="inspGrid"></div>
 </section>
@@ -250,4 +254,5 @@
 <script type="module" src="digi.js"></script>
 <script type="module" src="social.js"></script>
 <script type="module" src="tejidos.js"></script>
+<div id="editBox" class="quiz votebox" hidden></div>
 </body></html>
