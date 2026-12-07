@@ -630,14 +630,16 @@ async function renderCreator(){const box=$('#crear');if(!box)return;await warmCl
   <div class="chips" style="margin:14px 0 8px">${['armario','chollos'].map(k=>`<button type="button" data-crsrc="${k}" aria-pressed="${crSrc===k}">${t('cr_src_'+k)}</button>`).join('')}</div>
   <div class="crlist">${opts.length?opts.map(o=>`<button type="button" class="cand" data-crpick="${esc(o.key)}"><span class="cimg">${pic(o.p)}</span><span>${esc(o.p.marca||o.p.nombre)}</span>${o.p.own?'':`<span class="cpr">${money(Number(o.p.precioEUR)||0)}</span>`}</button>`).join(''):`<p class="small">${crSrc==='armario'?t('cr_none_closet'):t('cr_none_shop')}</p>`}</div>
   <div class="addf" style="margin-top:12px"><input id="crName" maxlength="60" value="${esc(crName)}" placeholder="${esc(t('cr_name'))}"><button type="button" class="sm" id="crSave" ${pz.length>=2?'':'disabled'}>${t('cr_save')}</button></div></div></div>`}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-crslot],[data-crsrc],[data-crpick],[data-crclear],#crSave,[data-scroll]');if(!b)return;
-  if(b.dataset.scroll){e.preventDefault();const el=document.getElementById(b.dataset.scroll);if(el)el.scrollIntoView({behavior:'smooth'});return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-crslot],[data-crsrc],[data-crpick],[data-crclear],#crSave,[data-ptab]');if(!b)return;
+  if(b.dataset.ptab){e.preventDefault();setPtab(b.dataset.ptab);return}
+
   if(e.target.dataset.crclear){delete crPick[e.target.dataset.crclear];renderCreator();return}
   if(b.dataset.crslot){crSlot=b.dataset.crslot;renderCreator();return}
   if(b.dataset.crsrc){crSrc=b.dataset.crsrc;renderCreator();return}
   if(b.dataset.crpick){const[src,id]=b.dataset.crpick.split('|');crPick[crSlot]={src:src==='w'?'w':'c',id};if(crSlot==='vestido'){delete crPick.top;delete crPick.bottom}if(crSlot==='top'||crSlot==='bottom')delete crPick.vestido;const nx=SLOTS.find(k=>!crPick[k]&&!(crPick.vestido&&(k==='top'||k==='bottom'))&&!(crPick.top&&k==='vestido'));if(nx)crSlot=nx;renderCreator();return}
   if(b.id==='crSave'){const items=SLOTS.map(k=>crPick[k]).filter(Boolean);const k='u:'+items.map(x=>x.src+x.id).sort().join('+');if(!looksFav.some(x=>x.k===k))looksFav.unshift({k,custom:true,items,t:($('#crName').value||'').trim()||t('cr_mine'),d:today()});ls.set('espejo_looksfav',looksFav);crPick={};crName='';crSlot='top';toast(t('cr_saved'));renderCreator();render()}});
 document.addEventListener('input',e=>{if(e.target.id==='crName')crName=e.target.value});
+let ptab='looks';function setPtab(k){ptab=k;document.querySelectorAll('[data-psec]').forEach(el=>el.hidden=el.dataset.psec!==k);document.querySelectorAll('[data-ptab]').forEach(a=>a.dataset.ptab===k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(k==='crear')renderCreator();if(k==='votar')document.dispatchEvent(new Event('espejo-votar'))}
 /* inicio: avance del primer look */
 function renderHomeLook(looks){const el=$('#homeLook');if(!el)return;const l=looks[0];el.innerHTML=l?`<div class="hlk"><div>${collage(l.pz)}</div><div><span class="kick">${t('hl_k')}</span><h2>${esc(l.titulo)}</h2><p>${esc(l.texto)}</p><a class="btn" href="#probador">${t('hl_go')}</a></div></div>`:''}
 
@@ -650,7 +652,7 @@ function showTab(){const h=location.hash.slice(1);if(h==='looks-lista'){return}
   tabs.forEach(x=>{$('#t-'+x).hidden=x!==sec});$('#t-looks').classList.remove('solo');
   document.querySelectorAll('nav a[data-tab]').forEach(a=>a.dataset.tab===nav?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.querySelectorAll('.subnav a').forEach(a=>a.dataset.sub===sec?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  if(sec==='probador')renderCreator();scrollTo(0,0)}
+  if(sec==='probador')setPtab(ptab);scrollTo(0,0)}
 addEventListener('hashchange',()=>{showTab();if(location.hash==='#espejo')getVis().then(m=>m&&m.warm())});
 
 /* ---------- eventos ---------- */

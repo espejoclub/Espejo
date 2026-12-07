@@ -118,7 +118,8 @@
 <section id="t-probador" hidden>
   <div class="wrap">
     <div class="sec-h prob-h"><h2 data-t="nav_prob">Probador</h2><p class="small" data-t="prob_p">Looks hechos para ti, crea los tuyos y pregunta a tus amigas cuál te pones.</p></div>
-    <div class="subnav probnav"><a href="#" data-scroll="looks-lista" data-t="pn_looks">Looks para ti</a><a href="#" data-scroll="crear" data-t="pn_create">Crea tu look</a><a href="#" data-scroll="votar" data-t="pn_vote">¿Cuál me pongo?</a><a href="#" data-scroll="parecidas" data-t="pn_search">Buscar por foto</a></div>
+    <div class="subnav probnav"><a href="#" data-ptab="looks" data-t="pn_looks">Looks para ti</a><a href="#" data-ptab="crear" data-t="pn_create">Crea tu look</a><a href="#" data-ptab="buscar" data-t="pn_search">Buscar por foto</a><a href="#" data-ptab="votar" data-t="pn_vote">¿Cuál me pongo?</a></div>
+    <div data-psec="looks">
     <div class="sec-h" id="looks-lista"><h2 data-t="moments_h">Looks para cada momento</h2></div>
     <p class="small" data-t="occ_l">Ocasión</p>
     <div class="chips" id="occChips"></div>
@@ -127,8 +128,11 @@
     <div class="stycard" id="styCard"></div>
     <div id="lookList"></div>
     <div style="text-align:center;margin:10px 0 40px"><button type="button" id="shuffle" class="ol" data-t="shuffle">Otras combinaciones</button></div>
+    </div>
+    <div data-psec="crear" hidden>
     <div class="panel creator" id="crear"></div>
-    <div class="panel" id="votar"><div id="votarBox"></div></div>
+    </div>
+    <div data-psec="buscar" hidden>
     <div class="simbox" id="parecidas">
       <h2 data-t="sim_h">¿Has visto algo que te encanta?</h2>
       <p class="small" data-t="sim_p">Sube la foto de una prenda o de un look: te busco 5 opciones de calidad rebajadas y miro si ya tienes algo parecido en tu armario.</p>
@@ -136,6 +140,10 @@
       <div class="chips" id="simCat"></div>
       <label class="btn" for="simIn" data-t="sim_btn">Subir foto</label><input id="simIn" type="file" accept="image/*" hidden>
       <div id="simRes"></div>
+    </div>
+    </div>
+    <div data-psec="votar" hidden>
+    <div class="panel" id="votar"><div id="votarBox"></div></div>
     </div>
   </div>
 </section>

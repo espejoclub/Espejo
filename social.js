@@ -133,4 +133,4 @@ document.addEventListener('click', async e => {
   if (b.dataset.vote) { const [id, op] = b.dataset.vote.split('|'); await sb.rpc('votar', { vid: id, quien: voter(), op }); localStorage.setItem('espejo_voto_' + id, op); openVote(id); }
 });
 function checkHash() { const m = location.hash.match(/^#voto=([0-9a-f-]{36})/); if (m) { const go = () => sbx() ? openVote(m[1]) : setTimeout(go, 300); go(); } if (location.hash === '#amigas-armario' || location.hash === '#perfil' || location.hash === '#espejo' || location.hash === '#probador') load(); }
-addEventListener('hashchange', checkHash); document.addEventListener('espejo-auth', load); setTimeout(() => { checkHash(); load(); }, 1200);
+addEventListener('hashchange', checkHash); document.addEventListener('espejo-votar', load); document.addEventListener('espejo-auth', load); setTimeout(() => { checkHash(); load(); }, 1200);
