@@ -43,7 +43,7 @@ async function renderReqs() {
 const CN = () => window.ESPEJO_COUNTRIES || [], cname = c => { const r = CN().find(x => x[0] === c); return r ? (en() ? r[2] : r[1]) : c; };
 function fillPais() { const cc = window.espejoCC ? window.espejoCC() : 'ES'; if (fPais === null) fPais = cc;
   document.querySelectorAll('.dgpais').forEach(sel => { const cur = sel.id === 'dgPais' ? fPais : (sel.value || (sel.closest('#dgJoin') && mine ? mine.pais : cc));
-    sel.innerHTML = (sel.id === 'dgPais' ? `<option value="">${T('Todos los países', 'All countries')}</option>` : '') + CN().map(c => `<option value="${c[0]}"${c[0] === cur ? ' selected' : ''}>${esc(en() ? c[2] : c[1])}</option>`).join(''); }); }
+    sel.innerHTML = (sel.id === 'dgPais' ? `<option value="">${T('Todos los países', 'All countries')}</option>` : '') + [...CN()].sort((a, b) => (en() ? a[2] : a[1]).localeCompare(en() ? b[2] : b[1], en() ? 'en' : 'es')).map(c => `<option value="${c[0]}"${c[0] === cur ? ' selected' : ''}>${esc(en() ? c[2] : c[1])}</option>`).join(''); }); }
 document.addEventListener('espejo-cc', () => { fPais = window.espejoCC(); render(); });
 function render() {
   const sec = $('#t-digitalizar'); if (!sec) return; fillPais();

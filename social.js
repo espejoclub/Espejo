@@ -65,7 +65,7 @@ async function syncCloset(force) {
 let openF = null;
 const CATN = { vestido: ['Vestidos', 'Dresses'], top: ['Punto y tops', 'Knitwear & tops'], bottom: ['Pantalones y vaqueros', 'Trousers & jeans'], falda: ['Faldas', 'Skirts'], chaqueta: ['Blazers y chaquetas', 'Blazers & jackets'], abrigo: ['Abrigos', 'Coats'], calzado: ['Zapatos', 'Shoes'], bolso: ['Bolsos', 'Bags'], accesorio: ['Accesorios', 'Accessories'] };
 function friendView(f, its, nm) {
-  const cats = Object.keys(CATN).filter(k => its.some(i => i.categoria === k)), other = its.filter(i => !CATN[i.categoria]);
+  const cats = Object.keys(CATN).filter(k => its.some(i => i.categoria === k)).sort((a, b) => CATN[a][en() ? 1 : 0].localeCompare(CATN[b][en() ? 1 : 0], en() ? 'en' : 'es')), other = its.filter(i => !CATN[i.categoria]);
   const card = i => `<div class="ccard hs"><div class="ph cut" data-sof="${esc(i.foto || '')}"><div class="tile" style="background:${COL[i.color] || '#a39181'}"><small>${esc(i.nombre)}</small></div></div>${i.marca ? `<span class="brand">${esc(i.marca)}</span>` : ''}<b style="font-weight:500">${esc(i.nombre)}</b><button type="button" class="del" data-borrow="${esc(f)}|${esc(i.item_id)}|${esc(i.nombre)}">${T('Pedir prestada', 'Ask to borrow')}</button></div>`;
   const row = (title, arr) => `<h4 class="hsh">${esc(title)} <span class="small">${arr.length}</span></h4><div class="hscroll">${arr.map(card).join('')}</div>`;
   return `<button type="button" class="lnkbtn" data-fopen="">← ${T('Todos los armarios', 'All wardrobes')}</button><h3 class="because">${T('El armario de', 'Wardrobe of')} ${esc(nm(f))}</h3>` + cats.map(k => row(CATN[k][en() ? 1 : 0], its.filter(i => i.categoria === k))).join('') + (other.length ? row(T('Otras', 'Other'), other) : '');

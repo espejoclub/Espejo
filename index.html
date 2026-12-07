@@ -72,7 +72,7 @@
       <div id="detect"></div>
       <div class="manual"><h3 class="msub" data-t="manual_h">¿Falta alguna prenda? Márcala o añádela a mano</h3>
       <div class="pick" id="pick"></div>
-      <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><input id="aMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
+      <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select required id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><input id="aMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
       </div>
       <button type="button" id="saveDay" style="margin-top:14px" data-t="save_day">Guardar el día</button>
       <p class="status" id="daySt"></p>
@@ -107,7 +107,7 @@
     <p class="tipday" data-t="g_tip">Lo más fácil: sube día a día lo que te vas poniendo. Y si te ves con ganas, hazlo por secciones: primero todos los jerséis, luego todos los pantalones, después vestidos, zapatos, bolsos…</p>
   </details>
   <p class="small" data-t="c_multi">Puedes elegir varias fotos a la vez: cada una será una prenda del tipo que elijas.</p>
-  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" multiple hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
+  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select required id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" multiple hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
   <div id="batchBox"></div>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
@@ -221,7 +221,7 @@
   <div class="panel" id="cuenta" style="margin-bottom:28px"></div>
   <h3 class="psec" data-t="ps_style">Tu estilo</h3>
   <div class="panel" id="tasteBox" style="margin-bottom:28px"></div>
-  <div class="panel" style="margin-bottom:28px"><label for="tonoSel" data-t="tono_l">Tono de tu estilista</label><select id="tonoSel"><option value="carinosa" data-t="tono_c">Cariños@</option><option value="sincera" data-t="tono_s">Sincer@ sin filtros</option><option value="gamberra" data-t="tono_g">Amig@ gamberr@</option></select></div>
+  <div class="panel" style="margin-bottom:28px"><label for="tonoSel" data-t="tono_l">Tono de tu estilista</label><select id="tonoSel"><option value="gamberra" data-t="tono_g">Amig@ gamberr@</option><option value="carinosa" data-t="tono_c">Cariños@</option><option value="sincera" data-t="tono_s">Sincer@ sin filtros</option></select></div>
   <h3 class="psec" data-t="perf_h">Tu talla y tu presupuesto</h3>
   <form class="panel" id="perfForm">
     <p class="small" data-t="perf_p">Se guarda en este móvil u ordenador y, si tienes cuenta, también en tu cuenta. Así solo verás prendas que te sirvan.</p>
