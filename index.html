@@ -8,7 +8,7 @@
 </head><body>
 <header>
   <a class="logo" href="#looks">Espejo</a>
-  <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#looks" data-tab="looks" data-t="nav_looks">Looks</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#inspiracion" data-tab="inspiracion" data-t="nav_insp">Inspiración</a><a href="#digitalizar" data-tab="digitalizar" data-t="nav_digi">Digitalizar</a><a href="#favoritos" data-tab="favoritos" data-t="nav_favs">Favoritos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Mi perfil</a></nav>
+  <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Mi espejo</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
   <div class="hctl">
     <select id="pais" data-ta="country" aria-label="País"></select>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -73,6 +73,7 @@
 </section>
 
 <section id="t-armario" class="wrap" hidden>
+  <div class="subnav"><a href="#armario" data-sub="armario" data-t="sub_items">Mis prendas</a><a href="#inspiracion" data-sub="inspiracion" data-t="nav_insp">Inspiración</a><a href="#digitalizar" data-sub="digitalizar" data-t="nav_digi">Digitalizar</a></div>
   <div class="sec-h"><h2 data-t="closet_h">Tu armario</h2><p id="closetCount"></p></div>
   <details class="panel guide" id="guia"><summary data-t="g_h">Cómo digitalizar tus prendas para que queden perfectas</summary>
     <ol>
@@ -93,6 +94,7 @@
 </section>
 
 <section id="t-inspiracion" class="wrap" hidden>
+  <div class="subnav"><a href="#armario" data-sub="armario" data-t="sub_items">Mis prendas</a><a href="#inspiracion" data-sub="inspiracion" data-t="nav_insp">Inspiración</a><a href="#digitalizar" data-sub="digitalizar" data-t="nav_digi">Digitalizar</a></div>
   <div class="sec-h"><h2 data-t="insp_h">Tu inspiración</h2><p id="inspCount"></p></div>
   <p class="note" data-t="insp_p">Sube aquí todas las fotos de looks que te gusten (capturas de Instagram, Pinterest, revistas…), sin ordenarlas. Espejo saca tu paleta de colores y los estilos que más se repiten, y los usa para elegir tus looks. Las fotos se quedan en tu dispositivo.</p>
   <label class="btn" for="inspIn" data-t="insp_add">Subir fotos</label><input id="inspIn" type="file" accept="image/*" multiple hidden>
@@ -102,6 +104,7 @@
 </section>
 
 <section id="t-digitalizar" class="wrap" hidden>
+  <div class="subnav"><a href="#armario" data-sub="armario" data-t="sub_items">Mis prendas</a><a href="#inspiracion" data-sub="inspiracion" data-t="nav_insp">Inspiración</a><a href="#digitalizar" data-sub="digitalizar" data-t="nav_digi">Digitalizar</a></div>
   <div class="dghero"><p class="kick" data-t="dg_kick">Red Espejo</p><h2 data-t="dg_h">Te digitalizamos el armario</h2>
     <p class="dgprice"><span>40 €</span> <span data-t="dg_upto">hasta 200 prendas</span></p>
     <p data-t="dg_p">Una digitalizadora de la Red Espejo va a tu casa, fotografía tus prendas y las sube a tu armario de Espejo, recortadas y con su marca. Tú solo abres el armario.</p></div>
@@ -149,6 +152,7 @@
 
 <section id="t-perfil" class="wrap" hidden>
   <div class="panel" id="cuenta" style="margin-bottom:28px"></div>
+  <a class="btn ol" href="#favoritos" style="margin-bottom:24px;display:inline-flex" data-t="go_favs">Mis favoritos</a>
   <div class="panel" id="tasteBox" style="margin-bottom:28px"></div>
   <div class="panel" style="margin-bottom:28px"><label for="tonoSel" data-t="tono_l">Tono de tu estilista</label><select id="tonoSel"><option value="carinosa" data-t="tono_c">Cariñosa</option><option value="sincera" data-t="tono_s">Sincera sin filtros</option><option value="gamberra" data-t="tono_g">Amiga gamberra</option></select></div>
   <div class="sec-h"><h2 data-t="perf_h">Tu talla y tu presupuesto</h2></div>
