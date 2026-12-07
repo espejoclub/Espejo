@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://espejo-dri.pages.dev/og.jpg">
 </head><body>
 <header>
-  <a class="logo" href="/" onclick="event.preventDefault();location.replace(location.pathname);">Espejo</a>
+  <a class="logo" href="/" onclick="event.preventDefault();espejoUpdate()">Espejo</a>
   <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#probador" data-tab="probador" data-t="nav_prob">Probador</a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Lookbook</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#tejidos" data-tab="tejidos" data-t="sub_fab">Tejidos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
   <div class="hctl">
     <select id="pais" data-ta="country" aria-label="País"></select>
@@ -242,6 +242,7 @@
 <div class="quiz" id="quiz" hidden></div>
 <div class="quiz tuto" id="tuto" hidden></div>
 <script src="app.js"></script>
+<script>async function espejoUpdate(){try{document.body.style.opacity=".5"}catch(e){}try{if("serviceWorker" in navigator){const r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}}catch(e){}try{if(window.caches){const ks=await caches.keys();await Promise.all(ks.filter(k=>k.startsWith("espejo-app-")).map(k=>caches.delete(k)))}}catch(e){}try{await Promise.all(["/","/index.html","/app.js","/style.css","/cuenta.js","/digi.js","/social.js","/tejidos.js","/vision.js","/data/catalog.json"].map(u=>fetch(u,{cache:"reload"}).catch(()=>{})))}catch(e){}location.reload()}</script>
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}))</script>
 <script type="module" src="cuenta.js"></script>
 <script type="module" src="digi.js"></script>
