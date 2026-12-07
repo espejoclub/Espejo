@@ -74,3 +74,21 @@ export async function analyze(blob, palette) {
   return out;
 }
 export const warm = () => load().catch(() => {});
+/* foto de revista: te deja sobre un fondo limpio (quita habitación, cama…) */
+export async function lookbook(blob, bg = '#f1ece4') {
+  const { seg } = await load();
+  const im = await decode(blob), W0 = im.naturalWidth, H0 = im.naturalHeight, k = Math.min(1, 1100 / Math.max(W0, H0)), W = Math.round(W0 * k), H = Math.round(H0 * k);
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); g.drawImage(im, 0, 0, W, H);
+  const r = seg.segment(c); const cm = r.categoryMask, mw = cm.width, mh = cm.height, mk = cm.getAsUint8Array().slice(); r.close && r.close();
+  /* máscara de persona (todo lo que no es fondo), suavizada */
+  const m = document.createElement('canvas'); m.width = mw; m.height = mh; const mg = m.getContext('2d'), md = mg.createImageData(mw, mh); let n = 0;
+  for (let i = 0; i < mw * mh; i++) { const on = mk[i] !== 0; md.data[i * 4 + 3] = on ? 255 : 0; if (on) n++; }
+  if (n < mw * mh * .05) return null; mg.putImageData(md, 0, 0);
+  const p = document.createElement('canvas'); p.width = W; p.height = H; const pg = p.getContext('2d');
+  pg.filter = 'blur(1.2px)'; pg.drawImage(m, 0, 0, W, H); pg.filter = 'none'; pg.globalCompositeOperation = 'source-in'; pg.drawImage(c, 0, 0);
+  const o = document.createElement('canvas'); o.width = W; o.height = H; const og = o.getContext('2d');
+  const grd = og.createLinearGradient(0, 0, 0, H); grd.addColorStop(0, bg); grd.addColorStop(1, '#e6ddd0'); og.fillStyle = grd; og.fillRect(0, 0, W, H);
+  og.fillStyle = 'rgba(0,0,0,.08)'; og.beginPath(); og.ellipse(W / 2, H * .97, W * .28, H * .015, 0, 0, 7); og.fill();
+  og.drawImage(p, 0, 0);
+  return await new Promise(res => o.toBlob(res, 'image/jpeg', .9));
+}

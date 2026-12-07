@@ -64,9 +64,12 @@
     </div>
   </div>
   <div class="idea" id="idea"></div>
+  <div class="panel surprise" id="surprise"></div>
+  <div class="panel" id="retos"></div>
   <div id="alerts"></div>
   <div class="sec-h"><h2 data-t="cal_h">Tu diario de looks</h2><div class="calnav"><button type="button" class="ol sm" id="calPrev" aria-label="Mes anterior">‹</button><span id="calTitle"></span><button type="button" class="ol sm" id="calNext" aria-label="Mes siguiente">›</button></div></div>
   <div class="cal" id="cal"></div>
+  <div class="storybtns"><button type="button" class="ol sm" data-story="mes" data-t="st_mes">Mi portada del mes</button><button type="button" class="ol sm" data-story="wrapped" data-t="st_wrapped">Mi Espejo Wrapped</button></div>
 </section>
 
 <section id="t-armario" class="wrap" hidden>
@@ -85,6 +88,8 @@
   <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
+  <div class="panel" id="sell" style="margin-top:28px"></div>
+  <div class="panel" style="margin-top:28px"><h3 data-t="trip_h">Maleta o evento</h3><div class="addf"><input id="tripQ" data-tp="trip_ph" placeholder="«7 días en Lisboa» o «boda en el campo en mayo»"><button type="button" class="sm" id="tripGo" data-t="trip_go">Planear</button></div><div id="tripRes"></div></div>
 </section>
 
 <section id="t-inspiracion" class="wrap" hidden>
@@ -125,6 +130,7 @@
 <section id="t-perfil" class="wrap" hidden>
   <div class="panel" id="cuenta" style="margin-bottom:28px"></div>
   <div class="panel" id="tasteBox" style="margin-bottom:28px"></div>
+  <div class="panel" style="margin-bottom:28px"><label for="tonoSel" data-t="tono_l">Tono de tu estilista</label><select id="tonoSel"><option value="carinosa" data-t="tono_c">Cariñosa</option><option value="sincera" data-t="tono_s">Sincera sin filtros</option><option value="gamberra" data-t="tono_g">Amiga gamberra</option></select></div>
   <div class="sec-h"><h2 data-t="perf_h">Tu talla y tu presupuesto</h2></div>
   <form class="panel" id="perfForm">
     <p class="small" data-t="perf_p">Se guarda en este móvil u ordenador y, si tienes cuenta, también en tu cuenta. Así solo verás prendas que te sirvan.</p>

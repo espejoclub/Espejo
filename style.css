@@ -212,3 +212,21 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .fsizes{margin-bottom:14px}.fsizes select{width:100%}
 .szc{flex-wrap:wrap;overflow:visible;margin-bottom:6px}.szc button{min-height:34px;font-size:12px;letter-spacing:.02em;text-transform:none;padding:0 10px}
 .row:has(.szc){display:flex;flex-direction:column;gap:10px}
+
+/* filtros alineados */
+.filters[open]>*:first-of-type+*{margin-top:16px}
+.filters .fsizes{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.filters .fsizes>div,#perfForm .row:has(.szc)>div{display:block;text-align:left;width:100%;margin:0}
+.szc{justify-content:flex-start;margin-left:0}
+.filters .chips{margin-left:0}
+.surprise h3,#retos h3,#sell h3{font-size:24px;margin:0 0 8px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin:10px 0 14px}
+.sitem{display:flex;flex-direction:column;gap:6px;font-size:13px;background:#fff;border:1px solid var(--line);padding:8px}
+.sitem img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#f6f3ee}
+.reto{margin:10px 0}.bar{height:6px;background:#ece6dc;margin-top:6px}.bar span{display:block;height:100%;background:var(--acc)}
+.badge2{display:inline-block;margin-top:6px;font-size:12px;background:#e8b84a;color:#1c1b19;padding:2px 8px}
+.storybtns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.sellrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;flex-wrap:wrap}
+.buybox{border:1px solid var(--line);padding:14px;margin:16px 0;background:#fbf8f3}.buybox h3{margin:0 0 8px}.buybox input{width:110px;min-height:38px;border:1px solid var(--line);padding:0 8px;margin-left:6px}
+#tonoSel{display:block;margin-top:8px;min-height:42px}
+.filters>#ordChips{margin-left:16px;margin-right:16px}.filters .szc{padding-left:2px}
