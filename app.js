@@ -774,10 +774,10 @@ new MutationObserver(()=>{clearTimeout(window._cbT);window._cbT=setTimeout(cutBo
 const tabs=['looks','probador','espejo','armario','inspiracion','tejidos','amigas-armario','digitalizar','rebajas','favoritos','perfil'];
 /* «Inicio» enseña todo (portada, rebajas para ti, buscador y looks); «Looks» solo combinar y buscar algo que te gusta */
 function showTab(){const h=location.hash.slice(1);if(h==='looks-lista'){return}
-  const NAV={inicio:'inicio',looks:'probador',probador:'probador',rebajas:'rebajas',espejo:'espejo',armario:'armario',inspiracion:'armario',tejidos:'armario','amigas-armario':'armario',digitalizar:'armario',favoritos:'favoritos',perfil:'perfil'};
+  const NAV={inicio:'inicio',looks:'probador',probador:'probador',rebajas:'rebajas',espejo:'espejo',armario:'armario',inspiracion:'armario',tejidos:'tejidos','amigas-armario':'armario',digitalizar:'armario',favoritos:'favoritos',perfil:'perfil'};
   const nav=NAV[h]||'inicio',sec=h==='looks'?'probador':(!NAV[h]||h==='inicio')?'looks':h;
   tabs.forEach(x=>{$('#t-'+x).hidden=x!==sec});$('#t-looks').classList.remove('solo');
-  document.querySelectorAll('nav a[data-tab]').forEach(a=>a.dataset.tab===nav?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.querySelectorAll('nav a[data-tab]').forEach(a=>a.dataset.tab===nav?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));{const cur=document.querySelector('nav a[aria-current]'),nv=cur&&cur.parentElement;if(nv&&nv.scrollWidth>nv.clientWidth){const x=cur.offsetLeft-(nv.clientWidth-cur.offsetWidth)/2;nv.scrollTo({left:Math.max(0,x),behavior:'smooth'})}}
   document.querySelectorAll('.subnav a').forEach(a=>a.dataset.sub===sec?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(sec==='probador')setPtab(ptab);if(sec==='espejo'){setMtab(mtab);if(!wx)loadWx()}scrollTo(0,0)}
 addEventListener('hashchange',()=>{showTab();if(location.hash==='#espejo')getVis().then(m=>m&&m.warm())});
