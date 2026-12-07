@@ -463,20 +463,26 @@ async function cutout(blob){let bm;try{bm=await decodeImg(blob)}catch(e){return 
   /* colores de fondo: agrupa los píxeles del borde y se queda con los grupos grandes */
   const groups=[];border.forEach(i=>{const p=[L[i*3],L[i*3+1],L[i*3+2]];let gq=groups.find(q=>Math.hypot(q.c[0]-p[0],q.c[1]-p[1],q.c[2]-p[2])<38);if(!gq){gq={c:p,n:0,s:[0,0,0]};groups.push(gq)}gq.n++;gq.s[0]+=p[0];gq.s[1]+=p[1];gq.s[2]+=p[2]});
   groups.forEach(q=>q.c=q.s.map(v=>v/q.n));const bgs=groups.filter(q=>q.n>border.length*.08).map(q=>q.c);if(!bgs.length)return null;
+  let vs=0,vn=0;border.forEach(i=>{const p0=[L[i*3],L[i*3+1],L[i*3+2]];const q=bgs.reduce((m,c)=>Math.min(m,Math.hypot(c[0]-p0[0],c[1]-p0[1],c[2]-p0[2])),1e9);if(q<40){vs+=q*q;vn++}});const sd=Math.sqrt(vs/Math.max(1,vn));
+  /* tolerancia según lo uniforme que sea el fondo: fondos lisos = recorte fino, para no comerse prendas claras */
+  const TA=Math.max(14,Math.min(40,sd*3+10)),TB=TA+6,STEP=Math.max(6,Math.min(14,sd*2+5));
   const near=(i,T)=>{const a=L[i*3],b=L[i*3+1],cc=L[i*3+2];return bgs.some(q=>Math.hypot(q[0]-a,q[1]-b,q[2]-cc)<T)};
-  const bg=new Uint8Array(N),st=[];border.forEach(i=>{if(near(i,40)&&!bg[i]){bg[i]=1;st.push(i)}});
+  const bg=new Uint8Array(N),st=[];border.forEach(i=>{if(near(i,TA)&&!bg[i]){bg[i]=1;st.push(i)}});
   while(st.length){const i=st.pop(),x=i%W,y=(i/W)|0;const nb=[x>0?i-1:-1,x<W-1?i+1:-1,y>0?i-W:-1,y<H-1?i+W:-1];
-    for(const j of nb){if(j<0||bg[j])continue;const dj=Math.hypot(L[j*3]-L[i*3],L[j*3+1]-L[i*3+1],L[j*3+2]-L[i*3+2]);if(near(j,46)&&dj<14){bg[j]=1;st.push(j)}}}
-  let fg=0;for(let i=0;i<N;i++)if(!bg[i])fg++;if(fg<N*.04||fg>N*.96)return null;
+    for(const j of nb){if(j<0||bg[j])continue;const dj=Math.hypot(L[j*3]-L[i*3],L[j*3+1]-L[i*3+1],L[j*3+2]-L[i*3+2]);if(near(j,TB)&&dj<STEP){bg[j]=1;st.push(j)}}}
+  let fg=0;for(let i=0;i<N;i++)if(!bg[i])fg++;if(fg<N*.12||fg>N*.96)return null;
   /* rellena agujeros pequeños dentro de la prenda y quita motas sueltas */
   const er=new Uint8Array(N);for(let i=0;i<N;i++)er[i]=bg[i];for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){const i=y*W+x;let s=0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++)s+=bg[i+dy*W+dx];er[i]=s>=5?1:0}
   /* borde suave: alfa según cuántos vecinos son fondo */
   let x0=W,y0=H,x1=0,y1=0;for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x;let s=0,n=0;for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++){const xx=x+dx,yy=y+dy;if(xx<0||yy<0||xx>=W||yy>=H)continue;s+=er[yy*W+xx];n++}
     const a=Math.round(255*(1-s/n));d[i*4+3]=a;if(a>40){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}}
-  if(x1<=x0||y1<=y0)return null;g.putImageData(im,0,0);
+  if(x1<=x0||y1<=y0||(x1-x0)*(y1-y0)<N*.15)return null;
+  {let solid=0,inb=0;for(let y=y0;y<=y1;y+=2)for(let x=x0;x<=x1;x+=2){inb++;if(d[(y*W+x)*4+3]>200)solid++}if(solid<inb*.3)return null}
+  g.putImageData(im,0,0);
   const pad=Math.round(Math.max(x1-x0,y1-y0)*.04),cx=Math.max(0,x0-pad),cy=Math.max(0,y0-pad),cw=Math.min(W,x1+pad)-cx,ch=Math.min(H,y1+pad)-cy;
   const o=document.createElement('canvas');o.width=cw;o.height=ch;o.getContext('2d').drawImage(c,cx,cy,cw,ch,0,0,cw,ch);
   return await new Promise(r=>o.toBlob(r,'image/png'))}
+window.espejoCutout=b=>cutout(b);
 async function garmentPhoto(file){const b=await shrink(file,1200);let cut=null;try{cut=await cutout(b)}catch(e){}return{blob:cut||b,cut:!!cut,orig:b}}
 
 function toast(m){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el)}el.textContent=m;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)}
@@ -730,7 +736,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-tutonext],
    Las fotos de las tiendas se piden a través de un proxy con permiso CORS para poder procesarlas; el recorte se guarda en la caché del navegador. */
 const CUT_MEM={},cutQ=[];let cutBusy=false;
 const proxied=u=>'https://images.weserv.nl/?url='+encodeURIComponent(String(u).replace(/^https?:\/\//,''))+'&w=700&h=800&fit=inside&output=png';
-async function cutOne(src){if(CUT_MEM[src]!==undefined)return CUT_MEM[src];let cache=null;try{cache=await caches.open('espejo-recortes')}catch(e){}
+async function cutOne(src){if(CUT_MEM[src]!==undefined)return CUT_MEM[src];let cache=null;try{cache=await caches.open('espejo-recortes-v2')}catch(e){}
   try{if(cache){const hit=await cache.match(src);if(hit){const b=await hit.blob();return CUT_MEM[src]=b.size?URL.createObjectURL(b):''}}
     const r=await fetch(proxied(src),{mode:'cors'});if(!r.ok)throw 0;const b=await r.blob(),cut=await cutout(b);
     if(cache)await cache.put(src,new Response(cut||new Blob([]),{headers:{'content-type':'image/png'}}));return CUT_MEM[src]=cut?URL.createObjectURL(cut):''}catch(e){return CUT_MEM[src]=''}}
