@@ -632,15 +632,78 @@ function buyVerdict(cat,cols,price){const harmonic=i=>{const f=CFAM[i.color]||[]
   const cpu=price>0?price/(USES[cat]||30):0;const has=simCloset(cols).length>0;
   const v=has?'think':(looks>=3&&(!price||cpu<=3))?'yes':'maybe';return{looks,cpu,v}}
 /* --- maleta y eventos --- */
-function planTrip(q){const d=+((q.match(/(\d+)\s*(d[ií]as|days|noches|nights)/i)||[])[1]||3),L=q.toLowerCase(),beach=/playa|beach|verano|summer|ibiza|caribe/.test(L),cold=/nieve|snow|invierno|winter|fr[ií]o|cold|esqu/.test(L),fancy=/boda|wedding|evento|event|gala|cena|dinner|fiesta|party/.test(L);
-  const pick=(c,k)=>closet.filter(i=>c.includes(i.categoria)).sort((a,b)=>wornStats(b.id).n-wornStats(a.id).n).slice(0,k);
-  const tops=pick(['top'],Math.max(2,Math.ceil(d*.6))),bots=pick(['bottom','falda'],Math.max(1,Math.ceil(d*.35))),dres=pick(['vestido'],fancy||beach?Math.max(1,Math.ceil(d*.3)):Math.ceil(d*.15)),shoes=pick(['calzado'],d>4?3:2),bags=pick(['bolso'],fancy?2:1),coats=cold||!beach?pick(['abrigo'],1):[];
-  const items=[...tops,...bots,...dres,...shoes,...bags,...coats],looks=tops.length*bots.length+dres.length;
-  const miss=[];if(!tops.length)miss.push('top');if(!bots.length)miss.push('bottom');if((fancy||beach)&&!dres.length)miss.push('vestido');if(!shoes.length)miss.push('calzado');if(cold&&!coats.length)miss.push('abrigo');if(!bags.length)miss.push('bolso');
-  return{d,items,looks,miss}}
-function renderTrip(q){const el=$('#tripRes');if(!q){el.innerHTML='';return}const r=planTrip(q);
-  const sug=r.miss.map(k=>sorted().filter(p=>inZone(p)&&p.categoria===k&&!nogusta.has(p.id))[0]).filter(Boolean);
-  el.innerHTML=`<p><b>${t('trip_sum',r.items.length,r.looks,r.d)}</b></p><div class="pick">${r.items.map(i=>`<span class="pick-i" style="display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);background:#fff;padding:6px 10px;font-size:13px"><span class="dot" style="background:${COLHEX[i.color]||'#a39181'}"></span>${esc(i.nombre)}</span>`).join('')}</div>${r.miss.length?`<p class="small" style="margin-top:12px">${t('trip_miss',r.miss.map(k=>t('cat_'+k).toLowerCase()).join(', '))}</p>${sug.length?`<div class="hscroll">${sug.map(card).join('')}</div>`:''}`:''}`}
+/* maleta: entiende el destino, las fechas y el plan (boda, playa, ciudad, nieve, trabajo), mira el clima real de ese sitio en ese mes y elige solo lo que pega */
+const MES_RX=[/ene(ro)?|jan(uary)?/,/feb(rero)?|feb(ruary)?/,/marzo|march|\bmar\b/,/abril|april|\babr\b|\bapr\b/,/mayo|\bmay\b/,/junio|june|\bjun\b/,/julio|july|\bjul\b/,/agosto|august|\bago\b|\baug\b/,/sept?iembre|september|\bsep\b/,/octubre|october|\boct\b/,/noviembre|november|\bnov\b/,/diciembre|december|\bdic\b|\bdec\b|navidad|christmas|nochevieja/];
+const WARM=/jersey|punto|knit|\blana\b|wool|cachemir|cashmere|merino|mohair|alpaca|cuello (vuelto|alto)|turtleneck|mock|c[aá]rdigan|cardigan|sudadera|sweatshirt|borrego|shearling|plumas|puffer|abrigo|coat|\bpana\b|corduroy|terciopelo|velvet|\bbota|boot|tweed|franela|flannel|fleece|polar|forrad|lined|manga larga|long.?sleeve/i;
+const LIGHT=/lino|linen|tirantes|tank|crop|camisole|sandalia|sandal|rafia|raffia|bikini|ba[ñn]ador|swim|\bshorts?\b|kaftan|caft[aá]n|chancla|flip|espadrille|alpargata|popel[ií]n|poplin|seersucker|palabra de honor|strapless|sin mangas|sleeveless|crochet|ganchillo/i;
+const FORMAL=/seda|silk|sat[eé]n|satin|encaje|lace|tul|tulle|organza|lentejuela|sequin|crep[eé]?|vestido (midi|largo)|midi dress|maxi|gown|tac[oó]n|heel|stiletto|clutch|cartera de mano|minaudi|blazer|traje|tocado|plisad|pleated|drapead|drape|terciopelo|velvet|kitten/i;
+const CASUAL=/vaquer|jeans?\b|denim|zapatilla|sneaker|camiseta|t-shirt|\btee\b|sudadera|hoodie|ch[aá]ndal|jogger|cargo|mochila|backpack|tote|shopper|polo|canvas|lona/i;
+const txtOf=i=>((i.nombre||'')+' '+(i.nombreEn||'')+' '+(i.marca||'')+' '+(typeof i.color==='string'?i.color:'')).toLowerCase();
+const isWhiteC=i=>typeof i.color==='number'?[1,2].includes(i.color):/blanc|white|crema|cream|marfil|ivory|ecru|crudo|off.?white/i.test(i.color||'');
+async function tripCtx(q){const L=q.toLowerCase();
+  let d=+((L.match(/(\d+)\s*(d[ií]as|days|noches|nights)/)||[])[1]||0);if(!d){if(/fin de semana|finde|weekend/.test(L))d=3;else if(/(\d+)\s*semanas?|(\d+)\s*weeks?/.test(L))d=7*+L.match(/(\d+)\s*(semanas?|weeks?)/)[1];else if(/una semana|a week|one week/.test(L))d=7;else if(/boda|wedding|evento|gala/.test(L)&&!/viaje|trip/.test(L))d=1;else d=4}
+  let mes=MES_RX.findIndex(r=>r.test(L));const mesDado=mes>=0;if(mes<0)mes=new Date().getMonth();
+  const plan={boda:/boda|wedding|bautizo|comuni[oó]n|gala|ceremonia|c[oó]ctel|cocktail|evento formal|black tie|etiqueta/.test(L),playa:/playa|beach|caribe|caribbean|punta cana|canc[uú]n|tulum|ibiza|mallorca|menorca|bali|maldiv|crucero|cruise|resort|piscina|pool/.test(L),nieve:/nieve|snow|esqu[ií]|ski|monta[ñn]a|mountain|aspen|andorra|alpes|alps/.test(L),trabajo:/trabajo|work|reuni[oó]n|meeting|congreso|conferencia|oficina|office|business/.test(L),cena:/cena|dinner|restaurante/.test(L),fiesta:/fiesta|party|noche|discoteca|club/.test(L)};
+  /* destino: nombres con mayúscula después de «en/a/to/in», o las palabras que queden */
+  const stop=/^(d[ií]as?|days?|noches?|nights?|semanas?|weeks?|de|del|la|el|los|las|en|a|al|to|in|for|para|por|un|una|viaje|trip|boda|wedding|fin|semana|finde|weekend|playa|beach|nieve|snow|campo|countryside|evento|event|cena|dinner|fiesta|party|trabajo|work|y|and|con|with|mi|my|amiga|amigo|hermana|prima|of|the|pleno|plena|mid|principios|finales|ceremonia|gala|esqu[ií]|mes|month|\d+)$/i;
+  const words=q.replace(/[«»"“”,.;:!?¿¡()]/g,' ').split(/\s+/).filter(w=>w&&!stop.test(w)&&!MES_RX.some(r=>r.test(w.toLowerCase())));
+  const cands=[];const cap=q.match(/(?:\ben|\ba|\bto|\bin|\bpor)\s+([A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñü'-]+(?:\s+(?:de\s+|del\s+)?[A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñü'-]+)*)/g);if(cap)cap.forEach(c=>cands.push(c.replace(/^\S+\s+/,'')));
+  if(words.length){cands.push(words.join(' '));for(let k=words.length;k>=1;k--)for(let a=0;a+k<=words.length;a++)cands.push(words.slice(a,a+k).join(' '))}
+  const fix={'nuevayork':'New York','nueva york':'New York','ny':'New York','nyc':'New York','punta cana':'Punta Cana'};
+  let geo=null;for(const c of [...new Set(cands)].slice(0,8)){const qq=fix[c.toLowerCase()]||c;if(qq.length<3)continue;try{const r=await (await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(qq)}&count=1&language=${LANG}`)).json();if(r.results&&r.results[0]){geo=r.results[0];break}}catch(e){}}
+  let wx=null;if(geo){try{const now=new Date(),y=now.getMonth()>mes||(now.getMonth()===mes&&now.getDate()>5)?now.getFullYear():now.getFullYear()-1,ld=new Date(y,mes+1,0).getDate(),mm=String(mes+1).padStart(2,'0');
+    const r=await (await fetch(`https://archive-api.open-meteo.com/v1/archive?latitude=${geo.latitude}&longitude=${geo.longitude}&start_date=${y}-${mm}-01&end_date=${y}-${mm}-${ld}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto`)).json();
+    const mx=r.daily.temperature_2m_max.filter(x=>x!=null),mn=r.daily.temperature_2m_min.filter(x=>x!=null),pr=r.daily.precipitation_sum.filter(x=>x!=null),av=a=>a.reduce((x,y)=>x+y,0)/Math.max(1,a.length);
+    wx={max:Math.round(av(mx)),min:Math.round(av(mn)),lluvia:pr.filter(x=>x>1).length}}catch(e){}}
+  let clima=wx?(wx.max>=27?'calor':wx.max>=20?'templado':wx.max>=12?'fresco':'frio'):plan.playa?'calor':plan.nieve?'frio':[11,0,1].includes(mes)?'fresco':[5,6,7].includes(mes)?'calor':'templado';
+  if(plan.nieve)clima='frio';
+  return{d,mes,mesDado,plan,geo,wx,clima}}
+function tripOk(i,c,formal){const x=txtOf(i);
+  if(c.clima==='calor'&&WARM.test(x)&&!/linen|lino/.test(x))return false;
+  if(c.clima==='frio'&&LIGHT.test(x)&&!(formal&&!/bikini|ba[ñn]ador|swim|\bshorts?\b|chancla|flip|lino|linen|rafia|raffia|crochet|ganchillo/.test(x)))return false;
+  if(c.clima==='fresco'&&/sandalia|sandal|chancla|bikini|ba[ñn]ador|\bshorts?\b/.test(x)&&!formal)return false;
+  if(c.plan.playa&&c.clima==='calor'&&/\bbota|boot|abrigo|coat/.test(x))return false;
+  return true}
+function eventFit(i,c){const x=txtOf(i);if(c.plan.boda&&isWhiteC(i)&&['vestido','top','falda','bottom'].includes(i.categoria))return false;if(CASUAL.test(x))return false;
+  if(['top','bottom','falda'].includes(i.categoria)&&!FORMAL.test(x))return false;if(i.categoria==='vestido'&&/sudadera|camiseta|t-shirt|vaquer|denim|polo/.test(x))return false;
+  if(i.categoria==='calzado'&&/zapatilla|sneaker|bota de agua|chancla|flip|clog|zueco|loafer|mocas/.test(x))return false;if(i.categoria==='bolso'&&/tote|shopper|mochila|xxl|canvas|lona/.test(x))return false;
+  if(i.categoria==='vestido'&&WARM.test(x)&&!/terciopelo|velvet/.test(x))return false;return true}
+function planTrip(c){const pool=closet.filter(i=>tripOk(i,c,false)),worn=i=>wornStats(i.id).n;
+  /* para el día: en calor, tejidos frescos; en frío, punto y lana; nada de fiesta (satén, clutch, tacón fino) salvo que haya cena o fiesta */
+  const pref=i=>{const x=txtOf(i);let v=0;if(c.clima==='calor'&&LIGHT.test(x))v+=2;if((c.clima==='frio'||c.clima==='fresco')&&WARM.test(x))v+=2;
+    if(FORMAL.test(x)&&!(c.plan.cena||c.plan.fiesta))v-=2;if(/clutch|minaudi|cartera de mano|tac[oó]n|heel|stiletto/.test(x))v-=3;if(c.plan.playa&&/rafia|raffia|sandalia plana|flat sandal|sandalias planas|alpargata|espadrille/.test(x))v+=2;if(c.plan.trabajo&&/blazer|americana|pantal[oó]n de (vestir|traje)|camisa/.test(x))v+=1.5;return v};
+  const pick=(cats,k,f=()=>true,used=new Set())=>pool.filter(i=>cats.includes(i.categoria)&&f(i)&&!used.has(i.id)).sort((a,b)=>pref(b)-pref(a)||worn(b)-worn(a)).slice(0,k);
+  const ev=c.plan.boda||c.plan.cena||c.plan.fiesta,used=new Set();let evento=[];
+  if(ev){const fp=closet.filter(i=>tripOk(i,c,true)&&eventFit(i,c)),ev2=i=>{const x=txtOf(i);return (FORMAL.test(x)?2:0)+(/\bbota|boot/.test(x)?-2:0)+(c.plan.boda&&/campo|countryside|jard|garden|finca/.test(c.q||'')&&/stiletto|aguja/.test(x)?-2:0)},fs=(cats)=>fp.filter(i=>cats.includes(i.categoria)).sort((a,b)=>ev2(b)-ev2(a))[0];
+    const dr=fs(['vestido']);const base=dr?[dr]:[fs(['top']),fs(['falda','bottom'])].filter(Boolean);evento=[...base,fs(['calzado']),fs(['bolso']),c.clima==='frio'?fs(['abrigo']):c.clima!=='calor'?fs(['chaqueta']):null,fs(['accesorio'])].filter(Boolean);evento.forEach(i=>used.add(i.id))}
+  const dias=Math.max(0,c.d-(c.plan.boda&&c.d<=1?1:0)),hot=c.clima==='calor';
+  const dia=dias?[...pick(['top'],Math.max(2,Math.ceil(dias*.6)),()=>true,used),...pick(['bottom','falda'],Math.max(1,Math.ceil(dias*(hot?.3:.4))),()=>true,used),...pick(['vestido'],hot||c.plan.playa?Math.max(1,Math.ceil(dias*.35)):Math.ceil(dias*.15),i=>!(c.plan.boda&&eventFit(i,c)&&evento.includes(i)),used),...pick(['calzado'],dias>4?3:2,()=>true,used),...pick(['bolso'],1,()=>true,used),...(c.clima==='frio'||c.clima==='fresco'?pick(['abrigo','chaqueta'],c.clima==='frio'?2:1,()=>true,used):c.clima==='templado'?pick(['chaqueta'],1,()=>true,used):[])]:[];
+  const has=(arr,cats)=>arr.some(i=>cats.includes(i.categoria));const miss=[],missEv=[];
+  if(ev){if(!has(evento,['vestido'])&&!(has(evento,['top'])&&has(evento,['falda','bottom'])))missEv.push('vestido');if(!has(evento,['calzado']))missEv.push('calzado');if(!has(evento,['bolso']))missEv.push('bolso');if(c.clima==='frio'&&!has(evento,['abrigo']))missEv.push('abrigo')}
+  if(dias){if(!has(dia,['top']))miss.push('top');if(!has(dia,['bottom','falda'])&&!has(dia,['vestido']))miss.push('bottom');if((hot||c.plan.playa)&&!has(dia,['vestido']))miss.push('vestido');if(!has(dia,['calzado']))miss.push('calzado');if(c.clima==='frio'&&!has(dia,['abrigo']))miss.push('abrigo')}
+  return{evento,dia,miss,missEv,looks:(dia.filter(i=>i.categoria==='top').length*dia.filter(i=>['bottom','falda'].includes(i.categoria)).length)+dia.filter(i=>i.categoria==='vestido').length}}
+function tripTips(c){const T=[];const es=LANG!=='en';
+  if(c.plan.boda)T.push(es?'A una boda nunca de blanco, crema ni marfil: es el color de la novia.':'Never wear white, cream or ivory to a wedding: that’s the bride’s colour.');
+  if(c.plan.boda&&c.clima!=='calor')T.push(es?'Lleva algo para cubrirte los hombros por la noche (chal, blazer o abrigo elegante).':'Bring something to cover your shoulders at night (wrap, blazer or smart coat).');
+  if(c.plan.boda&&/campo|countryside|jard[ií]n|garden|finca/.test(c.q))T.push(es?'Boda en el campo: mejor tacón ancho o cuña, que el tacón fino se clava en el césped.':'Country wedding: go for block heels or wedges, stilettos sink into grass.');
+  if(c.clima==='calor')T.push(c.plan.playa?(es?'Tejidos frescos (lino, algodón, seda), bañador, pareo, sombrero y gafas de sol. Sandalias planas para el día.':'Cool fabrics (linen, cotton, silk), swimsuit, cover-up, hat and sunglasses. Flat sandals for the day.'):(es?'Hace calor: tejidos frescos como lino, algodón y seda, y gafas de sol.':'It’s hot: cool fabrics like linen, cotton and silk, and sunglasses.'));
+  if(c.clima==='frio')T.push(es?'Viste por capas: punto fino debajo, jersey grueso y abrigo largo. Gorro, bufanda, guantes y botas con suela que agarre.':'Dress in layers: fine knit underneath, chunky sweater and long coat. Hat, scarf, gloves and boots with grip.');
+  if(c.clima==='fresco')T.push(es?'Entretiempo: una chaqueta o abrigo ligero y algo de punto para la noche.':'In-between weather: a light jacket or coat and some knitwear for the evening.');
+  if(c.wx&&c.wx.lluvia>=8)T.push(es?`Suele llover (unos ${c.wx.lluvia} días al mes): paraguas plegable y calzado que no sufra con el agua.`:`It often rains (about ${c.wx.lluvia} days a month): pack a folding umbrella and shoes that can handle water.`);
+  if(c.plan.trabajo)T.push(es?'Para el trabajo: una americana que combine con todo y un pantalón de vestir.':'For work: a blazer that goes with everything and smart trousers.');
+  return T}
+async function renderTrip(q){const el=$('#tripRes');if(!q){el.innerHTML='';return}el.innerHTML=`<p class="small">${LANG==='en'?'Checking the weather there…':'Mirando el clima de tu destino…'}</p>`;
+  const c=await tripCtx(q);c.q=q.toLowerCase();const r=planTrip(c),es=LANG!=='en';
+  const MN=t('months')||[];const lugar=c.geo?`${c.geo.name}${c.geo.country?', '+c.geo.country:''}`:'';
+  const cl={calor:es?'calor':'hot',templado:es?'templado':'mild',fresco:es?'fresco':'cool',frio:es?'frío':'cold'}[c.clima];
+  const head=`<p class="tripwx">${lugar?`<b>${esc(lugar)}</b> · `:''}${esc((MN[c.mes]||'').toLowerCase())}${c.wx?` · ${es?'entre':'between'} ${c.wx.min} ${es?'y':'and'} ${c.wx.max} °C`:''} · <b>${cl}</b>${c.plan.boda?` · ${es?'boda':'wedding'}`:''}${c.plan.playa?` · ${es?'playa':'beach'}`:''}${c.plan.nieve?` · ${es?'nieve':'snow'}`:''}</p>${!c.mesDado?`<p class="small">${es?'No me has dicho el mes; uso el actual. Escríbelo para afinar (p. ej. «en enero»).':'No month given; using the current one. Add it to fine-tune (e.g. “in January”).'}</p>`:''}`;
+  const chip=i=>`<span class="pick-i" style="display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);background:#fff;padding:6px 10px;font-size:13px"><span class="dot" style="background:${COLHEX[i.color]||'#a39181'}"></span>${esc(i.nombre)}</span>`;
+  const sugFor=(cats,formal)=>cats.map(k=>sorted().filter(p=>inZone(p)&&(k==='bottom'?['bottom','falda']:[k]).includes(p.categoria)&&!nogusta.has(p.id)&&tripOk(p,c,formal)&&(!formal||eventFit(p,c)))[0]).filter(Boolean);
+  const evTitle=c.plan.boda?(es?'Para la boda':'For the wedding'):c.plan.fiesta?(es?'Para la fiesta':'For the party'):(es?'Para la cena':'For the dinner');
+  const sEv=r.missEv.length?sugFor(r.missEv,true):[],sDia=r.miss.length?sugFor(r.miss,false):[];
+  el.innerHTML=head+(c.plan.boda||c.plan.cena||c.plan.fiesta?`<h4 class="triph">${evTitle}</h4>${r.evento.length?`<div class="pick">${r.evento.map(chip).join('')}</div>`:`<p class="small">${es?'No encuentro en tu armario nada apropiado para esto.':'Nothing in your wardrobe fits this.'}</p>`}${r.missEv.length?`<p class="small">${t('trip_miss',r.missEv.map(k=>t('cat_'+k).toLowerCase()).join(', '))}</p>${sEv.length?`<div class="hscroll">${sEv.map(card).join('')}</div>`:''}`:''}`:'')
+   +(r.dia.length||r.miss.length?`<h4 class="triph">${c.plan.boda||c.plan.cena||c.plan.fiesta?(es?'Para el resto del viaje':'For the rest of the trip'):(es?'Tu maleta':'Your suitcase')}</h4>${r.dia.length?`<p><b>${t('trip_sum',r.dia.length,r.looks,c.d)}</b></p><div class="pick">${r.dia.map(chip).join('')}</div>`:''}${r.miss.length?`<p class="small" style="margin-top:12px">${t('trip_miss',r.miss.map(k=>t('cat_'+k).toLowerCase()).join(', '))}</p>${sDia.length?`<div class="hscroll">${sDia.map(card).join('')}</div>`:''}`:''}`:'')
+   +`<ul class="triptips">${tripTips(c).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}
 /* --- vende lo que no usas --- */
 function forgotten(){const td=today();return closet.filter(i=>!i.keep&&(()=>{const w=wornStats(i.id);if(w.last)return daysBetween(w.last,td)>60;return i.creado&&daysBetween(i.creado,td)>60})())}
 function renderSell(){const el=$('#sell');if(!el)return;const f=forgotten();el.innerHTML=f.length?`<h3>${t('sell_h')}</h3><p class="small">${t('sell_p',f.length)}</p>${f.map(i=>`<div class="sellrow"><span>${i.marca?`<span class="brand">${esc(i.marca)}</span> `:''}${esc(i.nombre)}</span><span><button type="button" class="sm" data-sell="${esc(i.id)}">${t('sell_btn')}</button> <button type="button" class="ol sm" data-keep="${esc(i.id)}">${t('sell_keep')}</button></span></div>`).join('')}`:''}

@@ -370,3 +370,4 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .hscroll .card h3,.hscroll .card .nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .hscroll .card .fitn,.hscroll .card .pnote{display:none}.hscroll .card .brand{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brow input.need{border:2px solid #9e2a22}
+.tripwx{margin:14px 0 4px;font-size:15px}.triph{margin:20px 0 8px;font-weight:500;font-size:18px}.triptips{margin:18px 0 0;padding-left:20px;line-height:1.6;font-size:14px;color:var(--mut,#6b6259)}
