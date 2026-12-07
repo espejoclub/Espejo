@@ -321,3 +321,7 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .tico{font-family:'Cormorant Garamond',serif;font-size:56px;line-height:1;color:var(--acc);margin-bottom:6px}
 .tcard h2{font-size:34px;margin:4px 0 10px}.tcard p{line-height:1.6;color:#4a443e}
 .pc img.cutok,.mlook img.cutok{mix-blend-mode:normal}
+/* sub-pestañas en el móvil: no se encogen ni se solapan; se deslizan de lado */
+.subnav{flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+.subnav a{flex:0 0 auto}
+@media(max-width:600px){.subnav a{padding:12px 12px;font-size:12px;letter-spacing:.05em}.subnav{margin-left:-4px;margin-right:-4px}}
