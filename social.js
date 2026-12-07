@@ -37,6 +37,7 @@ function renderFriends() {
     ${friends.length ? `<p class="small" style="margin-top:12px"><b>${T('Tus amigas', 'Your friends')}</b></p>${friends.map(f => `<div class="sellrow"><span>${esc(nm(f))} <span class="small">· ${esc(top3((profiles[f] || {}).estilos) || '')}</span></span><span class="small">${(profiles[f] || {}).comparte_armario ? `<a class="lnk" href="#amigas-armario">${T('Ver su armario', 'See her wardrobe')}</a>` : T('No comparte armario', 'Not sharing wardrobe')}</span></div>`).join('')}` : `<p class="small">${T('Aún no tienes amig@s en Espejo.', 'No friends on Espejo yet.')}</p>`}
     ${reqOut.length ? `<p class="small">${T('Pendientes de aceptar', 'Waiting')}: ${reqOut.map(r => '@' + esc((profiles[r.para] || {}).alias || '')).join(', ')}</p>` : ''}
     <label class="small sotog"><input type="checkbox" id="soShare" ${me.comparte_armario ? 'checked' : ''}> ${T('Compartir mi armario con mis amig@s (para pedíroslo prestado)', 'Share my wardrobe with friends (so you can borrow)')}</label>
+    <label class="small sotog"><input type="checkbox" id="soAvisos" ${me.avisos_prestamo !== false ? 'checked' : ''}> ${T('Avisarme por correo cuando me pidan algo prestado o me respondan', 'Email me when someone asks to borrow or answers me')}</label>
     <label class="small sotog"><input type="checkbox" id="soFind" ${me.buscable ? 'checked' : ''}> ${T('Aparecer como gemel@ de estilo para otras usuari@s (solo se ve tu usuario y tus estilos)', 'Show me as a style twin to others (only your username and styles)')}</label>
     <h3 style="margin-top:22px">${T('Gemel@s de estilo', 'Style twins')}</h3>
     ${twins.length ? twins.map(([p, s]) => `<div class="sellrow"><span><b>@${esc(p.alias)}</b> <span class="small">· ${Math.round(s * 100)}% ${T('parecida', 'match')} · ${esc(top3(p.estilos))}</span></span><button class="ol sm" data-soreq="${esc(p.alias)}">${T('Añadir', 'Add')}</button></div>`).join('') : `<p class="small">${T('Cuando más gente use Espejo, aquí verás a las chicas con un estilo como el tuyo.', 'As more people join, you’ll see girls with a style like yours here.')}</p>`}`;
@@ -81,6 +82,23 @@ async function renderFriendsCloset() {
     + (Object.keys(byF).length ? (openF && byF[openF] ? friendView(openF, byF[openF], nm) : `<div class="fcovers">${Object.entries(byF).map(([f, its]) => { const ph = its.filter(i => i.foto).slice(0, 4); return `<button type="button" class="fcover" data-fopen="${esc(f)}"><div class="fcimg">${(ph.length ? ph : its.slice(0, 4)).map(i => `<span class="ph cut" data-sof="${esc(i.foto || '')}"><span class="tile" style="background:${COL[i.color] || '#a39181'}"></span></span>`).join('')}</div><b>${esc(nm(f))}</b><span class="small">${its.length} ${T('prendas', 'pieces')} · ${T('Ver armario', 'See wardrobe')} →</span></button>`; }).join('')}</div>`) : `<p class="small">${friends.length ? T('Tus amig@s aún no comparten su armario. Diles que activen «Compartir mi armario» en su cuenta.', 'Your friends aren’t sharing yet. Ask them to turn on “Share my wardrobe” in their account.') : T('Añade amig@s en tu cuenta (botón de arriba) para ver sus armarios.', 'Add friends in your account (top button) to see their wardrobes.')}</p>`);
   box.querySelectorAll('[data-sof]').forEach(async el => { const f = el.dataset.sof; if (!f) return; let u = null; if (f.startsWith('url:')) u = f.slice(4); else { const { data } = await sb.storage.from('compartidas').createSignedUrl(f, 3600); u = data && data.signedUrl; } if (u) el.innerHTML = `<img src="${esc(u)}" alt="" referrerpolicy="no-referrer">`; });
 }
+
+/* avisos de préstamos dentro de la web: una barra arriba en todas las pestañas y un número en Armario */
+async function loanCheck() {
+  const sb = sbx(), bar = $('#loanBar'); if (!bar) return; if (!sb || !uid()) { bar.innerHTML = ''; bar.hidden = true; setBadge(0); return; }
+  const { data } = await sb.from('prestamos').select('*').or(`duena.eq.${uid()},pide.eq.${uid()}`).order('creado', { ascending: false }).limit(30);
+  const L = data || [], toMe = L.filter(x => x.duena === uid() && x.estado === 'pendiente'), news = L.filter(x => x.pide === uid() && x.visto_pide === false && ['aceptado', 'rechazado'].includes(x.estado));
+  const nm = id => profiles[id] ? (profiles[id].nombre || '@' + profiles[id].alias) : T('Una amiga', 'A friend');
+  const rows = toMe.map(x => `<div class="lbrow"><span>📩 <b>${esc(nm(x.pide))}</b> ${T('te pide prestado', 'wants to borrow')} <b>${esc(x.item_nombre)}</b>${x.cuando ? ' · ' + esc(x.cuando) : ''}</span><span class="lbact"><button type="button" class="sm" data-loan="${x.id}|aceptado">${T('Sí', 'Yes')}</button> <button type="button" class="ol sm" data-loan="${x.id}|rechazado">${T('No', 'No')}</button></span></div>`)
+    .concat(news.map(x => `<div class="lbrow"><span>${x.estado === 'aceptado' ? '🎉 ' : ''}<b>${esc(nm(x.duena))}</b> ${x.estado === 'aceptado' ? T('te presta', 'is lending you') : T('no puede prestarte', 'can’t lend you')} <b>${esc(x.item_nombre)}</b></span><span class="lbact"><button type="button" class="ol sm" data-loanseen="${x.id}">${T('Vale', 'OK')}</button></span></div>`));
+  bar.innerHTML = rows.join(''); bar.hidden = !rows.length; setBadge(toMe.length + news.length);
+}
+function setBadge(n) { const a = document.querySelector('nav a[data-tab="armario"]'); if (!a) return; let b = a.querySelector('.lbadge'); if (!n) { if (b) b.remove(); return; } if (!b) { b = document.createElement('span'); b.className = 'lbadge'; a.appendChild(b); } b.textContent = n; }
+document.addEventListener('click', async e => { const b = e.target.closest('[data-loanseen]'); if (!b) return; await sbx().from('prestamos').update({ visto_pide: true }).eq('id', b.dataset.loanseen); loanCheck(); });
+document.addEventListener('espejo-auth', () => setTimeout(loanCheck, 800));
+document.addEventListener('visibilitychange', () => { if (!document.hidden) loanCheck(); });
+setInterval(() => { if (!document.hidden) loanCheck(); }, 90000);
+setTimeout(loanCheck, 2500);
 /* ---------- ¿cuál me pongo? (en Mi espejo) ---------- */
 let pollA = null, pollB = null;
 const voter = () => { let v = localStorage.getItem('espejo_votante'); if (!v) { v = (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now()); localStorage.setItem('espejo_votante', v); } return v; };
@@ -122,6 +140,7 @@ document.addEventListener('submit', async e => {
 });
 document.addEventListener('change', async e => {
   const sb = sbx(), el = e.target;
+  if (el.id === 'soAvisos') { await sb.from('perfiles_publicos').update({ avisos_prestamo: el.checked }).eq('user_id', uid()); return; }
   if (el.id === 'soShare' || el.id === 'soFind') { const k = el.id === 'soShare' ? 'comparte_armario' : 'buscable'; await sb.from('perfiles_publicos').update({ [k]: el.checked }).eq('user_id', uid()); if (el.id === 'soShare' && el.checked) { toast(T('Compartiendo tu armario…', 'Sharing your wardrobe…')); await syncCloset(true); toast(T('Tus amig@s ya pueden ver tu armario', 'Your friends can now see your wardrobe')); } load(); }
   if (el.id === 'pollA' || el.id === 'pollB') { const f = el.files[0]; if (!f) return; const b = await shrinkB(f); if (el.id === 'pollA') pollA = b; else pollB = b; renderPolls(); }
 });
@@ -136,7 +155,7 @@ document.addEventListener('click', async e => {
   if (b.dataset.soreq) addFriend(b.dataset.soreq);
   if (b.id === 'soInvite') { const txt = T(`¡Únete a Espejo y añádeme! Soy @${me.alias}`, `Join Espejo and add me! I’m @${me.alias}`), url = location.origin; if (navigator.share) { try { await navigator.share({ text: txt, url }); } catch (er) {} } else { try { await navigator.clipboard.writeText(txt + ' ' + url); toast(T('Invitación copiada', 'Invite copied')); } catch (er) {} } }
   if (b.dataset.borrow) { const [duena, item, nombre] = b.dataset.borrow.split('|'), cuando = prompt(T('¿Para cuándo la necesitas?', 'When do you need it?'), T('Este sábado', 'This Saturday')); if (cuando == null) return; const r = await sb.from('prestamos').insert({ duena, item_id: item, item_nombre: nombre, cuando }); toast(r.error ? r.error.message : T('¡Pedido! Tu amig@ lo verá en su armario.', 'Requested! Your friend will see it.')); renderFriendsCloset(); }
-  if (b.dataset.loan) { const [id, est] = b.dataset.loan.split('|'); await sb.from('prestamos').update({ estado: est }).eq('id', id); renderFriendsCloset(); }
+  if (b.dataset.loan) { const [id, est] = b.dataset.loan.split('|'); await sb.from('prestamos').update({ estado: est }).eq('id', id); renderFriendsCloset(); loanCheck(); }
   if (b.id === 'pollGo') { b.disabled = true; b.textContent = T('Subiendo…', 'Uploading…'); const id0 = Date.now().toString(36);
     const up = async (x, k) => { if (x.look) return 'look:' + JSON.stringify(x.look); const path = `${uid()}/${id0}_${k}.jpg`; const u = await sb.storage.from('votos').upload(path, x, { contentType: 'image/jpeg' }); if (u.error) throw u.error; return path; };
     let pa, pb; try { [pa, pb] = await Promise.all([up(pollA, 'a'), up(pollB, 'b')]); } catch (er) { toast(er.message); renderPolls(); return; }

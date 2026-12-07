@@ -92,6 +92,23 @@ Deno.serve(async (req) => {
   if (!BREVO || !FROM) return new Response(JSON.stringify(["Falta configurar BREVO_KEY y REMITENTE"]), { status: 500, headers: { ...CORS, "content-type": "application/json" } });
   let modo = u.searchParams.get("modo") || "", soloUser: string | null = null;
   const { data: sec } = await sb.rpc("cron_secret");
+  /* aviso por correo de préstamos: alguien te pide una prenda, o te responden */
+  const pid = u.searchParams.get("prestamo");
+  if (pid) {
+    if (!sec || req.headers.get("x-cron") !== sec) return new Response("no", { status: 401 });
+    const { data: L } = await sb.from("prestamos").select("*").eq("id", pid).maybeSingle(); if (!L) return new Response("sin préstamo");
+    const resp = u.searchParams.get("resp") === "1", to = resp ? L.pide : L.duena, from = resp ? L.duena : L.pide;
+    const { data: pf } = await sb.from("perfiles_publicos").select("user_id,nombre,alias,avisos_prestamo").in("user_id", [to, from]);
+    const meP = (pf || []).find((x: any) => x.user_id === to), otP = (pf || []).find((x: any) => x.user_id === from);
+    if (meP && meP.avisos_prestamo === false) return new Response("avisos desactivados");
+    const { data: au } = await sb.auth.admin.getUserById(to); const email = au?.user?.email; if (!email) return new Response("sin email");
+    const quien = otP ? (otP.nombre || "@" + otP.alias) : "Una amiga";
+    const txt = resp ? (L.estado === "aceptado" ? `¡${esc(quien)} te presta «${esc(L.item_nombre)}»!` : `${esc(quien)} no puede prestarte «${esc(L.item_nombre)}» esta vez.`) : `${esc(quien)} te pide prestado «${esc(L.item_nombre)}»`;
+    const inner = `<tr><td style="font-family:Georgia,serif;font-size:28px;text-align:center;padding:0 10px 12px">${txt}</td></tr>` + (!resp ? `<tr><td style="font-size:15px;line-height:1.6;text-align:center;color:#4a443e;padding:0 20px">${L.cuando ? "Para: <b>" + esc(L.cuando) + "</b><br>" : ""}${L.mensaje ? "«" + esc(L.mensaje) + "»<br>" : ""}Entra en Espejo para decirle que sí o que no.</td></tr>` : "");
+    const html = wrap(resp ? "Préstamos" : "Te piden prestado", inner, "", "prestamo").replace(/<tr><td align="center" style="font-size:11px;color:#8a8178;padding:22px 0">.*?<\/td><\/tr>/s, `<tr><td align="center" style="font-size:11px;color:#8a8178;padding:22px 0">Puedes desactivar estos avisos en tu cuenta de Espejo, en Amig@s.</td></tr>`).replace(`href="${URL_WEB}"`, `href="${URL_WEB}/#amigas-armario"`);
+    const err = BREVO && FROM ? await send(email, { subject: resp ? (L.estado === "aceptado" ? `${quien} te presta «${L.item_nombre}» ✦ Espejo` : `Respuesta a tu préstamo ✦ Espejo`) : `${quien} te pide prestado algo ✦ Espejo`, html }, "", "prestamo") : "sin brevo";
+    return new Response(err || "enviado");
+  }
   if (!sec || req.headers.get("x-cron") !== sec) {
     /* prueba: la propia usuaria, con su sesión, se manda el correo a sí misma */
     const jwt = (req.headers.get("authorization") || "").replace(/^Bearer /, ""); const { data: who } = await sb.auth.getUser(jwt); if (!who?.user) return new Response("no", { status: 401, headers: CORS }); soloUser = who.user.id;

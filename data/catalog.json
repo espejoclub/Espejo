@@ -2654,6 +2654,32 @@
    "visto": "2026-12-06",
    "alta": "2026-12-06",
    "foto": "modelo"
+  },
+  {
+   "id": "ss-ganni-navy-heavy-fleece-minidress",
+   "marca": "Ganni",
+   "nombre": "Vestido corto azul marino de felpa",
+   "nombreEn": "Navy heavy fleece minidress",
+   "categoria": "vestido",
+   "color": "azul marino",
+   "precioAntes": "$375",
+   "precio": "$94",
+   "precioEUR": 81,
+   "descuento": "-75%",
+   "tienda": "Ssense",
+   "region": "g",
+   "boutique": false,
+   "link": "https://www.ssense.com/en-us/women/product/ganni/navy-heavy-fleece-minidress/16973091",
+   "linkVerificado": true,
+   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/251144F052020_1/ganni-navy-heavy-fleece-minidress.jpg",
+   "foto": "producto",
+   "q": "Ganni Navy heavy fleece minidress Ssense",
+   "tallas": [
+    "XXS",
+    "XS"
+   ],
+   "visto": "2026-12-07",
+   "alta": "2026-12-07"
   }
  ]
 }

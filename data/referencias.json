@@ -1,4 +1,897 @@
 {
- "nota": "Prendas que le gustan a Isabel: sirven de guía de estilo para el catálogo semanal. Cada entrada: link (obligatorio), y si se quiere marca, nombre, categoria y comentario.",
- "prendas": []
+ "nota": "Prendas que le encantan a Isabel (su «catálogo humano»): guía principal de estilo para el catálogo semanal. Si alguna está rebajada, va con prioridad.",
+ "prendas": [
+  {
+   "link": "https://www.ssense.com/en-us/women/product/camilla-and-marc/tan-collins-trousers/13677971",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Camilla And Marc",
+   "nombre": "tan collins trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/blue-and-beige-snake-printed-midi-dress/14621351",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "blue and beige snake printed midi dress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/blue-floral-minidress/15920231",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "blue floral minidress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/diesel/white-1978-d-akemi-flare-jeans/18734791",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Diesel",
+   "nombre": "white 1978 d akemi flare jeans"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/pink-crab-t-shirt/19389221",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "pink crab t shirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/brown-crinkled-check-circle-miniskirt/18755401",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "brown crinkled check circle miniskirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/nothing-written/yellow-rola-linen-cardigan/19082091",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Nothing Written",
+   "nombre": "yellow rola linen cardigan"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/apc/black-georgia-denim-midi-skirt/18255351",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Apc",
+   "nombre": "black georgia denim midi skirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/agolde/black-beth-minidress/19415451",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Agolde",
+   "nombre": "black beth minidress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/blue-denim-ruffle-top/18755741",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "blue denim ruffle top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/khaki-printed-shiny-jersey-sleeveless-ruched-top/18755841",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "khaki printed shiny jersey sleeveless ruched top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/anine-bing/gray-fritz-jeans/18852711",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Anine Bing",
+   "nombre": "gray fritz jeans"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/paris-georgia/black-minimal-ruffle-tube-top/17283551",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Paris Georgia",
+   "nombre": "black minimal ruffle tube top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/holzweiler/beige-lt-track-maxi-skirt/17817531",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Holzweiler",
+   "nombre": "beige lt track maxi skirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/navy-heavy-fleece-minidress/16973091",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "navy heavy fleece minidress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/beaufille/black-imogen-maxi-skirt/17251021",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Beaufille",
+   "nombre": "black imogen maxi skirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/diesel/navy-1988-d-ark-regular-jeans/18735541",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Diesel",
+   "nombre": "navy 1988 d ark regular jeans"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/lisa-yang/taupe-the-lyra-top/17941461",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Lisa Yang",
+   "nombre": "taupe the lyra top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/dion-lee/off-white-bichrome-cardigan/14252621",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Dion Lee",
+   "nombre": "off white bichrome cardigan"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/agolde/khaki-delphi-slim-t-shirt/19630811",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Agolde",
+   "nombre": "khaki delphi slim t shirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/miss-sixty/black-knwls-edition-strap-tank-top/18971201",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Miss Sixty",
+   "nombre": "black knwls edition strap tank top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/rag-and-bone/tan-jolie-carpenter-lounge-pants/18642911",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Rag And Bone",
+   "nombre": "tan jolie carpenter lounge pants"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/rag-and-bone/off-white-jolie-carpenter-lounge-pants/18642921",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Rag And Bone",
+   "nombre": "off white jolie carpenter lounge pants"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/courreges/gray-buttoned-90s-rib-t-shirt/18824981",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Courreges",
+   "nombre": "gray buttoned 90s rib t shirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/brown-leopard-foil-print-denim-strap-minidress/16971601",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "brown leopard foil print denim strap minidress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/tonywack/green-brushed-mohair-v-neck-cardigan/19101731",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Tonywack",
+   "nombre": "green brushed mohair v neck cardigan"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/ganni/beige-check-minidress/16231391",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "beige check minidress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/le17septembre/brown-overwrap-wide-trousers/19069781",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Le17Septembre",
+   "nombre": "brown overwrap wide trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/aya-muse/gray-aelir-top/18887971",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Aya Muse",
+   "nombre": "gray aelir top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/beaufille/black-and-gold-baes-open-back-maxi-dress/17251141",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Beaufille",
+   "nombre": "black and gold baes open back maxi dress"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/courreges/beige-interlock-mini-shorts/15179121",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Courreges",
+   "nombre": "beige interlock mini shorts"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/gimaguas/gray-braid-sweater/19589551",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Gimaguas",
+   "nombre": "gray braid sweater"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/adidas-originals/yellow-japan-sneakers/19268451",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Adidas Originals",
+   "nombre": "yellow japan sneakers"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/monica-cordera/brown-merino-wool-tie-top/18833001",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Monica Cordera",
+   "nombre": "brown merino wool tie top"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/nanushka/beige-zaniah-trousers/17116531",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Nanushka",
+   "nombre": "beige zaniah trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/agolde/blue-low-slung-baggy-305-jeans/16815221",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Agolde",
+   "nombre": "blue low slung baggy 305 jeans"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/rag-and-bone/blue-phoebe-drawstring-wide-leg-jeans/19675771",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Rag And Bone",
+   "nombre": "blue phoebe drawstring wide leg jeans"
+  },
+  {
+   "link": "https://www.ssense.com/en-us/women/product/dunst/beige-argyle-crewneck-sweater/19641821",
+   "zona": "us",
+   "tienda": "ssense.com",
+   "marca": "Dunst",
+   "nombre": "beige argyle crewneck sweater"
+  },
+  {
+   "link": "https://shoponeonline.com/collections/sale/products/ulla-johnson-soffia-mini-dress-in-zinnia",
+   "zona": "us",
+   "tienda": "shoponeonline.com",
+   "nombre": "ulla johnson soffia mini dress in zinnia"
+  },
+  {
+   "link": "https://shoponeonline.com/collections/sale/products/mother-the-rerun-zip-sneak-in-ballad-blue",
+   "zona": "us",
+   "tienda": "shoponeonline.com",
+   "nombre": "mother the rerun zip sneak in ballad blue"
+  },
+  {
+   "link": "https://shoponeonline.com/collections/sale/products/mother-the-mid-rise-maven-sneak-in-blowing-in-the-wind",
+   "zona": "us",
+   "tienda": "shoponeonline.com",
+   "nombre": "mother the mid rise maven sneak in blowing in the wind"
+  },
+  {
+   "link": "https://shoponeonline.com/collections/sale/products/ulla-johnson-clio-knit-midi-skirt-in-hibiscus",
+   "zona": "us",
+   "tienda": "shoponeonline.com",
+   "nombre": "ulla johnson clio knit midi skirt in hibiscus"
+  },
+  {
+   "link": "https://shop.simon.com/products/silver-mama-starburst-earrings-925-sterling-silver?crpid=4715620991036",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "silver mama starburst earrings 925 sterling silver"
+  },
+  {
+   "link": "https://shop.simon.com/products/vine-cream-blouse?crpid=8574631149628",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "vine cream blouse"
+  },
+  {
+   "link": "https://shop.simon.com/products/light-brown-roni-ilan-sand-sleeveless-top-with-pleats?crpid=8574645436476",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "light brown roni ilan sand sleeveless top with pleats"
+  },
+  {
+   "link": "https://shop.simon.com/products/rame-dress-in-peach?crpid=8626859868220",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "rame dress in peach"
+  },
+  {
+   "link": "https://shop.simon.com/products/rustic-dream-sweater-mini-dress?crpid=8915769557052",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "rustic dream sweater mini dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/cosmos-maxi-dress-in-beige-multi?crpid=8915800031292",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "cosmos maxi dress in beige multi"
+  },
+  {
+   "link": "https://shop.simon.com/products/blossom-spell-woven-maxi-dress?crpid=8922434502716",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "blossom spell woven maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/tyra-long-sleeve-mini-dress-in-black?crpid=8968523251772",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "tyra long sleeve mini dress in black"
+  },
+  {
+   "link": "https://shop.simon.com/products/pilar-lace-print-mini-dress-in-merlot?crpid=8823310647356",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "pilar lace print mini dress in merlot"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-shell-garden-romper?crpid=15519963971644",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio shell garden romper"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-pink-richilieu-blouse?crpid=15516372271164",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio pink richilieu blouse"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-folk-floral-mini-dress?crpid=15519723159612",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio folk floral mini dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-linen-mini-dress-2?crpid=15520133087292",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio linen mini dress 2"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-mix-lace-stitch-cardigan?crpid=15519721881660",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio mix lace stitch cardigan"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-luna-blue-maxi-dress?crpid=15517765566524",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio luna blue maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-berry-garden-cream-mini-dress?crpid=15514939129916",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio berry garden cream mini dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-palm-dream-wrap-midi-dress?crpid=15519835521084",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio palm dream wrap midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-delicate-forest-linen-romper?crpid=15520074661948",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio delicate forest linen romper"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-denim-pant?crpid=15513308790844",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio denim pant"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-red-heart-blouse?crpid=15517432545340",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio red heart blouse"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-wonderful-bouquet-orange-maxi-dress?crpid=15516230090812",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio wonderful bouquet orange maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-rococo-flowers-cream-midi-skirt?crpid=15519869173820",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio rococo flowers cream midi skirt"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-garden-silhouette-black-mini-skirt?crpid=15515599962172",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio garden silhouette black mini skirt"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-boho-floral-scarf-navy-blue-blouse?crpid=15513187057724",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio boho floral scarf navy blue blouse"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-glam-tapestry-burgundy-laces-short-sleeve-maxi-dress?crpid=15515532066876",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio glam tapestry burgundy laces short sleeve maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-garden-delight-red-long-sleeve-midi-dress?crpid=15519717687356",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio garden delight red long sleeve midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-coconut-tree-flow-scarf-linen-blend-dress?crpid=15520160251964",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio coconut tree flow scarf linen blend dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-malu-winter-white-cutout-long-sleeve-maxi-dress?crpid=15515739553852",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio malu winter white cutout long sleeve maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-snake-garden-blue-long-sleeve-mini-dress?crpid=15513669861436",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio snake garden blue long sleeve mini dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-porcelain-garden-red-linen-midi-dress?crpid=15516173336636",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio porcelain garden red linen midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-boho-floral-scarf-navy-blue-midi-dress?crpid=15516382036028",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio boho floral scarf navy blue midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-guanacaste-sand-cut-out-sleeveless-midi-dress?crpid=15519971344444",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio guanacaste sand cut out sleeveless midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-royal-garden-cream-long-sleeve-crochet-midi-dress?crpid=15517393125436",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio royal garden cream long sleeve crochet midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-paisley-scarf-cream-long-sleeve-maxi-dress?crpid=15517371039804",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio paisley scarf cream long sleeve maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-aura-floral-sand-midi-skirt?crpid=8854205136956",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio aura floral sand midi skirt"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-wonder-rio-sand-sleeveless-linen-maxi-jumpsuit?crpid=15520192757820",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio wonder rio sand sleeveless linen maxi jumpsuit"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-pink-richilieu-maxi-dress?crpid=15517287448636",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio pink richilieu maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-ainika-delicate-off-white-blouse?crpid=15516413952060",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio ainika delicate off white blouse"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-luang-red-mini-dress?crpid=15515540652092",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio luang red mini dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-black-twisted-cup-midi-dress?crpid=15513405620284",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio black twisted cup midi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-porcelain-garden-red-linen-midi-skirt?crpid=15513475973180",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio porcelain garden red linen midi skirt"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-berry-garden-red-long-sleeve-pleated-maxi-dress?crpid=9043093717052",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio berry garden red long sleeve pleated maxi dress"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-berry-garden-black-shorts?crpid=9042549440572",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio berry garden black shorts"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-tiny-flowers-pink-canvas-ballon-pant?crpid=8952141873212",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio tiny flowers pink canvas ballon pant"
+  },
+  {
+   "link": "https://shop.simon.com/products/farm-rio-macrame-leather-mule?crpid=8952415748156",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "farm rio macrame leather mule"
+  },
+  {
+   "link": "https://shop.simon.com/products/wide-leg-high-rise-pants-in-light-denim?crpid=15458334703676",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "wide leg high rise pants in light denim"
+  },
+  {
+   "link": "https://shop.simon.com/products/agua-by-agua-bendita-pasiflora-crop-top?crpid=7324930179132",
+   "zona": "us",
+   "tienda": "shop.simon.com",
+   "nombre": "agua by agua bendita pasiflora crop top"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/bec-and-bridge/black-gab-camisole/14120071",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Bec And Bridge",
+   "nombre": "black gab camisole"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/skims/pink-cotton-jersey-one-shoulder-top/18852041",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Skims",
+   "nombre": "pink cotton jersey one shoulder top"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/ganni/blue-and-beige-snake-printed-midi-dress/14621351",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Ganni",
+   "nombre": "blue and beige snake printed midi dress"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/totme/beige-single-shoulder-maxi-dress/13312131",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Totme",
+   "nombre": "beige single shoulder maxi dress"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/r2w/blue-hatty-tapered-jeans/18324371",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "R2W",
+   "nombre": "blue hatty tapered jeans"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/rag-and-bone/navy-avery-midi-skirt/14578611",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Rag And Bone",
+   "nombre": "navy avery midi skirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/camilla-and-marc/tan-collins-trousers/13677971",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Camilla And Marc",
+   "nombre": "tan collins trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/mugler/black-illusion-bodysuit/12226701",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Mugler",
+   "nombre": "black illusion bodysuit"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/dion-lee/off-white-bichrome-cardigan/14252621",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Dion Lee",
+   "nombre": "off white bichrome cardigan"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/beaufille/tan-ulla-trousers/13773461",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Beaufille",
+   "nombre": "tan ulla trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/balmain/brown-mini-monogram-minidress/14338021",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Balmain",
+   "nombre": "brown mini monogram minidress"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/the-attico/purple-devon-mules/13307931",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "The Attico",
+   "nombre": "purple devon mules"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/the-attico/blue-abra-denim-miniskirt/13307261",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "The Attico",
+   "nombre": "blue abra denim miniskirt"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/youth/gray-asymmetric-faux-leather-midi-dress/14157211",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Youth",
+   "nombre": "gray asymmetric faux leather midi dress"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/bite-studios/taupe-naked-back-maxi-dress/14943451",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Bite Studios",
+   "nombre": "taupe naked back maxi dress"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/han-kjobenhavn/beige-baggy-trousers/14086031",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Han Kjobenhavn",
+   "nombre": "beige baggy trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/lanvin/gray-wool-peacoat/18216641",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Lanvin",
+   "nombre": "gray wool peacoat"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/r13/gray-wide-leg-trousers/17951461",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "R13",
+   "nombre": "gray wide leg trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/beaufille/black-celeste-trousers/15216081",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "Beaufille",
+   "nombre": "black celeste trousers"
+  },
+  {
+   "link": "https://www.ssense.com/en-es/women/product/r13/brown-relaxed-trousers/16563781",
+   "zona": "eu",
+   "tienda": "ssense.com",
+   "marca": "R13",
+   "nombre": "brown relaxed trousers"
+  },
+  {
+   "link": "https://www.otrium.es/product/rizzo-boot-black",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "rizzo boot black"
+  },
+  {
+   "link": "https://www.otrium.es/product/short-sleeves-shirt-blue",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "short sleeves shirt blue"
+  },
+  {
+   "link": "https://www.otrium.es/product/hip-camel",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "hip camel"
+  },
+  {
+   "link": "https://www.otrium.es/product/riley-sparkle-rib-collar-khaki-green",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "riley sparkle rib collar khaki green"
+  },
+  {
+   "link": "https://www.otrium.es/product/rib-vest-white",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "rib vest white"
+  },
+  {
+   "link": "https://www.otrium.es/product/sweater-cardigan-oatmeal-heather-2",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "sweater cardigan oatmeal heather 2"
+  },
+  {
+   "link": "https://www.otrium.es/product/striped-craft-stitch-top-khaki-green-black",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "striped craft stitch top khaki green black"
+  },
+  {
+   "link": "https://www.otrium.es/product/striped-craft-stitch-top-ivory-black",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "striped craft stitch top ivory black"
+  },
+  {
+   "link": "https://www.otrium.es/product/argyle-c-neck-sweater-burgundy",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "argyle c neck sweater burgundy"
+  },
+  {
+   "link": "https://www.otrium.es/product/cable-stitch-jumper-ivory",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "cable stitch jumper ivory"
+  },
+  {
+   "link": "https://www.otrium.es/product/nix-tee-chalk-white",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "nix tee chalk white"
+  },
+  {
+   "link": "https://www.otrium.es/product/malo-sweater-anthracite",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "malo sweater anthracite"
+  },
+  {
+   "link": "https://www.otrium.es/product/ribcage-bell-jeans-6",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "ribcage bell jeans 6"
+  },
+  {
+   "link": "https://www.otrium.es/product/crew-neck-cardigan-seal-brown-stonewash-caramel-cafe",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "crew neck cardigan seal brown stonewash caramel cafe"
+  },
+  {
+   "link": "https://www.otrium.es/product/sandals-gold",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "sandals gold"
+  },
+  {
+   "link": "https://www.otrium.es/product/pantalon-erell-ecru",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "pantalon erell ecru"
+  },
+  {
+   "link": "https://www.otrium.es/product/long-sleeves-top-black-7",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "long sleeves top black 7"
+  },
+  {
+   "link": "https://www.otrium.es/product/yellow-capri-floral-mini-dress-short-sleeve",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "yellow capri floral mini dress short sleeve"
+  },
+  {
+   "link": "https://www.otrium.es/product/kaya-batu-dress-deep-khaki-green",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "kaya batu dress deep khaki green"
+  },
+  {
+   "link": "https://www.otrium.es/product/dress-louvain-black-grey-ecru-black-grey-ecru",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "dress louvain black grey ecru black grey ecru"
+  },
+  {
+   "link": "https://www.otrium.es/product/animal-printed-lace-top-blue",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "animal printed lace top blue"
+  },
+  {
+   "link": "https://www.otrium.es/product/cotton-dress-blue-3",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "cotton dress blue 3"
+  },
+  {
+   "link": "https://www.otrium.es/product/sem-blazer-caramel-print",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "sem blazer caramel print"
+  },
+  {
+   "link": "https://www.otrium.es/product/giovana-beige-natural-white",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "giovana beige natural white"
+  },
+  {
+   "link": "https://www.otrium.es/product/blue-heart-white",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "blue heart white"
+  },
+  {
+   "link": "https://www.otrium.es/product/avezzano-abito-full-paillettes-blue-bright-blue-multi-colour",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "avezzano abito full paillettes blue bright blue multi colour"
+  },
+  {
+   "link": "https://www.otrium.es/product/cliff-black-4",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "cliff black 4"
+  },
+  {
+   "link": "https://www.otrium.es/product/toucans-scarf-cream-mini-dress",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "toucans scarf cream mini dress"
+  },
+  {
+   "link": "https://www.otrium.es/product/savana-dream-caramel-strapless-buttonned-midi-dres",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "savana dream caramel strapless buttonned midi dres"
+  },
+  {
+   "link": "https://www.otrium.es/product/romantic-crepe-short-backless-dress-with-frills-black",
+   "zona": "eu",
+   "tienda": "otrium.es",
+   "nombre": "romantic crepe short backless dress with frills black"
+  }
+ ]
 }
