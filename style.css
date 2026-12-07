@@ -362,7 +362,10 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .fcovers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:12px}.fcover{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:0;background:none;border:0;text-align:left;cursor:pointer;color:var(--ink)}
 .fcimg{display:grid;grid-template-columns:1fr 1fr;gap:3px;width:100%;aspect-ratio:1;background:#fff;padding:6px;border:1px solid var(--line)}.fcimg .ph{display:block;width:100%;height:100%;overflow:hidden}.fcimg img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}.fcimg .tile{display:block;width:100%;height:100%}
 .fcover b{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:500;margin-top:4px}
-.hsh{margin:22px 0 8px;font-weight:500}.hscroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}.hscroll .ccard{flex:0 0 46%;max-width:200px;scroll-snap-align:start}
+.hsh{margin:22px 0 8px;font-weight:500}.fscroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}.fscroll .ccard{flex:0 0 46%;max-width:200px;scroll-snap-align:start}
 .brow .bx{align-self:start;width:36px;min-height:36px;padding:0;background:none;border:0;color:var(--mut,#8a8178);font-size:24px}.brow .lnkbtn{align-self:flex-start}
 .loanbar{background:#3b2418;color:#f3eadf;padding:8px 14px;font-size:14px}.lbrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;max-width:1100px;margin:0 auto;padding:4px 0}.lbrow b{color:#fff;font-weight:500}.lbact{display:flex;gap:6px}.loanbar .sm{min-height:34px;padding:0 14px;background:#f3eadf;color:#1c1b19;border-color:#f3eadf}.loanbar .ol{background:none;color:#f3eadf}
 .lbadge{display:inline-block;min-width:18px;height:18px;margin-left:5px;padding:0 5px;border-radius:9px;background:#9e2a22;color:#fff;font-size:11px;line-height:18px;text-align:center;vertical-align:2px}
+/* tarjetas de la fila «Chollos para ti»: compactas, nombre en 2 líneas y sin textos largos */
+.hscroll .card h3,.hscroll .card .nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hscroll .card .fitn,.hscroll .card .pnote{display:none}.hscroll .card .brand{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
