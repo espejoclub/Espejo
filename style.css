@@ -230,3 +230,4 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .buybox{border:1px solid var(--line);padding:14px;margin:16px 0;background:#fbf8f3}.buybox h3{margin:0 0 8px}.buybox input{width:110px;min-height:38px;border:1px solid var(--line);padding:0 8px;margin-left:6px}
 #tonoSel{display:block;margin-top:8px;min-height:42px}
 .filters>#ordChips{margin-left:16px;margin-right:16px}.filters .szc{padding-left:2px}
+.fclear{display:flex;justify-content:flex-end;border-top:1px solid var(--line);padding:12px 0 14px;margin-top:4px}
