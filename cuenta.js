@@ -85,7 +85,10 @@ async function renderMail() {
   $('#mailTest').addEventListener('click', async () => { $('#mailSt').textContent = T('wait'); await sync(); const { data: s } = await sb.auth.getSession(); if (!data) await sb.from('correos').upsert({ user_id: user.id, semanal: false, mensual: false });
     try { const r = await fetch('https://tkehibbffgjazoegwuoz.supabase.co/functions/v1/correos?prueba=1', { method: 'POST', headers: { authorization: 'Bearer ' + s.session.access_token } }); const j = await r.json(); $('#mailSt').textContent = (j || []).map(x => String(x).replace('enviado', en() ? 'sent' : 'enviado').replace('sin datos', en() ? 'no data yet' : 'aún sin datos')).join(' · '); } catch (e) { $('#mailSt').textContent = T('err') + e.message; } });
 }
+function acctBtn() { const b = $('#acctBtn'), l = $('#acctLbl'); if (!b || !l) return; if (user) { b.classList.add('on'); const n = (user.email || '').split('@')[0]; l.textContent = en() ? 'My account' : (n.length > 9 ? 'Mi cuenta' : n); b.title = user.email; } else { b.classList.remove('on'); l.textContent = en() ? 'Log in' : 'Entrar'; b.title = en() ? 'Log in or create your account' : 'Entra o crea tu cuenta'; } }
+document.addEventListener('click', e => { if (!e.target.closest('[data-acct]')) return; setTimeout(() => { const c = $('#cuenta'); if (!c) return; c.scrollIntoView({ behavior: 'smooth', block: 'start' }); c.classList.add('hl'); setTimeout(() => c.classList.remove('hl'), 1600); const m = $('#accMail'); if (m) m.focus({ preventScroll: true }); }, 250); });
 function render() {
+  acctBtn();
   const box = $('#cuenta'); if (!box) return;
   box.innerHTML = user
     ? `<h3>${T('h')}</h3><p class="small">${T('as')} <b style="color:var(--ink)">${user.email}</b></p><p class="status" id="accSt"></p><button type="button" class="ol sm" id="accOut">${T('out')}</button>`

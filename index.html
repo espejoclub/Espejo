@@ -29,6 +29,7 @@
   <a class="logo" href="/" onclick="event.preventDefault();espejoUpdate()">Espejo</a>
   <nav><a href="#inicio" data-tab="inicio" data-t="nav_home">Inicio</a><a href="#rebajas" data-tab="rebajas" class="navsale"><span data-t="nav_sale">Chollos</span><span class="nbadge" id="saleBadge"></span></a><a href="#probador" data-tab="probador" data-t="nav_prob">Probador</a><a href="#espejo" data-tab="espejo" data-t="nav_mirror">Lookbook</a><a href="#armario" data-tab="armario" data-t="nav_closet">Armario</a><a href="#tejidos" data-tab="tejidos" data-t="sub_fab">Tejidos</a><a href="#perfil" data-tab="perfil" data-t="nav_profile">Perfil</a><a href="#favoritos" data-tab="favoritos" class="navfav" aria-label="Favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="nbadge" id="favBadge"></span></a></nav>
   <div class="hctl">
+    <a href="#perfil" id="acctBtn" class="acctbtn" data-acct="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20c.9-3.7 3.8-5.6 7.2-5.6s6.3 1.9 7.2 5.6"/></svg><span id="acctLbl">Entrar</span></a>
     <select id="pais" data-ta="country" aria-label="País"></select>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
   </div>
@@ -188,6 +189,7 @@
   <div class="chips" id="modeChips"></div>
   <p class="small" id="modeNote"></p>
   <p class="hidden-line"><label><input type="checkbox" id="oAll"> <span data-t="show_all">Ver también lo que no encaja</span></label><span id="oHidden"></span></p>
+  <div class="sbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><input id="sQ" type="search" enterkeyhint="search" autocomplete="off" data-tp="s_ph" placeholder="Busca: vestido verde, Ulla Johnson, bailarinas…" aria-label="Buscar en Chollos"><button type="button" id="sQx" class="sqx" aria-label="Borrar búsqueda" hidden>×</button></div>
   <div class="chips" id="catChips"></div>
   <details class="filters" id="filtros"><summary><span data-t="filter">Filtrar</span> <span class="fcount" id="fCount"></span></summary>
     <p class="small" data-t="sort_by">Ordenar por</p>
@@ -223,8 +225,8 @@
       <div><label data-t="size_jeans">Talla de vaquero</label><div class="chips szc" id="tVaq"></div></div>
       <div><label data-t="size_shoes">Número de calzado</label><div class="chips szc" id="tCal"></div></div>
     </div>
-    <p class="small" style="margin-top:18px" data-t="max_p">Precio máximo por prenda, en euros (vacío = sin límite)</p>
-    <div class="row" id="maxRow"></div>
+    <div class="maxall"><label for="m_all" data-t="max_all">Tu presupuesto máximo por prenda (€)</label><input id="m_all" type="number" inputmode="numeric" min="0" step="10" data-tp="no_limit" placeholder="Sin límite"><p class="small" data-t="max_all_p">Déjalo vacío si no quieres límite. No verás prendas más caras que esto.</p></div>
+    <details class="maxmore"><summary data-t="max_more">Afinar por tipo de prenda (opcional)</summary><p class="small" data-t="max_p2">Si pones un precio aquí, manda sobre el general para ese tipo de prenda.</p><div class="row" id="maxRow"></div></details>
     <button type="submit" style="margin-top:16px" data-t="save">Guardar</button>
     <p class="status" id="perfSt"></p>
   </form>
