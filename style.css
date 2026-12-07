@@ -201,3 +201,11 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .dimg{aspect-ratio:3/4;background:#f3f0ea;display:flex}.dimg img{width:100%;height:100%;object-fit:contain;padding:6%}
 .dcard input,.dcard select{min-height:38px;border:1px solid var(--line);background:#fff;padding:0 8px;font-size:15px;width:100%}
 .dsame{display:flex;gap:6px;align-items:center;margin:0}
+
+.delshot{margin-left:8px}
+.cands{display:grid;grid-auto-flow:column;grid-auto-columns:84px;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0}
+.cands::-webkit-scrollbar{display:none}
+.cand{display:flex;flex-direction:column;gap:3px;background:#fff;border:1px solid var(--line);padding:4px;text-transform:none;letter-spacing:0;font-size:11px;color:var(--ink);min-height:0;text-align:left}
+.cand.on{border:2px solid var(--ink)}
+.cimg{aspect-ratio:3/4;display:flex;background:#f6f3ee;overflow:hidden}.cimg img{width:100%;height:100%;object-fit:contain}.cimg .tile{font-size:9px}
+.cpr{color:var(--sale)}

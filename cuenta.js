@@ -1,7 +1,7 @@
 /* Espejo · cuentas y copia en la nube (Supabase). Sin cuenta, todo sigue funcionando solo en el dispositivo. */
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const sb = createClient('https://tkehibbffgjazoegwuoz.supabase.co', 'sb_publishable_5Q6ClI-hlSY7SPGqmZj0XQ_94rPVbJf');
-const KEYS = ['espejo_gusto','espejo_nogusta','espejo_favprecio','espejo_looksfav','espejo_looksno','espejo_vistos','espejo_armario','espejo_diario','espejo_favs','espejo_insp','espejo_paleta','espejo_perfil','espejo_cc','espejo_lang'];
+const KEYS = ['espejo_borradas','espejo_gusto','espejo_nogusta','espejo_favprecio','espejo_looksfav','espejo_looksno','espejo_vistos','espejo_armario','espejo_diario','espejo_favs','espejo_insp','espejo_paleta','espejo_perfil','espejo_cc','espejo_lang'];
 const en = () => (localStorage.getItem('espejo_lang') || '"es"').includes('en');
 const T = k => ({
   h: en() ? 'Your account' : 'Tu cuenta',
@@ -33,7 +33,10 @@ async function syncPhotos() {
   let changed = false;
   const { data: rem, error } = await sb.storage.from('fotos').list(user.id, { limit: 1000 });
   if (error) throw error;
+  const gone = JSON.parse(localStorage.getItem('espejo_borradas') || '[]');
   const remote = new Set((rem || []).map(f => f.name)), local = new Set(await localKeys());
+  const del = gone.filter(k => remote.has(k)); if (del.length) { await sb.storage.from('fotos').remove(del.map(k => `${user.id}/${k}`)); del.forEach(k => remote.delete(k)); }
+  gone.forEach(k => remote.delete(k));
   for (const k of local) if (!remote.has(k)) { const b = await getP(k); if (b) { const r = await sb.storage.from('fotos').upload(`${user.id}/${k}`, b, { upsert: true, contentType: 'image/jpeg' }); if (r.error) throw r.error; } }
   for (const n of remote) if (!local.has(n)) { const { data } = await sb.storage.from('fotos').download(`${user.id}/${n}`); if (data) { await putP(n, data); changed = true; } }
   return changed;
