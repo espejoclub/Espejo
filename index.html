@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Espejo · Outfits y rebajas de boutique</title>
-<meta name="description" content="Outfits creados para tu estilo con prendas de calidad rebajadas en boutiques y tiendas de diseñador.">
+<title>Espejo · Lujo a tu precio</title>
+<meta name="description" content="Organiza tu armario, crea outfits con tus prendas y descubre chollos de diseñador elegidos para tu estilo. Gratis.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -12,6 +12,18 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Espejo">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Espejo">
+<meta property="og:title" content="Espejo · Lujo a tu precio">
+<meta property="og:description" content="Organiza tu armario, crea outfits con tus prendas y descubre chollos de diseñador elegidos para tu estilo. Gratis.">
+<meta property="og:image" content="https://espejo-dri.pages.dev/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://espejo-dri.pages.dev/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Espejo · Lujo a tu precio">
+<meta name="twitter:description" content="Organiza tu armario, crea outfits y descubre chollos de diseñador elegidos para tu estilo.">
+<meta name="twitter:image" content="https://espejo-dri.pages.dev/og.jpg">
 </head><body>
 <header>
   <a class="logo" href="#inicio">Espejo</a>
@@ -91,7 +103,8 @@
     </ol>
     <p class="tipday" data-t="g_tip">Lo más fácil: sube día a día lo que te vas poniendo. Y si te ves con ganas, hazlo por secciones: primero todos los jerséis, luego todos los pantalones, después vestidos, zapatos, bolsos…</p>
   </details>
-  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
+  <p class="small" data-t="c_multi">Puedes elegir varias fotos a la vez: cada una será una prenda del tipo que elijas.</p>
+  <form class="addf panel" id="addCloset"><input id="cNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="cCat" aria-label="Tipo"></select><select id="cCol" aria-label="Color"></select><input id="cMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="cFoto" id="cFotoL" data-t="c_photo">Foto de la prenda</label><input id="cFoto" type="file" accept="image/*" multiple hidden><button type="submit" class="sm" data-t="add">Añadir</button></form><input id="cFotoEdit" type="file" accept="image/*" hidden>
   <div class="chips" id="closetChips" style="margin-top:18px"></div>
   <div id="closetList"></div>
   <div class="panel" id="sell" style="margin-top:28px"></div>

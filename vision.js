@@ -92,3 +92,11 @@ export async function lookbook(blob, bg = '#f1ece4') {
   og.drawImage(p, 0, 0);
   return await new Promise(res => o.toBlob(res, 'image/jpeg', .9));
 }
+/* qué prenda es una foto (para «¿Has visto algo que te encanta?») */
+export async function classify(blob) {
+  const { cls } = await load(); if (!cls) return null;
+  const im = await decode(blob); const c = document.createElement('canvas'); const k = Math.min(1, 512 / Math.max(im.naturalWidth, im.naturalHeight)); c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+  const cats = cls.classify(c).classifications[0].categories;
+  for (const ct of cats) { const m = MAP[(ct.categoryName || '').toLowerCase()]; if (m && ct.score > .12) return { cat: m[0], es: m[1], en: m[2], fem: m[3], score: ct.score }; }
+  return null;
+}

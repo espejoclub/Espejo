@@ -332,3 +332,6 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .tverd p{margin:6px 0 0;font-size:14px;line-height:1.5}.tsc{font-family:'Cormorant Garamond',serif;font-size:48px;line-height:1;min-width:84px}.tsc small{font-size:20px;color:var(--mut)}
 .tfib p{font-size:14px;line-height:1.5;margin:6px 0}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}.tcardg{background:#fff;border:1px solid var(--line);padding:14px}.tcardg b{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500}.tcardg p{margin:6px 0 0;font-size:14px;line-height:1.5}
+.crmodes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.wornbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#eef3ec;border-left:3px solid #3e5a3f;padding:10px 12px;margin-bottom:14px;font-size:14px}
+.votebox{z-index:80}
+.pollimgs button{border:0!important;background:none!important;padding:0!important}
