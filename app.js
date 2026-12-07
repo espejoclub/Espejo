@@ -700,6 +700,18 @@ function endTuto(){$('#tuto').hidden=true;ls.set('espejo_tuto',1);if(!gusto.q&&!
 document.addEventListener('click',e=>{const b=e.target.closest('[data-tutonext],[data-tutoprev],[data-tutoskip],[data-tuto]');if(!b)return;
   if(b.dataset.tuto){tutoI=0;renderTuto();return}if(b.dataset.tutoskip){endTuto();return}if(b.dataset.tutoprev){tutoI--;renderTuto();return}if(tutoI<TUTO.length-1){tutoI++;renderTuto()}else endTuto()});
 
+/* ---------- fondos limpios en los collages: recorta el fondo de las fotos de Chollos (en el móvil, gratis) ----------
+   Las fotos de las tiendas se piden a través de un proxy con permiso CORS para poder procesarlas; el recorte se guarda en la caché del navegador. */
+const CUT_MEM={},cutQ=[];let cutBusy=false;
+const proxied=u=>'https://images.weserv.nl/?url='+encodeURIComponent(String(u).replace(/^https?:\/\//,''))+'&w=700&h=800&fit=inside&output=png';
+async function cutOne(src){if(CUT_MEM[src]!==undefined)return CUT_MEM[src];let cache=null;try{cache=await caches.open('espejo-recortes')}catch(e){}
+  try{if(cache){const hit=await cache.match(src);if(hit){const b=await hit.blob();return CUT_MEM[src]=b.size?URL.createObjectURL(b):''}}
+    const r=await fetch(proxied(src),{mode:'cors'});if(!r.ok)throw 0;const b=await r.blob(),cut=await cutout(b);
+    if(cache)await cache.put(src,new Response(cut||new Blob([]),{headers:{'content-type':'image/png'}}));return CUT_MEM[src]=cut?URL.createObjectURL(cut):''}catch(e){return CUT_MEM[src]=''}}
+function cutBoards(){document.querySelectorAll('.board .pc img:not([data-cut]),.mlook img:not([data-cut])').forEach(im=>{const src=im.getAttribute('src')||'';im.dataset.cut='1';if(!/^https:/.test(src))return;cutQ.push(im)});runCut()}
+async function runCut(){if(cutBusy)return;cutBusy=true;while(cutQ.length){const im=cutQ.shift(),src=im.getAttribute('src');const u=await cutOne(src);if(u&&im.isConnected){im.src=u;im.classList.add('cutok')}}cutBusy=false}
+new MutationObserver(()=>{clearTimeout(window._cbT);window._cbT=setTimeout(cutBoards,120)}).observe(document.body,{childList:true,subtree:true});
+
 /* ---------- vistas ---------- */
 const tabs=['looks','probador','espejo','armario','inspiracion','amigas-armario','digitalizar','rebajas','favoritos','perfil'];
 /* «Inicio» enseña todo (portada, rebajas para ti, buscador y looks); «Looks» solo combinar y buscar algo que te gusta */
