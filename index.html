@@ -48,10 +48,10 @@
       <p class="small" data-t="wearing_p">Toca las prendas que llevas. Si alguna es nueva, añádela abajo con su foto y se guarda en tu armario.</p>
       <p class="tipday" data-t="tip_day">Hazte la foto de cuerpo entero, con buena luz: reconocemos tus prendas solas y las guardamos en tu armario. Si alguna no sale, añádela abajo.</p>
       <div id="detect"></div>
-      <details class="manual"><summary class="small lnk" data-t="manual_h">¿Falta alguna prenda? Márcala o añádela a mano</summary>
+      <div class="manual"><h3 class="msub" data-t="manual_h">¿Falta alguna prenda? Márcala o añádela a mano</h3>
       <div class="pick" id="pick"></div>
       <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><input id="aMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
-      </details>
+      </div>
       <button type="button" id="saveDay" style="margin-top:14px" data-t="save_day">Guardar el día</button>
       <p class="status" id="daySt"></p>
     </div>
@@ -63,10 +63,10 @@
     <div class="storybtns"><button type="button" class="ol sm" data-story="mes" data-t="st_mes">Mi portada del mes</button><button type="button" class="ol sm" data-story="wrapped" data-t="st_wrapped">Mi Espejo Wrapped</button></div>
     <div class="dgal" id="gallery"></div>
     <div id="alerts"></div>
-    <details class="calbox"><summary class="small lnk" data-t="cal_show">Ver en calendario</summary>
+    <div class="calbox">
   <div class="sec-h"><h2 data-t="cal_h">Tu diario de looks</h2><div class="calnav"><button type="button" class="ol sm" id="calPrev" aria-label="Mes anterior">‹</button><span id="calTitle"></span><button type="button" class="ol sm" id="calNext" aria-label="Mes siguiente">›</button></div></div>
   <div class="cal" id="cal"></div>
-    </details>
+    </div>
   </div>
 </section>
 
@@ -209,12 +209,14 @@
   <h3 class="psec" data-t="ps_social">Amigas y correos</h3>
   <div class="panel" id="amigas" style="margin-bottom:28px"></div>
   <div class="panel" id="correosBox" style="margin-bottom:28px"></div>
+  <p style="text-align:center;margin-top:24px"><button type="button" class="ol sm" data-tuto="1" data-t="tuto_again">Ver el tutorial de Espejo</button></p>
   <div id="accDanger" class="accdanger"></div>
 </section>
 </main>
 
 <footer><p data-t="footer">Espejo · tu estilo, prendas de calidad y las mejores rebajas en un solo sitio</p><p class="small" data-t="disclosure">Algunos enlaces pueden ser de afiliado: si compras, Espejo puede recibir una pequeña comisión sin coste para ti.</p><p class="small" style="margin-top:8px"><a href="/privacidad.html" data-t="priv_link">Privacidad y condiciones</a></p></footer>
 <div class="quiz" id="quiz" hidden></div>
+<div class="quiz tuto" id="tuto" hidden></div>
 <script src="app.js"></script>
 <script type="module" src="cuenta.js"></script>
 <script type="module" src="digi.js"></script>

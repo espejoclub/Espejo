@@ -312,3 +312,11 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .gdate{position:absolute;left:8px;bottom:8px;background:rgba(28,27,25,.75);color:#fff;font-size:11px;letter-spacing:.06em;padding:3px 7px;text-transform:uppercase}
 .calbox{margin:20px 0}.calbox summary{cursor:pointer}
 @media(max-width:500px){.dgal{grid-template-columns:repeat(3,1fr);gap:4px}.dstats b{font-size:20px}}
+
+.manual{margin:22px 0 6px}.msub{font-size:22px;margin:0 0 10px}
+.calbox{margin:26px 0}
+#retos{margin-top:32px!important}
+.tuto{z-index:70}.tcard{text-align:center;max-width:440px;padding:30px 26px}
+.tdots{display:flex;justify-content:center;gap:6px;margin-bottom:18px}.tdots span{width:7px;height:7px;border-radius:50%;background:#d8cfc2}.tdots span.on{background:var(--ink);width:22px;border-radius:4px}
+.tico{font-family:'Cormorant Garamond',serif;font-size:56px;line-height:1;color:var(--acc);margin-bottom:6px}
+.tcard h2{font-size:34px;margin:4px 0 10px}.tcard p{line-height:1.6;color:#4a443e}
