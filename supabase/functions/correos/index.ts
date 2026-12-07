@@ -16,7 +16,11 @@ const STY: Record<string, { n: string; kw: RegExp; br: RegExp }> = {
   tropical: { n: "Tropical colorido", kw: /estampad|print|tropical|flor|color|multi|rafia/i, br: /farm rio|agua by|silvia tcherassi|patbo|kika vargas|no pise|andr[eé]s ot[aá]lora/i },
   sporty: { n: "Sporty chic", kw: /sudadera|sweatshirt|ch[aá]ndal|baggy|tank|zapatilla|sneaker|jogger/i, br: /sporty & rich|gcds|agolde|ganni|coperni|perfect moment/i },
 };
-const REG: Record<string, string> = { ES: "eu", PT: "eu", FR: "eu", IT: "eu", DE: "eu", NL: "eu", IE: "eu", GB: "uk", US: "us", MX: "latam", CO: "latam", PA: "latam", AR: "latam", CL: "latam", AU: "au", AE: "me" };
+/* zonas del catálogo: eu (Europa), us (EE. UU. y Puerto Rico), uk (Reino Unido), int (resto del mundo) */
+const EUZ = new Set("ES PT FR IT DE NL BE LU IE AT DK SE FI PL CZ SK HU RO BG GR HR SI EE LV LT CY MT CH NO AD".split(" "));
+const zoneOf = (cc: string) => (EUZ.has(cc) ? "eu" : cc === "US" || cc === "PR" ? "us" : cc === "GB" ? "uk" : "int");
+/* precio real de la tienda en la zona de la usuaria (sin convertir); si la prenda no está rebajada o no se envía allí, no hay precio */
+const lp = (p: any, z: string) => (p.precios ? p.precios[z] || (z === "eu" ? p.precios.es : null) || (z === "uk" ? p.precios.int : null) : null);
 const COLN = ["negro", "blanco", "crema", "beige", "camel", "marrón", "gris", "azul", "denim", "verde", "rojo", "rosa", "burdeos", "estampado"];
 const COLH = ["#1e1e1e", "#f4f2ec", "#e9dfcc", "#d8c3a5", "#a87444", "#5c3d2e", "#8c8c8c", "#35507a", "#4a6a96", "#3e5a3f", "#b3261e", "#e3a5b4", "#5f1f2b", "#b8a07a"];
 const P = (v: unknown, d: unknown) => { try { return v == null ? d : JSON.parse(String(v)); } catch { return d; } };
@@ -33,16 +37,16 @@ function wrap(title: string, inner: string, token: string, tipo: string) {
   <tr><td align="center" style="font-size:11px;color:#8a8178;padding:22px 0">Recibes este correo porque lo activaste en Espejo · <a style="color:#8a8178" href="${Deno.env.get("SUPABASE_URL")}/functions/v1/correos?baja=${token}&tipo=${tipo}">Darme de baja</a></td></tr></table></td></tr></table></body></html>`;
 }
 async function semanal(user: any, datos: any, cat: any[]) {
-  const v = datos.v || datos, cc = P(v.espejo_cc, "ES"), reg = REG[cc] || "eu", gusto = P(v.espejo_gusto, {}), closet = P(v.espejo_armario, []), nog = new Set(P(v.espejo_nogusta, [])), perf = P(v.espejo_perfil, {});
+  const v = datos.v || datos, cc = P(v.espejo_cc, "ES"), reg = zoneOf(cc), gusto = P(v.espejo_gusto, {}), closet = P(v.espejo_armario, []), nog = new Set(P(v.espejo_nogusta, [])), perf = P(v.espejo_perfil, {});
   const s = gusto.s || {}, top = Object.entries(s).filter(([, w]: any) => w > 0).sort((a: any, b: any) => b[1] - a[1]).slice(0, 3).map(([k]) => k);
-  const pool = cat.map(fixCat).filter((p) => (p.region === reg || p.region === "g" || (reg === "eu" && p.region === "uk")) && p.img && !nog.has(p.id));
+  const pool = cat.map(fixCat).map((p) => { const l = lp(p, reg); return l ? { ...p, precio: l.precio, precioAntes: l.antes || p.precioAntes, precioEUR: l.eur || p.precioEUR, link: l.link || p.link, linkVerificado: l.link ? true : p.linkVerificado } : p; }).filter((p) => (p.precios ? !!lp(p, reg) : (p.region === reg || p.region === "g" || (reg === "eu" && p.region === "uk"))) && p.img && !nog.has(p.id));
   const score = (p: any) => { const t = p.nombre + " " + (p.nombreEn || "") + " " + (p.q || ""); let x = disc(p) / 100; top.forEach((k, i) => { const st = STY[k]; if (st && (st.kw.test(t) || st.br.test(p.marca || ""))) x += 3 - i; }); const mx = Number(perf.max?.[p.categoria]) || Number(perf.maxAll) || 0; if (mx > 0 && p.precioEUR > mx) x -= 5; return x; };
   const want: Record<string, number> = { top: 6, bottom: 4, falda: 1, vestido: 3, abrigo: 2, calzado: 3, bolso: 2, accesorio: 2 };
   const have: Record<string, number> = {}; closet.forEach((i: any) => (have[i.categoria] = (have[i.categoria] || 0) + 1));
   const gaps = Object.keys(want).map((k) => [k, Math.max(0, want[k] - (have[k] || 0)) / want[k]] as [string, number]).sort((a, b) => b[1] - a[1]);
   /* favoritos que han bajado de precio desde que les diste al corazón */
   const favs = new Set(P(v.espejo_favs, [])), favPrecio = P(v.espejo_favprecio, {}) as Record<string, number>;
-  const drops = cat.map(fixCat).filter((p) => favs.has(p.id) && p.img && Number(favPrecio[p.id]) > 0 && Number(p.precioEUR) > 0 && Number(p.precioEUR) < Number(favPrecio[p.id]) - 0.5).sort((a, b) => (favPrecio[b.id] - b.precioEUR) - (favPrecio[a.id] - a.precioEUR)).slice(0, 6);
+  const drops = pool.filter((p) => favs.has(p.id) && p.img && Number(favPrecio[p.id]) > 0 && Number(p.precioEUR) > 0 && Number(p.precioEUR) < Number(favPrecio[p.id]) - 0.5).sort((a, b) => (favPrecio[b.id] - b.precioEUR) - (favPrecio[a.id] - a.precioEUR)).slice(0, 6);
   const out: any[] = []; let round = 0;
   while (out.length < 10 && round < 6) { for (const [k, g] of gaps) { if (out.length >= 10) break; if (round > 0 && g === 0 && round < 3) continue; const best = pool.filter((p) => p.categoria === k && !out.includes(p) && !drops.includes(p)).sort((a, b) => score(b) - score(a))[0]; if (best) out.push(best); } round++; }
   if (!out.length && !drops.length) return null;

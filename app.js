@@ -25,7 +25,8 @@ let LANG=ls.get('espejo_lang',(navigator.language||'es').toLowerCase().startsWit
 const t=(k,...a)=>{let s=(TX[LANG][k]??TX.es[k]??k);if(typeof s!=='string')return s;a.forEach((v,i)=>{s=s.replace('{'+i+'}',v)});return s};
 
 /* ---------- países y tiendas ---------- */
-const COUNTRIES=[['ES','España','Spain','eu'],['PT','Portugal','Portugal','eu'],['FR','Francia','France','eu'],['IT','Italia','Italy','eu'],['DE','Alemania','Germany','eu'],['NL','Países Bajos','Netherlands','eu'],['IE','Irlanda','Ireland','eu'],['GB','Reino Unido','United Kingdom','uk'],['US','Estados Unidos','United States','us'],['MX','México','Mexico','latam'],['CO','Colombia','Colombia','latam'],['PA','Panamá','Panama','latam'],['AR','Argentina','Argentina','latam'],['CL','Chile','Chile','latam'],['AU','Australia','Australia','au'],['AE','Emiratos Árabes','UAE','me']];
+/* zonas de búsqueda del catálogo: eu (Europa), us (EE. UU.), uk (Reino Unido) e int (resto del mundo) */
+const COUNTRIES=[["ES", "España", "Spain", "eu"], ["PT", "Portugal", "Portugal", "eu"], ["FR", "Francia", "France", "eu"], ["IT", "Italia", "Italy", "eu"], ["DE", "Alemania", "Germany", "eu"], ["NL", "Países Bajos", "Netherlands", "eu"], ["BE", "Bélgica", "Belgium", "eu"], ["LU", "Luxemburgo", "Luxembourg", "eu"], ["IE", "Irlanda", "Ireland", "eu"], ["AT", "Austria", "Austria", "eu"], ["DK", "Dinamarca", "Denmark", "eu"], ["SE", "Suecia", "Sweden", "eu"], ["FI", "Finlandia", "Finland", "eu"], ["PL", "Polonia", "Poland", "eu"], ["CZ", "Chequia", "Czechia", "eu"], ["SK", "Eslovaquia", "Slovakia", "eu"], ["HU", "Hungría", "Hungary", "eu"], ["RO", "Rumanía", "Romania", "eu"], ["BG", "Bulgaria", "Bulgaria", "eu"], ["GR", "Grecia", "Greece", "eu"], ["HR", "Croacia", "Croatia", "eu"], ["SI", "Eslovenia", "Slovenia", "eu"], ["EE", "Estonia", "Estonia", "eu"], ["LV", "Letonia", "Latvia", "eu"], ["LT", "Lituania", "Lithuania", "eu"], ["CY", "Chipre", "Cyprus", "eu"], ["MT", "Malta", "Malta", "eu"], ["CH", "Suiza", "Switzerland", "eu"], ["NO", "Noruega", "Norway", "eu"], ["AD", "Andorra", "Andorra", "eu"], ["GB", "Reino Unido", "United Kingdom", "uk"], ["US", "Estados Unidos", "United States", "us"], ["CA", "Canadá", "Canada", "int"], ["MX", "México", "Mexico", "int"], ["PA", "Panamá", "Panama", "int"], ["CO", "Colombia", "Colombia", "int"], ["CR", "Costa Rica", "Costa Rica", "int"], ["DO", "República Dominicana", "Dominican Republic", "int"], ["PR", "Puerto Rico", "Puerto Rico", "us"], ["GT", "Guatemala", "Guatemala", "int"], ["SV", "El Salvador", "El Salvador", "int"], ["HN", "Honduras", "Honduras", "int"], ["NI", "Nicaragua", "Nicaragua", "int"], ["VE", "Venezuela", "Venezuela", "int"], ["EC", "Ecuador", "Ecuador", "int"], ["PE", "Perú", "Peru", "int"], ["BO", "Bolivia", "Bolivia", "int"], ["PY", "Paraguay", "Paraguay", "int"], ["UY", "Uruguay", "Uruguay", "int"], ["AR", "Argentina", "Argentina", "int"], ["CL", "Chile", "Chile", "int"], ["BR", "Brasil", "Brazil", "int"], ["AU", "Australia", "Australia", "int"], ["NZ", "Nueva Zelanda", "New Zealand", "int"], ["AE", "Emiratos Árabes", "UAE", "int"], ["SA", "Arabia Saudí", "Saudi Arabia", "int"], ["QA", "Catar", "Qatar", "int"], ["KW", "Kuwait", "Kuwait", "int"], ["IL", "Israel", "Israel", "int"], ["TR", "Turquía", "Türkiye", "int"], ["MA", "Marruecos", "Morocco", "int"], ["ZA", "Sudáfrica", "South Africa", "int"], ["JP", "Japón", "Japan", "int"], ["KR", "Corea del Sur", "South Korea", "int"], ["CN", "China", "China", "int"], ["HK", "Hong Kong", "Hong Kong", "int"], ["SG", "Singapur", "Singapore", "int"], ["TW", "Taiwán", "Taiwan", "int"], ["IN", "India", "India", "int"], ["TH", "Tailandia", "Thailand", "int"], ["MY", "Malasia", "Malaysia", "int"], ["PH", "Filipinas", "Philippines", "int"], ["ID", "Indonesia", "Indonesia", "int"]];
 const TZ={'Europe/Madrid':'ES','Atlantic/Canary':'ES','Europe/Lisbon':'PT','Europe/Paris':'FR','Europe/Rome':'IT','Europe/Berlin':'DE','Europe/Amsterdam':'NL','Europe/Dublin':'IE','Europe/London':'GB','America/Mexico_City':'MX','America/Bogota':'CO','America/Panama':'PA','America/Santiago':'CL','Asia/Dubai':'AE'};
 function guessCC(){let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
   if(TZ[z])return TZ[z];if(z.startsWith('America/Argentina'))return'AR';if(z.startsWith('Australia/'))return'AU';if(/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix)/.test(z))return'US';
@@ -34,13 +35,13 @@ let CC=ls.get('espejo_cc',null)||guessCC();window.ESPEJO_COUNTRIES=COUNTRIES;win
 const regionOf=cc=>(COUNTRIES.find(c=>c[0]===cc)||[0,0,0,'g'])[3];
 const STORES={'the outnet':'g','net-a-porter':'g','mytheresa':'g','farfetch':'g','ssense':'g','moda operandi':'g','revolve':'g','fwrd':'g','shopbop':'g','yoox':'g','luisaviaroma':'g','cettire':'g','giglio':'g','italist':'g','coltorti':'g','eraldo':'g','zalando':'eu','arnotts':'eu','flannels':'uk','selfridges':'uk','harvey nichols':'uk','browns':'uk','liberty london':'uk','bloomingdale\'s':'us','saks fifth avenue':'us','neiman marcus':'us','nordstrom':'us','shop simon':'us','garmentory':'us','david jones':'au','the iconic':'au'};
 function storeScore(o){const r=o.region||STORES[String(o.tienda||'').toLowerCase()],me=regionOf(CC);if(!r)return 2;if(r===me)return 0;if(r==='g')return 1;if((r==='uk'&&me==='eu')||(r==='eu'&&me==='uk'))return 1.5;return 3}
-const inZone=o=>storeScore(o)<3;
+const inZone=o=>o.precios&&Object.keys(o.precios).length?!!localPrice(o):storeScore(o)<3;
 function localize(u){const cc=CC.toLowerCase();try{const x=new URL(u),h=x.hostname;
   if(/theoutnet\.com|net-a-porter\.com|ssense\.com/.test(h))x.pathname=x.pathname.replace(/^\/[a-z]{2}-[a-z]{2}\//,'/en-'+cc+'/');
   else if(/mytheresa\.com/.test(h))x.pathname=x.pathname.replace(/^\/(euro|[a-z]{2})\/(en|de|es|fr|it)\//,'/'+cc+'/en/');
   else if(/yoox\.com|farfetch\.com/.test(h))x.pathname=x.pathname.replace(/^\/[a-z]{2}\//,'/'+cc+'/');
   return x.toString()}catch(e){return u}}
-const buyUrl=p=>p.own?'#armario':p.linkVerificado&&okUrl(p.link)?localize(p.link):'https://www.google.com/search?q='+encodeURIComponent(p.q||((p.marca||'')+' '+(p.nombreEn||p.nombre)))+'&gl='+CC.toLowerCase()+'&hl='+LANG;
+const buyUrl=p=>p.own?'#armario':(()=>{const lp=localPrice(p);return lp&&okUrl(lp.link)?lp.link:''})()||(p.linkVerificado&&okUrl(p.link)?localize(p.link):'https://www.google.com/search?q='+encodeURIComponent(p.q||((p.marca||'')+' '+(p.nombreEn||p.nombre)))+'&gl='+CC.toLowerCase()+'&hl='+LANG);
 
 /* ---------- perfil ---------- */
 const SIZES={ropa:['XXS','XS','S','M','L','XL','XXL'],vaquero:['23','24','25','26','27','28','29','30','31','32','33','34'],calzado:['35','36','37','38','39','40','41','42']};
@@ -100,8 +101,10 @@ const money=eur=>{const c=curOf();try{return new Intl.NumberFormat(LANG==='en'?'
 const pctOf=p=>parseInt(String(p.descuento||'').replace(/\D/g,''))||0;
 const storeCur=p=>/€/.test(p.precio||'')?'EUR':/£/.test(p.precio||'')?'GBP':/CHF/.test(p.precio||'')?'CHF':/A\$|AU\$/.test(p.precio||'')?'AUD':/\$/.test(p.precio||'')?'USD':'';
 /* precio real de la tienda en tu país (cuando la tienda tiene precios distintos por zona), no una simple conversión */
-const GRP={ES:'eu',PT:'eu',FR:'eu',IT:'eu',DE:'eu',NL:'eu',IE:'eu',GB:'uk',US:'us',MX:'latam',CO:'latam',PA:'latam',AR:'latam',CL:'latam',AU:'au',AE:'me'};
-const localPrice=p=>{const m=p.precios;if(!m)return null;return m[CC.toLowerCase()]||m[GRP[CC]]||null};
+const GRP=new Proxy({},{get:(o,k)=>regionOf(k)});
+/* cada prenda trae el precio real de la tienda en cada país donde está rebajada y se envía: es (España/Europa), us, uk. Fuera de esas zonas se usa la de EE. UU. */
+const ZFB={uk:'int'};
+const localPrice=p=>{const m=p.precios;if(!m)return null;const g=GRP[CC]||'';return m[CC.toLowerCase()]||m[g]||(g==='eu'?m.es:null)||(ZFB[g]?m[ZFB[g]]:null)||null};
 const priceHtml=p=>{const lp=localPrice(p);if(lp&&lp.precio)return `<span class="price">${lp.antes?`<s>${esc(lp.antes)}</s>`:''}<span class="now">${esc(lp.precio)}</span></span><span class="brand">${esc(t('local_price'))}</span>`;const e=Number(p.precioEUR);if(!(e>0))return `<span class="price">${p.precioAntes?`<s>${esc(p.precioAntes)}</s>`:''}<span class="now">${esc(p.precio||'')}</span></span>`;
   const d=pctOf(p),antes=d>0&&d<100?e/(1-d/100):0,same=storeCur(p)===curOf();
   return `<span class="price">${same&&p.precioAntes?`<s>${esc(p.precioAntes)}</s>`:antes?`<s>${money(antes)}</s>`:''}<span class="now">${same?esc(p.precio):money(e)}</span></span>${same||!storeCur(p)?'':`<span class="brand">${esc(t('instore2',p.precio))}</span>`}`};
@@ -356,7 +359,7 @@ function applyLang(){document.documentElement.lang=LANG;
   document.querySelectorAll('[data-tp]').forEach(n=>{n.placeholder=t(n.dataset.tp)});
   document.querySelectorAll('[data-ta]').forEach(n=>n.setAttribute('aria-label',t(n.dataset.ta)));
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===LANG)));
-  $('#pais').innerHTML=COUNTRIES.map(c=>`<option value="${c[0]}"${c[0]===CC?' selected':''}>${LANG==='en'?c[2]:c[1]}</option>`).join('');
+  $('#pais').innerHTML=[...COUNTRIES].sort((a,b)=>(a[0]==='ES'?-2:a[0]==='US'?-1:0)-(b[0]==='ES'?-2:b[0]==='US'?-1:0)||(LANG==='en'?a[2]:a[1]).localeCompare(LANG==='en'?b[2]:b[1],LANG)).map(c=>`<option value="${c[0]}"${c[0]===CC?' selected':''}>${LANG==='en'?c[2]:c[1]}</option>`).join('');
   const s=perf.tallas||{},m=perf.max||{};
   fillSizes();
   {const ma=$('#m_all');if(ma)ma.value=perf.maxAll>0?perf.maxAll:'';const mm=$('.maxmore');if(mm&&Object.keys(perf.max||{}).length)mm.open=true}
