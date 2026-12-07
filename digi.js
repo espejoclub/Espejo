@@ -1,4 +1,4 @@
-/* Espejo · Digitaliza tu armario: Red Espejo (200 prendas por 40 €) + directorio de digitalizadoras por ciudad */
+/* Espejo · Digitaliza tu armario: Red Espejo (200 prendas por 40 €) + directorio de digitalizador@s por ciudad */
 const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const en = () => (localStorage.getItem('espejo_lang') || '"es"').includes('en');
 const T = (es, e) => en() ? e : es;
@@ -29,7 +29,7 @@ function card(d) {
     <p class="small">${rs.length ? `<span class="dgstars">${stars(avg)}</span> ${avg.toFixed(1)} (${rs.length})` : T('Sin reseñas todavía', 'No reviews yet')}</p>
     <p class="small">${contactLinks(d.contacto)}</p>
     ${rs.filter(r => r.texto).slice(-2).map(r => `<p class="dgrev">“${esc(r.texto)}” <span class="dgstars">${stars(r.nota)}</span></p>`).join('')}
-    ${uid() && d.user_id !== uid() ? (my ? `<p class="small">${T('Ya la has valorado', 'You reviewed this')}</p>` : `<details><summary class="small lnk">${T('Escribir reseña', 'Write a review')}</summary><form class="dgrevf" data-rev="${d.id}"><select name="nota">${[5, 4, 3, 2, 1].map(n => `<option value="${n}">${stars(n)}</option>`).join('')}</select><input name="texto" maxlength="500" placeholder="${T('¿Qué tal fue?', 'How did it go?')}"><button class="sm">${T('Publicar', 'Post')}</button></form></details>`) : ''}
+    ${uid() && d.user_id !== uid() ? (my ? `<p class="small">${T('Ya l@ has valorado', 'You reviewed this')}</p>` : `<details><summary class="small lnk">${T('Escribir reseña', 'Write a review')}</summary><form class="dgrevf" data-rev="${d.id}"><select name="nota">${[5, 4, 3, 2, 1].map(n => `<option value="${n}">${stars(n)}</option>`).join('')}</select><input name="texto" maxlength="500" placeholder="${T('¿Qué tal fue?', 'How did it go?')}"><button class="sm">${T('Publicar', 'Post')}</button></form></details>`) : ''}
   </div>`;
 }
 async function renderReqs() {
@@ -49,7 +49,7 @@ function render() {
   const sec = $('#t-digitalizar'); if (!sec) return; fillPais();
   const L = digis.filter(d => (!fPais || d.pais === fPais) && (!fCity || d.ciudad.toLowerCase().includes(fCity.toLowerCase())) && (!fMax || (d.red_espejo ? RED_PRICE <= +fMax : (!d.precio_eur || d.precio_eur <= +fMax))));
   const del = $('#dgDel'); if (del) del.hidden = !mine;
-  $('#dgList').innerHTML = L.length ? L.map(card).join('') : `<p class="small">${(fCity || fPais) ? T(`Todavía no hay nadie en ${esc(fCity || cname(fPais))}. ¡Pide cita a la Red Espejo y buscamos a alguien, o apúntate tú!`, `Nobody in ${esc(fCity || cname(fPais))} yet. Book the Espejo Network and we’ll find someone, or join yourself!`) : T('Todavía no hay digitalizadoras. ¡Sé la primera!', 'No digitisers yet. Be the first!')}</p>`;
+  $('#dgList').innerHTML = L.length ? L.map(card).join('') : `<p class="small">${(fCity || fPais) ? T(`Todavía no hay nadie en ${esc(fCity || cname(fPais))}. ¡Pide cita a la Red Espejo y buscamos a alguien, o apúntate tú!`, `Nobody in ${esc(fCity || cname(fPais))} yet. Book the Espejo Network and we’ll find someone, or join yourself!`) : T('Todavía no hay digitalizador@s. ¡Sé l@ primer@!', 'No digitisers yet. Be the first!')}</p>`;
   const login = !uid(); document.querySelectorAll('.dgneedlogin').forEach(e => e.hidden = !login); document.querySelectorAll('.dgform').forEach(f => f.hidden = login);
   const jf = $('#dgJoin'); if (jf && mine && !jf.dataset.filled) { jf.dataset.filled = 1; ['nombre', 'ciudad', 'precio_texto', 'servicios', 'contacto', 'bio'].forEach(k => { if (jf[k]) jf[k].value = mine[k] || ''; }); jf.red_espejo.checked = mine.red_espejo; jf.querySelector('button').textContent = T('Actualizar mi ficha', 'Update my profile'); }
   renderReqs();
@@ -59,7 +59,7 @@ document.addEventListener('submit', async e => {
   const st = f.querySelector('.status') || $('#dgSt');
   if (f.id === 'dgBook') {
     const r = await sb.from('solicitudes').insert({ pais: f.pais.value, ciudad: f.ciudad.value.trim(), prendas: +f.prendas.value || null, fechas: f.fechas.value.trim(), contacto: f.contacto.value.trim(), mensaje: f.mensaje.value.trim() });
-    st.textContent = r.error ? T('No se ha podido enviar: ', 'Couldn’t send: ') + r.error.message : T('¡Cita pedida! Una digitalizadora de tu ciudad te escribirá para cerrar el día.', 'Booked! A digitiser in your city will contact you to set the date.'); if (!r.error) f.reset(); renderReqs();
+    st.textContent = r.error ? T('No se ha podido enviar: ', 'Couldn’t send: ') + r.error.message : T('¡Cita pedida! Una digitalizador@ de tu ciudad te escribirá para cerrar el día.', 'Booked! A digitiser in your city will contact you to set the date.'); if (!r.error) f.reset(); renderReqs();
   } else if (f.id === 'dgJoin') {
     const red = f.red_espejo.checked, row = { nombre: f.nombre.value.trim(), ciudad: f.ciudad.value.trim(), pais: f.pais.value || 'ES', red_espejo: red, precio_texto: red ? null : f.precio_texto.value.trim(), precio_eur: red ? RED_PRICE : (parseFloat(f.precio_texto.value.replace(',', '.')) || null), servicios: f.servicios.value.trim(), contacto: f.contacto.value.trim(), bio: f.bio.value.trim() };
     const r = mine ? await sb.from('digitalizadoras').update(row).eq('id', mine.id) : await sb.from('digitalizadoras').insert(row);
