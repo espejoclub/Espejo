@@ -219,6 +219,32 @@ function renderTaste(){const el=$('#tasteBox');if(!el)return;const tt=topTaste(3
 /* ---------- looks por reglas ---------- */
 function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let x=Math.imul(s^s>>>15,1|s);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296}}
 const KW={cena:/terciopelo|velvet|sat[eé]n|satin|seda|silk|lentejuelas|sequin|tafet|taffeta/i,evento:/lentejuelas|sequin|gown|largo|maxi|sat[eé]n|satin|terciopelo|velvet/i,finde:/vaquero|jeans|ganchillo|crochet|lino|linen|punto|knit/i,oficina:/midi|crep[eé]|crepe|lana|wool|cachemir|cashmere|pantal/i};
+
+/* consejo de estilismo personalizado según las prendas de cada outfit */
+function lookTip(pz){const nn=x=>x?nm(x):'',lw=x=>{const v=nn(x);return v?v[0].toLowerCase()+v.slice(1):''};const en=LANG==='en',T2=(a,b)=>en?b:a,txt=p=>((p.nombre||'')+' '+(p.nombreEn||'')+' '+(p.q||'')).toLowerCase(),has=(re,cats)=>pz.find(p=>(!cats||cats.includes(p.categoria))&&re.test(txt(p))),cat=c=>pz.find(p=>p.categoria===c);
+  const fams=pz.map(p=>famOf((p.color||'')+' '+p.nombre)),neutral=fams.every(f=>!f.length||f.every(x=>['neutral','dark','light','earth'].includes(x))),bold=pz.find((p,i)=>fams[i].some(x=>['bright','red','jewel','pastel','blue'].includes(x)));
+  const R=[];const add=(c,a,b)=>{if(c)R.push(T2(a,b))};
+  const shiny=has(/sat[eé]n|satin|seda|silk|lentejuela|sequin|metal|lam[eé]/),knit=has(/punto|knit|jersey|sweater|lana|wool|cachemir|cashmere/),flat=has(/zapatilla|sneaker|bailarina|ballet|plan[oa]|flat|mocas[ií]n|loafer/,['calzado']);
+  add(shiny&&knit,`Mezcla texturas: el brillo de tu ${lw(shiny)} con el punto hace el outfit mucho más interesante.`,`Mix textures: the shine of the ${lw(shiny)} against knitwear makes the outfit far more interesting.`);
+  add(shiny&&flat,`Baja el brillo con calzado plano: tus ${lw(flat)} con algo que brilla es el contraste más moderno.`,`Tone down the shine with flats: ${lw(flat)} with something shiny is the most modern contrast.`);
+  const dr=cat('vestido'),boots=has(/bota|boot|botin/,['calzado']),coat=cat('abrigo');
+  add(dr&&/largo|maxi|midi|long/.test(txt(dr))&&boots,'Con un vestido largo, unas botas que se escondan bajo el bajo estilizan muchísimo.','With a long dress, boots that disappear under the hem make you look taller.');
+  add(dr&&coat,`Lleva tu ${lw(coat)} abierto, sobre los hombros si quieres, para que se vea el vestido.`,`Wear the ${lw(coat)} open, or over your shoulders, so the dress shows.`);
+  const jeans=has(/vaquer|jean|denim/,['bottom']),wide=has(/ancho|wide|palazzo|campana|flare|acampanad/,['bottom']),mini=has(/mini|corta|short/,['falda','vestido','bottom']);
+  add(jeans&&cat('top'),'Mete solo la parte de delante del top por dentro del vaquero: marca cintura sin que quede rígido.','French-tuck just the front of the top into the jeans: it defines your waist without looking stiff.');
+  add(wide,'Con pantalón ancho o acampanado, un calzado con algo de plataforma o tacón hace que la pierna no se pierda.','With wide or flared trousers, shoes with a bit of platform or heel keep your legs from disappearing.');
+  add(mini,'Equilibra el largo corto con una parte de arriba de manga larga o más amplia.','Balance the short length with a long-sleeved or roomier top.');
+  const print=has(/estampad|print|flor|floral|paisley|rayas|stripe/);
+  add(print,`El estampado de tu ${lw(print)} manda: saca uno de sus colores para el bolso o los zapatos y deja el resto liso.`,`The ${lw(print)} print leads: pick one of its colours for the bag or shoes and keep the rest plain.`);
+  add(!print&&neutral,'Al ser todo en neutros, dale vida con un toque: joyas doradas, un labio rojo o unas gafas de sol con carácter.','Since it’s all neutrals, add one spark: gold jewellery, a red lip or statement sunglasses.');
+  add(!print&&!neutral&&bold,`Deja que tu ${lw(bold)} sea el protagonista y mantén lo demás en tonos tranquilos.`,`Let the ${lw(bold)} be the star and keep everything else calm.`);
+  const belt=has(/cintur[oó]n|belt/),suede=has(/ante|suede/),linen=has(/lino|linen/),sand=has(/sandal/,['calzado']),bag=cat('bolso');
+  add(belt,`Usa tu ${lw(belt)} para marcar la cintura y dar forma al conjunto.`,`Use the ${lw(belt)} to cinch your waist and shape the outfit.`);
+  add(suede,`Ojo con el ante de tu ${lw(suede)}: mira el tiempo antes de salir, que con lluvia sufre.`,`The ${lw(suede)} is suede: check the weather first, rain ruins it.`);
+  add(linen,'El lino un poco arrugado es parte de su encanto: no lo planches de más.','Slightly creased linen is part of its charm: don’t over-iron it.');
+  add(sand,'Con sandalias, una pedicura en tono nude o rojo deja el look mucho más pulido.','With sandals, a nude or red pedicure makes the look far more polished.');
+  add(bag&&occ==='cena'&&/tote|shopper|grande|large/.test(txt(bag)),'Para la noche, cambia el bolso grande por uno pequeño de mano.','For the evening, swap the big bag for a small clutch.');
+  if(!R.length)return '';const h=[...pz.map(p=>p.id).join('')].reduce((a,c)=>a+c.charCodeAt(0),0);return R[h%R.length]+(R.length>1?' '+R[(h+1)%R.length]:'')}
 let lkKey='',lkCache=null,fOcc='todo';
 /* combinaciones que no gustan: se evitan esas parejas de prendas y, un poco, esas mezclas de color. Las prendas en sí no cuentan como «no me gusta» */
 const famKey=p=>{const f=famOf((p.color||'')+' '+p.nombre);return f[0]||'neutral'};
@@ -244,7 +270,7 @@ function makeLooks(){const off=seed-1,r=rng(seed*7919+occ.length),v=visible(),by
     const exp=base.length===1?t('lk_dress',nm(base[0]).toLowerCase(),base[0].marca):t('lk_set',nm(base[0]).toLowerCase(),nm(base[1]).toLowerCase());
     const add=extra.length?' '+t('lk_add',extra.map(x=>nm(x).toLowerCase()).join(', ')):'';
     if(looksNo.some(L=>L.k===pz.map(p=>p.id).sort().join('+')))continue;
-    looks.push({titulo:titles[i%titles.length],pz,texto:exp+add,tip:tips[occ]||tips.todo})}
+    looks.push({titulo:titles[i%titles.length],pz,texto:exp+add,tip:lookTip(pz)||tips[occ]||tips.todo})}
   return looks}
 /* prendas del armario como piezas de look (foto propia o de tienda) */
 const cUrl={};async function warmClosetUrls(){for(const i of closet){if(cUrl[i.id])continue;if(i.foto){const u=await photoUrl('p_'+i.id);if(u)cUrl[i.id]=u}else if(i.imgUrl)cUrl[i.id]=i.imgUrl}}
