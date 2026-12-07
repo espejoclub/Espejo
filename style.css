@@ -300,3 +300,15 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .mlook .mp em{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-style:normal;font-size:9px;color:#fff;text-align:center;padding:2px}
 .pollimgs .mlook{aspect-ratio:3/4!important}
 .crideas{flex-wrap:wrap;overflow:visible;margin-bottom:4px}.crideas button{text-transform:none;letter-spacing:0;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;min-height:36px}
+
+.hoyhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0 14px;flex-wrap:wrap}
+.wx{display:flex;align-items:center;gap:12px}.wxi{font-size:34px}.wxt{font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1}.wxt small{font-size:22px;color:var(--mut)}
+.hoylook{background:#fff}.hoyq{font-size:34px;margin:4px 0 6px}
+.manual{margin:10px 0}.manual summary{cursor:pointer;margin-bottom:10px}
+.dstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 6px}.dstats div{background:#fff;border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.dstats b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:26px;line-height:1.1;overflow:hidden;text-overflow:ellipsis}.dstats span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.dstats .dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.dgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:16px 0}
+.gitem{position:relative;aspect-ratio:3/4;padding:0;border:0;background:#ece6dc;min-height:0;overflow:hidden}.gitem img{width:100%;height:100%;object-fit:cover;display:block}
+.gdate{position:absolute;left:8px;bottom:8px;background:rgba(28,27,25,.75);color:#fff;font-size:11px;letter-spacing:.06em;padding:3px 7px;text-transform:uppercase}
+.calbox{margin:20px 0}.calbox summary{cursor:pointer}
+@media(max-width:500px){.dgal{grid-template-columns:repeat(3,1fr);gap:4px}.dstats b{font-size:20px}}

@@ -35,8 +35,12 @@
 </section>
 
 <section id="t-espejo" class="wrap" hidden>
-  <div class="sec-h"><h2 data-t="mir_h">Tu foto de hoy</h2><p id="streak"></p></div>
-  <p class="note" data-t="mir_p">Hazte una foto al espejo cada día: tu armario y tu diario de looks se construyen solos. Tus fotos no salen de este dispositivo.</p>
+  <div class="subnav"><a href="#" data-mtab="hoy" data-t="mt_hoy">Hoy</a><a href="#" data-mtab="diario" data-t="mt_diario">Mi diario</a></div>
+  <div data-msec="hoy">
+    <div class="hoyhead"><div id="weather"></div><p id="streak"></p></div>
+    <div class="panel hoylook" id="hoyLook"></div>
+    <h3 class="psec" data-t="mir_h">Tu foto de hoy</h3>
+    <p class="small" data-t="mir_p">Hazte una foto al espejo: reconocemos tus prendas, las guardamos en tu armario y tu diario se construye solo.</p>
   <div class="mirror">
     <div><div class="shot" id="shot"><label class="btn" for="selfie">Hacer o subir la foto</label></div><input id="selfie" type="file" accept="image/*" hidden></div>
     <div class="today">
@@ -44,19 +48,26 @@
       <p class="small" data-t="wearing_p">Toca las prendas que llevas. Si alguna es nueva, añádela abajo con su foto y se guarda en tu armario.</p>
       <p class="tipday" data-t="tip_day">Hazte la foto de cuerpo entero, con buena luz: reconocemos tus prendas solas y las guardamos en tu armario. Si alguna no sale, añádela abajo.</p>
       <div id="detect"></div>
+      <details class="manual"><summary class="small lnk" data-t="manual_h">¿Falta alguna prenda? Márcala o añádela a mano</summary>
       <div class="pick" id="pick"></div>
       <form class="addf" id="addToday"><input id="aNombre" data-tp="name_ph" placeholder="Vaquero acampanado" aria-label="Nombre"><select id="aCat" aria-label="Tipo"></select><select id="aCol" aria-label="Color"></select><input id="aMarca" data-tp="brand_ph" placeholder="Marca (opcional)" aria-label="Marca"><label class="btn ol sm" for="aFoto" id="aFotoL" data-t="c_photo">Foto de la prenda</label><input id="aFoto" type="file" accept="image/*" hidden><button type="submit" class="ol sm" data-t="add">Añadir</button></form>
+      </details>
       <button type="button" id="saveDay" style="margin-top:14px" data-t="save_day">Guardar el día</button>
       <p class="status" id="daySt"></p>
     </div>
   </div>
-  <div class="idea" id="idea"></div>
-  <div class="panel surprise" id="surprise"></div>
-  <div class="panel" id="retos"></div>
-  <div id="alerts"></div>
+    <div class="panel" id="retos"></div>
+  </div>
+  <div data-msec="diario" hidden>
+    <div id="diarioStats"></div>
+    <div class="storybtns"><button type="button" class="ol sm" data-story="mes" data-t="st_mes">Mi portada del mes</button><button type="button" class="ol sm" data-story="wrapped" data-t="st_wrapped">Mi Espejo Wrapped</button></div>
+    <div class="dgal" id="gallery"></div>
+    <div id="alerts"></div>
+    <details class="calbox"><summary class="small lnk" data-t="cal_show">Ver en calendario</summary>
   <div class="sec-h"><h2 data-t="cal_h">Tu diario de looks</h2><div class="calnav"><button type="button" class="ol sm" id="calPrev" aria-label="Mes anterior">‹</button><span id="calTitle"></span><button type="button" class="ol sm" id="calNext" aria-label="Mes siguiente">›</button></div></div>
   <div class="cal" id="cal"></div>
-  <div class="storybtns"><button type="button" class="ol sm" data-story="mes" data-t="st_mes">Mi portada del mes</button><button type="button" class="ol sm" data-story="wrapped" data-t="st_wrapped">Mi Espejo Wrapped</button></div>
+    </details>
+  </div>
 </section>
 
 <section id="t-armario" class="wrap" hidden>
