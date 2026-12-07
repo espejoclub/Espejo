@@ -73,22 +73,42 @@ window.espejoLens = async blob => {
   const up = await sb.storage.from('fotos').upload(name, blob, { upsert: true, contentType: blob.type || 'image/jpeg' }); if (up.error) return null;
   const { data } = await sb.storage.from('fotos').createSignedUrl(name, 600); return data && data.signedUrl;
 };
+async function renderMail() {
+  const box = $('#correosBox'); if (!box) return;
+  if (!user) { box.innerHTML = `<h3>${en() ? 'Emails' : 'Correos'}</h3><p class="small">${en() ? 'Log in to get your 10 weekly pieces and your monthly Wrapped by email.' : 'Entra en tu cuenta para recibir cada semana tus 10 piezas y cada mes tu Wrapped por correo.'}</p>`; return; }
+  const { data } = await sb.from('correos').select('*').eq('user_id', user.id).maybeSingle(); const p = data || { semanal: false, mensual: false };
+  box.innerHTML = `<h3>${en() ? 'Emails' : 'Correos'}</h3>
+    <label class="small sotog"><input type="checkbox" data-mail="semanal" ${data && p.semanal ? 'checked' : ''}> ${en() ? 'Every Sunday: the 10 pieces that would complete my wardrobe' : 'Cada domingo: las 10 piezas que completarían mi armario'}</label>
+    <label class="small sotog"><input type="checkbox" data-mail="mensual" ${data && p.mensual ? 'checked' : ''}> ${en() ? 'On the 1st of each month: my Espejo Wrapped' : 'El día 1 de cada mes: mi Espejo Wrapped'}</label>
+    <button type="button" class="ol sm" id="mailTest">${en() ? 'Send me a test now' : 'Enviarme una prueba ahora'}</button><p class="status" id="mailSt"></p>`;
+  box.querySelectorAll('[data-mail]').forEach(el => el.addEventListener('change', async () => { const row = { user_id: user.id, semanal: box.querySelector('[data-mail=semanal]').checked, mensual: box.querySelector('[data-mail=mensual]').checked }; const r = await sb.from('correos').upsert(row); $('#mailSt').textContent = r.error ? r.error.message : (en() ? 'Saved' : 'Guardado'); }));
+  $('#mailTest').addEventListener('click', async () => { $('#mailSt').textContent = T('wait'); await sync(); const { data: s } = await sb.auth.getSession(); if (!data) await sb.from('correos').upsert({ user_id: user.id, semanal: false, mensual: false });
+    try { const r = await fetch('https://tkehibbffgjazoegwuoz.supabase.co/functions/v1/correos?prueba=1', { method: 'POST', headers: { authorization: 'Bearer ' + s.session.access_token } }); const j = await r.json(); $('#mailSt').textContent = (j || []).map(x => String(x).replace('enviado', en() ? 'sent' : 'enviado').replace('sin datos', en() ? 'no data yet' : 'aún sin datos')).join(' · '); } catch (e) { $('#mailSt').textContent = T('err') + e.message; } });
+}
 function render() {
   const box = $('#cuenta'); if (!box) return;
   box.innerHTML = user
-    ? `<h3>${T('h')}</h3><p class="small">${T('as')} <b style="color:var(--ink)">${user.email}</b></p><p class="status" id="accSt"></p><button type="button" class="ol sm" id="accOut">${T('out')}</button>`
-    : `<h3>${T('h')}</h3><p class="small">${T('p')}</p><form id="accForm" class="addf"><input id="accMail" type="email" autocomplete="email" placeholder="${T('mail')}" aria-label="${T('mail')}" required><input id="accPass" type="password" autocomplete="current-password" minlength="6" placeholder="${T('pass')}" aria-label="${T('pass')}" required><button type="submit" class="sm" data-m="in">${T('in')}</button><button type="submit" class="ol sm" data-m="up">${T('up')}</button></form><p class="status" id="accSt"></p><p class="small">${T('priv')}</p>`;
+    ? `<h3>${T('h')}</h3><p class="small">${T('as')} <b style="color:var(--ink)">${user.email}</b></p><p class="status" id="accSt"></p><button type="button" class="ol sm" id="accOut">${T('out')}</button> <button type="button" class="ol sm" id="accDel">${en() ? 'Delete my account' : 'Borrar mi cuenta'}</button>`
+    : `<h3>${T('h')}</h3><p class="small">${T('p')}</p><form id="accForm" class="addf"><input id="accMail" type="email" autocomplete="email" placeholder="${T('mail')}" aria-label="${T('mail')}" required><input id="accPass" type="password" autocomplete="current-password" minlength="6" placeholder="${T('pass')}" aria-label="${T('pass')}" required><button type="submit" class="sm" data-m="in">${T('in')}</button><button type="submit" class="ol sm" data-m="up">${T('up')}</button></form><label class="small" style="display:flex;gap:8px;margin-top:8px"><input type="checkbox" id="accOk"> <span>${en() ? 'To create an account I accept the' : 'Para crear cuenta acepto la'} <a class="lnk" href="/privacidad.html" target="_blank">${en() ? 'privacy policy and terms' : 'política de privacidad y las condiciones'}</a></span></label><p class="status" id="accSt"></p><p class="small">${T('priv')}</p>`;
   const f = $('#accForm');
   if (f) f.addEventListener('submit', async e => {
-    e.preventDefault(); const mode = (e.submitter && e.submitter.dataset.m) || 'in', email = $('#accMail').value.trim(), password = $('#accPass').value; status(T('wait'));
+    e.preventDefault(); const mode = (e.submitter && e.submitter.dataset.m) || 'in', email = $('#accMail').value.trim(), password = $('#accPass').value;
+    if (mode === 'up' && !$('#accOk').checked) return status(en() ? 'Please accept the privacy policy to create your account.' : 'Acepta la política de privacidad para crear tu cuenta.'); status(T('wait'));
     const r = mode === 'up' ? await sb.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + '/#perfil' } }) : await sb.auth.signInWithPassword({ email, password });
     if (r.error) return status(T('err') + r.error.message);
     if (mode === 'up' && !r.data.session) status(T('conf'));
   });
+  const dl = $('#accDel'); if (dl) dl.addEventListener('click', async () => {
+    if (!dl.dataset.armed) { dl.dataset.armed = 1; dl.textContent = en() ? 'Sure? This deletes everything' : '¿Seguro? Se borra todo'; return; }
+    status(T('wait'));
+    for (const b of ['fotos', 'compartidas', 'votos']) { for (const dir of [user.id, user.id + '/lens']) { try { const { data } = await sb.storage.from(b).list(dir, { limit: 1000 }); const files = (data || []).filter(f => f.id).map(f => dir + '/' + f.name); if (files.length) await sb.storage.from(b).remove(files); } catch (e) {} } }
+    const r = await sb.rpc('borrar_mi_cuenta'); if (r.error) return status(T('err') + r.error.message);
+    await wipeLocal(); localStorage.removeItem(OWNER); localStorage.setItem('espejo_noquiz', '1'); await sb.auth.signOut(); location.reload();
+  });
   const o = $('#accOut'); if (o) o.addEventListener('click', async () => { status(T('wait')); await sync(); await wipeLocal(); localStorage.removeItem(OWNER); localStorage.setItem('espejo_noquiz', '1'); await sb.auth.signOut(); location.reload(); });
 }
 sb.auth.onAuthStateChange((ev, session) => {
-  const was = user && user.id; user = session ? session.user : null; window.espejoUser = !!user; window.espejoUID = user ? user.id : null; document.dispatchEvent(new Event('espejo-auth')); render();
+  const was = user && user.id; user = session ? session.user : null; setTimeout(renderMail, 0); window.espejoUser = !!user; window.espejoUID = user ? user.id : null; document.dispatchEvent(new Event('espejo-auth')); render();
   if (user && was !== user.id) setTimeout(async () => {
     localStorage.removeItem('espejo_noquiz');
     const owner = localStorage.getItem(OWNER);

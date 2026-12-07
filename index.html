@@ -23,6 +23,10 @@
     <p data-t="hero_p">Piezas de diseñador rebajadas en boutiques y tiendas que envían a tu país, combinadas en looks listos para comprar.</p>
     <div class="acts"><a class="btn" href="#looks-lista" data-t="see_looks">Ver looks</a><a class="btn sale" href="#rebajas" data-t="see_sale">Ver chollos</a><a class="btn ol" href="#espejo" data-t="mir_cta">Foto de hoy</a></div>
   </div><div class="hero-board" id="heroBoard" aria-hidden="true"></div></div>
+  <div class="wrap featstories">
+    <button type="button" class="fst fst-cover" data-story="mes"><span class="k" data-t="fs_k1">Nuevo · cada mes</span><span class="t" data-t="st_mes">Mi portada del mes</span><span class="d" data-t="fs_d1">Tus looks del mes en una portada de revista, lista para stories.</span></button>
+    <button type="button" class="fst fst-wrap" data-story="wrapped"><span class="k" data-t="fs_k2">Tu año en Espejo</span><span class="t" data-t="st_wrapped">Mi Espejo Wrapped</span><span class="d" data-t="fs_d2">Tus looks, tu color y tu prenda MVP, como el de Spotify.</span></button>
+  </div>
   <div class="wrap salestrip">
     <div class="sec-h"><h2><span data-t="strip_h">Chollos para ti</span> <span class="upto" id="stripUpto"></span></h2><a class="lnk" href="#rebajas" data-t="strip_all">Ver todas</a></div>
     <div class="hscroll" id="stripList"></div>
@@ -159,6 +163,7 @@
 <section id="t-perfil" class="wrap" hidden>
   <div class="panel" id="cuenta" style="margin-bottom:28px"></div>
   <div class="panel" id="amigas" style="margin-bottom:28px"></div>
+  <div class="panel" id="correosBox" style="margin-bottom:28px"></div>
   <a class="btn ol" href="#favoritos" style="margin-bottom:24px;display:inline-flex" data-t="go_favs">Mis favoritos</a>
   <div class="panel" id="tasteBox" style="margin-bottom:28px"></div>
   <div class="panel" style="margin-bottom:28px"><label for="tonoSel" data-t="tono_l">Tono de tu estilista</label><select id="tonoSel"><option value="carinosa" data-t="tono_c">Cariñosa</option><option value="sincera" data-t="tono_s">Sincera sin filtros</option><option value="gamberra" data-t="tono_g">Amiga gamberra</option></select></div>
@@ -178,7 +183,7 @@
 </section>
 </main>
 
-<footer><p data-t="footer">Espejo · tu estilo, prendas de calidad y las mejores rebajas en un solo sitio</p><p class="small" data-t="disclosure">Algunos enlaces pueden ser de afiliado: si compras, Espejo puede recibir una pequeña comisión sin coste para ti.</p></footer>
+<footer><p data-t="footer">Espejo · tu estilo, prendas de calidad y las mejores rebajas en un solo sitio</p><p class="small" data-t="disclosure">Algunos enlaces pueden ser de afiliado: si compras, Espejo puede recibir una pequeña comisión sin coste para ti.</p><p class="small" style="margin-top:8px"><a href="/privacidad.html" data-t="priv_link">Privacidad y condiciones</a></p></footer>
 <div class="quiz" id="quiz" hidden></div>
 <script src="app.js"></script>
 <script type="module" src="cuenta.js"></script>
