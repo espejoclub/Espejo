@@ -371,3 +371,12 @@ h3.because{font-size:26px;margin:18px 0 12px}
 .hscroll .card .fitn,.hscroll .card .pnote{display:none}.hscroll .card .brand{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brow input.need{border:2px solid #9e2a22}
 .tripwx{margin:14px 0 4px;font-size:15px}.triph{margin:20px 0 8px;font-weight:500;font-size:18px}.triptips{margin:18px 0 0;padding-left:20px;line-height:1.6;font-size:14px;color:var(--mut,#6b6259)}
+
+#pick.pick{display:block;margin:6px 0 14px}
+.pgrp{border-bottom:1px solid var(--line)}
+.pgrp summary{cursor:pointer;list-style:none;padding:12px 2px;font-size:14px;display:flex;align-items:center}
+.pgrp summary::-webkit-details-marker{display:none}
+.pgrp summary span{color:var(--mute,#8a8079);font-size:12px;margin-left:auto}
+.pgrp summary::after{content:'+';margin-left:10px;font-size:18px;line-height:1}
+.pgrp[open] summary::after{content:'–'}
+.pgrp .pick{margin:0 0 12px}
