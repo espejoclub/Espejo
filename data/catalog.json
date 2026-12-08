@@ -7259,8 +7259,8 @@
    "precioEUR": 117,
    "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/mini-dresses/striped-cotton-jersey-mini-dress/46376663163106763",
    "region": "eu",
-   "imgCut": "cut/nap-polo-stripe-mini.webp",
-   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163106763/in/w2000_q60.jpg"
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163106763/in/w2000_q60.jpg",
+   "imgCutMal": true
   },
   {
    "id": "nap-mother-brooke-latte",
