@@ -36,7 +36,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/e-nap-staud-bea-patent.webp"
+   "imgCut": "cut/e-nap-staud-bea-patent.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163027515/in/w2000_q60.jpg"
   },
   {
    "id": "sbp-staud-tommy-beaded",
@@ -71,7 +72,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sbp-staud-tommy-beaded.webp"
+   "imgCut": "cut/sbp-staud-tommy-beaded.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/staud/staud3273674732/staud3273674732_1747855004593_2-0.jpg"
   },
   {
    "id": "staud-piazza-plaid-dress",
@@ -110,7 +112,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/staud-piazza-plaid-dress.webp"
+   "imgCut": "cut/staud-piazza-plaid-dress.webp",
+   "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_R26P2139VN-VLPD-XS_ECOM_1.jpg?v=1779486607&width=1179"
   },
   {
    "id": "staud-lyra-plaid-midi",
@@ -149,7 +152,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/staud-lyra-plaid-midi.webp"
+   "imgCut": "cut/staud-lyra-plaid-midi.webp",
+   "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_R26P2176VN-VLPD-XS_ECOM_1.jpg"
   },
   {
    "id": "staud-christos-stripe-tote",
@@ -184,7 +188,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/staud-christos-stripe-tote.webp"
+   "imgCut": "cut/staud-christos-stripe-tote.webp",
+   "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_H26P7007PC-MONS-OS_ECOM_2.jpg?v=1777088159&width=1179"
   },
   {
    "id": "staud-giada-sweater",
@@ -223,7 +228,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/staud-giada-sweater.webp"
+   "imgCut": "cut/staud-giada-sweater.webp",
+   "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_R26P3113CA-BCLD-XS_ECOM_1.jpg?v=1778596001&width=1179"
   },
   {
    "id": "ss-staud-black-silvia-top",
@@ -368,7 +374,8 @@
    ],
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/c-staud-caro-tote.webp"
+   "imgCut": "cut/c-staud-caro-tote.webp",
+   "imgCutDe": "https://cdn-images.farfetch-contents.com/33/52/61/26/33526126_64550656_1000.jpg"
   },
   {
    "id": "c-staud-suede-satchel",
@@ -399,7 +406,9 @@
    "estampado": false,
    "q": "STAUD Suede zip-top satchel Farfetch",
    "visto": "2026-12-06",
-   "alta": "2026-12-06"
+   "alta": "2026-12-06",
+   "imgCutMal": true,
+   "imgCutDe": "https://cdn-images.farfetch-contents.com/30/99/02/20/30990220_60581659_1000.jpg"
   },
   {
    "id": "out-ganni-chelsea-red",
@@ -452,7 +461,9 @@
     "42"
    ],
    "visto": "2026-12-07",
-   "alta": "2026-12-07"
+   "alta": "2026-12-07",
+   "imgCutMal": true,
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e1e47dc1-43ba-4133-a99d-faa761bf2b1e_89f0315c-bf33-43a7-8f9d-753902d2cfc8.jpg?v=1783186809"
   },
   {
    "id": "out-ganni-chelsea-black",
@@ -502,7 +513,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/out-ganni-chelsea-black.webp"
+   "imgCut": "cut/out-ganni-chelsea-black.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/608476a7-dfaa-47c3-b149-cdcbff4fb0d5.jpg?v=1783392183"
   },
   {
    "id": "e-ganni-buckled-boots",
@@ -554,7 +566,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/e-ganni-buckled-boots.webp"
+   "imgCut": "cut/e-ganni-buckled-boots.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/57b94497-612f-4b1f-a452-c46879354bac.jpg?v=1783390065"
   },
   {
    "id": "e-ganni-laces-bag",
@@ -598,7 +611,8 @@
    "q": "Ganni Laces leather shoulder bag The Outnet",
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/e-ganni-laces-bag.webp"
+   "imgCut": "cut/e-ganni-laces-bag.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d3a65a0a-5a41-469e-87bc-a2fa5d297b2b.jpg?v=1783395180"
   },
   {
    "id": "e-ganni-leather-anthracite",
@@ -642,7 +656,8 @@
    "q": "Ganni Leather shoulder bag The Outnet",
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/e-ganni-leather-anthracite.webp"
+   "imgCut": "cut/e-ganni-leather-anthracite.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/3d98445b-3d3a-4d61-a994-cabe8198081b.jpg?v=1783391304"
   },
   {
    "id": "ss-ganni-black-curve-trousers",
@@ -883,7 +898,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/ss-ganni-beige-small-easy-shopper-tote.webp"
+   "imgCut": "cut/ss-ganni-beige-small-easy-shopper-tote.webp",
+   "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262144F049005_1/ganni-beige-small-easy-shopper-tote.jpg"
   },
   {
    "id": "ss-ganni-black-floral-minidress",
@@ -953,7 +969,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/ss-ganni-beige-pony-printed-large-tote.webp"
+   "imgCut": "cut/ss-ganni-beige-pony-printed-large-tote.webp",
+   "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/261144F049013_1/ganni-beige-pony-printed-large-tote.jpg"
   },
   {
    "id": "ss-ganni-black-pointelle-cardigan",
@@ -1036,7 +1053,8 @@
    "q": "Jacquemus Le Chiquito Moyen leather tote The Outnet",
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/e-jacq-chiquito-moyen.webp"
+   "imgCut": "cut/e-jacq-chiquito-moyen.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/fbf93f6b-fe5b-4280-a517-41370d2e52ea.jpg?v=1783202041"
   },
   {
    "id": "ss-jacque-black-la-maille-nuvola-tank-top",
@@ -1104,7 +1122,9 @@
     "One Size"
    ],
    "visto": "2026-12-07",
-   "alta": "2026-12-07"
+   "alta": "2026-12-07",
+   "imgCutMal": true,
+   "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262553F029000_1/jacquemus-black-le-foulard-tulipe-scarf.jpg"
   },
   {
    "id": "c-jacquemus-pointed-flats",
@@ -1136,7 +1156,8 @@
    "q": "Jacquemus Pointed ballet flats Farfetch",
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/c-jacquemus-pointed-flats.webp"
+   "imgCut": "cut/c-jacquemus-pointed-flats.webp",
+   "imgCutDe": "https://cdn-images.farfetch-contents.com/34/42/25/44/34422544_65536802_1000.jpg"
   },
   {
    "id": "d-jacquemus-low-turni",
@@ -1172,7 +1193,8 @@
    ],
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/d-jacquemus-low-turni.webp"
+   "imgCut": "cut/d-jacquemus-low-turni.webp",
+   "imgCutDe": "https://img.ssensemedia.com/images/w_640/261553F122005_1/jacquemus-white-the-low-turni-heels.jpg"
   },
   {
    "id": "d-ulla-raffia-mini-crossbody",
@@ -1207,7 +1229,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/d-ulla-raffia-mini-crossbody.webp"
+   "imgCut": "cut/d-ulla-raffia-mini-crossbody.webp",
+   "imgCutDe": "https://is8.revolveassets.com/images/p4/n/d/ULLA-WY64_V1.jpg"
   },
   {
    "id": "d-ulla-marina-scallop-bag",
@@ -1242,7 +1265,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-06",
-   "imgCut": "cut/d-ulla-marina-scallop-bag.webp"
+   "imgCut": "cut/d-ulla-marina-scallop-bag.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/ullaj/ullaj2373914a9b/ullaj2373914a9b_1785249488322_2-0.jpg"
   },
   {
    "id": "nor-tory-kira-travel-loafer",
@@ -1274,7 +1298,8 @@
    "q": "Tory Burch Kira travel loafer Nordstrom",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-tory-kira-travel-loafer.webp"
+   "imgCut": "cut/nor-tory-kira-travel-loafer.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/9bc45412-5d64-4140-bb2b-ad3da8a050a0.jpeg"
   },
   {
    "id": "nor-tory-flat-card-case",
@@ -1309,7 +1334,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-tory-flat-card-case.webp"
+   "imgCut": "cut/nor-tory-flat-card-case.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/32576d1a-c8bf-4699-8a8f-067e1f2dcada.jpeg"
   },
   {
    "id": "nor-tory-mini-perry-tote",
@@ -1344,7 +1370,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-tory-mini-perry-tote.webp"
+   "imgCut": "cut/nor-tory-mini-perry-tote.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/503683ba-9531-48f8-9b4e-6cd3d12c67a0.jpeg"
   },
   {
    "id": "nor-tory-buckle-strap-pump",
@@ -1376,7 +1403,8 @@
    "q": "Tory Burch Double T buckle strap pump Nordstrom",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-tory-buckle-strap-pump.webp"
+   "imgCut": "cut/nor-tory-buckle-strap-pump.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/211ce7b7-f7af-4739-89bc-e839e59a1582.jpeg"
   },
   {
    "id": "sbp-tory-reva-travel-leopard",
@@ -1411,7 +1439,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sbp-tory-reva-travel-leopard.webp"
+   "imgCut": "cut/sbp-tory-reva-travel-leopard.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/toryb/toryb5122325cd7/toryb5122325cd7_1756241646408_2-0.jpg"
   },
   {
    "id": "nor-samedelman-lea-loafer",
@@ -1443,7 +1472,8 @@
    "q": "Sam Edelman Lea platform loafer Nordstrom",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-samedelman-lea-loafer.webp"
+   "imgCut": "cut/nor-samedelman-lea-loafer.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/d64b89cd-529b-42dd-a266-c2e4b4d7c731.jpeg"
   },
   {
    "id": "nor-samedelman-perla-boot",
@@ -1475,7 +1505,8 @@
    "q": "Sam Edelman Perla knee high boot Nordstrom",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-samedelman-perla-boot.webp"
+   "imgCut": "cut/nor-samedelman-perla-boot.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/a9718d79-fdd0-43c5-b93d-bb9765ac74e1.jpeg"
   },
   {
    "id": "nor-samedelman-michaela-maryjane",
@@ -1507,7 +1538,8 @@
    "q": "Sam Edelman Michaela Mary Jane flat Nordstrom",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-samedelman-michaela-maryjane.webp"
+   "imgCut": "cut/nor-samedelman-michaela-maryjane.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/9494f11f-72bf-44ff-9337-48779a4f4c6f.jpeg"
   },
   {
    "id": "sbp-samedelman-shira-woven",
@@ -1545,7 +1577,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sbp-samedelman-shira-woven.webp"
+   "imgCut": "cut/sbp-samedelman-shira-woven.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/samed/samed4276813149/samed4276813149_1782768865795_2-0.jpg"
   },
   {
    "id": "nor-vince-hailey-bootie",
@@ -1577,7 +1610,8 @@
    "q": "Vince Hailey bootie Nordstrom",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-vince-hailey-bootie.webp"
+   "imgCut": "cut/nor-vince-hailey-bootie.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/62fe5062-aab5-4cc7-b458-d064b45a10d5.jpeg"
   },
   {
    "id": "sim-vince-teo-loafer",
@@ -1620,7 +1654,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sim-vince-teo-loafer.webp"
+   "imgCut": "cut/sim-vince-teo-loafer.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a6e2eb7d9f74ab3a44c510cbb576d60.jpg?v=1795028864"
   },
   {
    "id": "sim-vince-nora-loafer",
@@ -1655,7 +1690,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sim-vince-nora-loafer.webp"
+   "imgCut": "cut/sim-vince-nora-loafer.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a6291423cce47e3b494b07bdbd38dc3.jpg?v=1791221967"
   },
   {
    "id": "nor-vbeard-slouch-suede-bag",
@@ -1690,7 +1726,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/nor-vbeard-slouch-suede-bag.webp"
+   "imgCut": "cut/nor-vbeard-slouch-suede-bag.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/02075463-d59f-4382-922a-b8a81d811814.jpeg"
   },
   {
    "id": "farm-garden-of-life-blouse",
@@ -1734,7 +1771,8 @@
    ],
    "visto": "2026-12-08",
    "alta": "2026-12-07",
-   "imgCut": "cut/farm-garden-of-life-blouse.webp"
+   "imgCut": "cut/farm-garden-of-life-blouse.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73520.005_2/farm-rio.jpg"
   },
   {
    "id": "farm-emily-tapestry-midi",
@@ -1826,7 +1864,8 @@
    ],
    "visto": "2026-12-08",
    "alta": "2026-12-07",
-   "imgCut": "cut/farm-emily-drawstring-midi.webp"
+   "imgCut": "cut/farm-emily-drawstring-midi.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73542.001_2/farm-rio.jpg"
   },
   {
    "id": "era-farmrio-jelly-flower",
@@ -1861,7 +1900,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/era-farmrio-jelly-flower.webp"
+   "imgCut": "cut/era-farmrio-jelly-flower.webp",
+   "imgCutDe": "https://www.eraldo.com/cdn/shop/files/7444955_c65bd8a1-0a74-499b-b48d-4a58720c969c_3200x.jpg?v=1774941600"
   },
   {
    "id": "farm-coast-scarf-blouse",
@@ -1905,7 +1945,8 @@
    ],
    "visto": "2026-12-08",
    "alta": "2026-12-07",
-   "imgCut": "cut/farm-coast-scarf-blouse.webp"
+   "imgCut": "cut/farm-coast-scarf-blouse.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73532.001_2/farm-rio.jpg"
   },
   {
    "id": "farm-ainika-rustic-maxi",
@@ -1944,7 +1985,8 @@
    ],
    "visto": "2026-12-08",
    "alta": "2026-12-07",
-   "imgCut": "cut/farm-ainika-rustic-maxi.webp"
+   "imgCut": "cut/farm-ainika-rustic-maxi.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/J16711.001_2/farm-rio.jpg"
   },
   {
    "id": "farm-delhi-velvet-maxi",
@@ -1985,7 +2027,8 @@
    ],
    "visto": "2026-12-08",
    "alta": "2026-12-07",
-   "imgCut": "cut/farm-delhi-velvet-maxi.webp"
+   "imgCut": "cut/farm-delhi-velvet-maxi.webp",
+   "imgCutDe": "https://img.giglio.com/imager/prodZoom/J39120.014_2/farm-rio.jpg"
   },
   {
    "id": "farm-fresh-fish-skirt",
@@ -2022,7 +2065,8 @@
    ],
    "visto": "2026-12-08",
    "alta": "2026-12-07",
-   "imgCut": "cut/farm-fresh-fish-skirt.webp"
+   "imgCut": "cut/farm-fresh-fish-skirt.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73534.001_2/farm-rio.jpg"
   },
   {
    "id": "rev-loeffler-bailey-clutch",
@@ -2057,7 +2101,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/rev-loeffler-bailey-clutch.webp"
+   "imgCut": "cut/rev-loeffler-bailey-clutch.webp",
+   "imgCutDe": "https://is8.revolveassets.com/images/p4/n/d/LOEF-WY278_V1.jpg"
   },
   {
    "id": "rev-loeffler-laith-crochet-bag",
@@ -2092,7 +2137,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/rev-loeffler-laith-crochet-bag.webp"
+   "imgCut": "cut/rev-loeffler-laith-crochet-bag.webp",
+   "imgCutDe": "https://is8.revolveassets.com/images/p4/n/d/LOEF-WY294_V1.jpg"
   },
   {
    "id": "lr-nara-gingham-scarf",
@@ -2127,7 +2173,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/lr-nara-gingham-scarf.webp"
+   "imgCut": "cut/lr-nara-gingham-scarf.webp",
+   "imgCutDe": "https://loefflerrandall.com/cdn/shop/files/NARA-WO-BRLGG_1.jpg?v=1762192038"
   },
   {
    "id": "lr-kenzie-leopard-bag",
@@ -2162,7 +2209,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/lr-kenzie-leopard-bag.webp"
+   "imgCut": "cut/lr-kenzie-leopard-bag.webp",
+   "imgCutDe": "https://loefflerrandall.com/cdn/shop/files/KENZIE-JE-LEPRD_1.jpg?v=1761921331"
   },
   {
    "id": "lr-astrid-leopard-scrunchie",
@@ -2197,7 +2245,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/lr-astrid-leopard-scrunchie.webp"
+   "imgCut": "cut/lr-astrid-leopard-scrunchie.webp",
+   "imgCutDe": "https://loefflerrandall.com/cdn/shop/files/ASTRID-JE-LEPRD_1.jpg?v=1758562959"
   },
   {
    "id": "lr-valerie-bow-clutch",
@@ -2232,7 +2281,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/lr-valerie-bow-clutch.webp"
+   "imgCut": "cut/lr-valerie-bow-clutch.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/VALERIE-MO-PPINK_1.jpg?v=1770651385"
   },
   {
    "id": "sbp-simkhai-danna-loafers",
@@ -2272,7 +2322,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sbp-simkhai-danna-loafers.webp"
+   "imgCut": "cut/sbp-simkhai-danna-loafers.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/jondb/jondb320822268a/jondb320822268a_1780423448280_2-0.jpg"
   },
   {
    "id": "sbp-alc-rita-straw-bag",
@@ -2307,7 +2358,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sbp-alc-rita-straw-bag.webp"
+   "imgCut": "cut/sbp-alc-rita-straw-bag.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/alccc/alccc4317279443/alccc4317279443_1782425197882_2-0.jpg"
   },
   {
    "id": "sbp-marcjacobs-leopard-mini",
@@ -2342,7 +2394,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/sbp-marcjacobs-leopard-mini.webp"
+   "imgCut": "cut/sbp-marcjacobs-leopard-mini.webp",
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/mjadb/mjadb3437815318/mjadb3437815318_1789075687758_2-0.jpg"
   },
   {
    "id": "sbp-isabelmarant-yenky-tote",
@@ -2376,7 +2429,9 @@
     "Única"
    ],
    "visto": "2026-12-07",
-   "alta": "2026-12-07"
+   "alta": "2026-12-07",
+   "imgCutMal": true,
+   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/ismdb/ismdb3260210719/ismdb3260210719_1783702974229_2-0.jpg"
   },
   {
    "id": "ss-isabel-blue-jaylis-jeans",
@@ -2553,7 +2608,8 @@
    "q": "Isabel Marant Belni ballet flats Farfetch",
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/c-isabelmarant-belni-flats.webp"
+   "imgCut": "cut/c-isabelmarant-belni-flats.webp",
+   "imgCutDe": "https://cdn-images.farfetch-contents.com/31/19/58/05/31195805_65214507_1000.jpg"
   },
   {
    "id": "e-yoox-marant-ankle-lightbrown",
@@ -2588,7 +2644,8 @@
    ],
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/e-yoox-marant-ankle-lightbrown.webp"
+   "imgCut": "cut/e-yoox-marant-ankle-lightbrown.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/17/17552031ET_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "otr-bash-knit-ecru",
@@ -2651,7 +2708,8 @@
    "q": "Rich & Royal Striped boat-neck sweater Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-rr-stripe-boatneck.webp"
+   "imgCut": "cut/otr-rr-stripe-boatneck.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/cb0a6771-508f-41b9-b245-b1460ec26b6f.jpeg"
   },
   {
    "id": "otr-reiss-woolcash-cream",
@@ -2682,7 +2740,9 @@
    "estampado": false,
    "q": "Reiss Wool-cashmere crew-neck sweater Otrium",
    "visto": "2026-12-07",
-   "alta": "2026-12-07"
+   "alta": "2026-12-07",
+   "imgCutMal": true,
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/1bb142d3-f918-45b1-b3b4-8d4ff15371ba.jpeg"
   },
   {
    "id": "otr-fc-mozart-green",
@@ -2745,7 +2805,8 @@
    "q": "White Stuff Striped crew-neck jumper Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-ws-jana-stripe.webp"
+   "imgCut": "cut/otr-ws-jana-stripe.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2026/03/5063390750097_01KMG6KX6PW4D6T4A191P6Y7DZ.jpg"
   },
   {
    "id": "otr-ws-megan-print",
@@ -2777,7 +2838,8 @@
    "q": "White Stuff Printed jersey midi dress Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-ws-megan-print.webp"
+   "imgCut": "cut/otr-ws-megan-print.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/84887909-3d36-49f7-8c2a-43d8a8875bce.jpeg"
   },
   {
    "id": "otr-pinko-calasparra",
@@ -2809,7 +2871,8 @@
    "q": "Pinko Two-tone cotton sweater Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-pinko-calasparra.webp"
+   "imgCut": "cut/otr-pinko-calasparra.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2022/10/8055209530775_01GGHSDEQ6VWB06YY5RMS0X0JC.jpg"
   },
   {
    "id": "ita-pinko-loveberry-belt-beige",
@@ -2847,7 +2910,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/ita-pinko-loveberry-belt-beige.webp"
+   "imgCut": "cut/ita-pinko-loveberry-belt-beige.webp",
+   "imgCutDe": "https://italist.com/cdn/shop/files/img_0_a84b3977-a536-4c65-baa4-b5371eff256b.jpg?v=1781271774"
   },
   {
    "id": "ita-pinko-silk-scarf",
@@ -2882,7 +2946,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/ita-pinko-silk-scarf.webp"
+   "imgCut": "cut/ita-pinko-silk-scarf.webp",
+   "imgCutDe": "https://italist.com/cdn/shop/files/1264793.jpg?v=1787083975"
   },
   {
    "id": "gig-pinko-wool-violeta",
@@ -2955,7 +3020,8 @@
    ],
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/b-pinko-sling-heel-black.webp"
+   "imgCut": "cut/b-pinko-sling-heel-black.webp",
+   "imgCutDe": "https://italist.com/cdn/shop/files/img_0_82e405db-aab4-4905-aea6-c31c2c290596.jpg?v=1781272031"
   },
   {
    "id": "otr-ss-garden-green",
@@ -3018,7 +3084,8 @@
    "q": "Scotch & Soda Flowy belted trench coat Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-ss-flowy-trench.webp"
+   "imgCut": "cut/otr-ss-flowy-trench.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/65dcf62f-3fb1-43f0-b368-c7e18665629e.jpeg"
   },
   {
    "id": "otr-guess-denise-paisley",
@@ -3050,7 +3117,8 @@
    "q": "Guess by Marciano Floral paisley wrap top Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-guess-denise-paisley.webp"
+   "imgCut": "cut/otr-guess-denise-paisley.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/f6b37221-cf5a-4378-8e71-93f258128998.jpeg"
   },
   {
    "id": "otr-as-mina-pardus",
@@ -3082,7 +3150,8 @@
    "q": "AllSaints Leopard-print maxi dress Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-as-mina-pardus.webp"
+   "imgCut": "cut/otr-as-mina-pardus.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/82d1cf0d-af80-4d7c-aeca-b7ebfdd5df04.jpeg"
   },
   {
    "id": "otr-ikks-houndstooth-coat",
@@ -3114,7 +3183,8 @@
    "q": "IKKS Red houndstooth long coat Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-ikks-houndstooth-coat.webp"
+   "imgCut": "cut/otr-ikks-houndstooth-coat.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2025/07/3605433240299_01K0TZE7F83X2SAPKZZSYMSM8C.jpg"
   },
   {
    "id": "otr-gant-car-coat",
@@ -3146,7 +3216,8 @@
    "q": "GANT Car coat Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-gant-car-coat.webp"
+   "imgCut": "cut/otr-gant-car-coat.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/519e4aaa-9a2b-4b7f-9721-e17560c4247a.jpeg"
   },
   {
    "id": "otr-levis-bree-trench",
@@ -3178,7 +3249,8 @@
    "q": "Levi's Bree barn trench coat Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-levis-bree-trench.webp"
+   "imgCut": "cut/otr-levis-bree-trench.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/2b4e2265-57ac-4f9f-a358-16185bc2de3a.jpeg"
   },
   {
    "id": "otr-mk-small-satchel",
@@ -3210,7 +3282,8 @@
    "q": "Michael Kors Small leather handle satchel Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-mk-small-satchel.webp"
+   "imgCut": "cut/otr-mk-small-satchel.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2025/10/885e34d0-feb5-4225-9031-299d4c32f64f.jpg"
   },
   {
    "id": "otr-mk-lyle",
@@ -3242,7 +3315,8 @@
    "q": "Michael Kors Lyle leather boots Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-mk-lyle.webp"
+   "imgCut": "cut/otr-mk-lyle.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/75859a90-4450-442d-9000-8e80fd22b03a.jpeg"
   },
   {
    "id": "otr-furla-mialuna",
@@ -3274,7 +3348,8 @@
    "q": "Furla Mialuna small leather crossbody Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-furla-mialuna.webp"
+   "imgCut": "cut/otr-furla-mialuna.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/b3cba2f0-84e1-4d40-acf7-e28eaaac8263.jpeg"
   },
   {
    "id": "otr-furla-luce",
@@ -3306,7 +3381,8 @@
    "q": "Furla Luce small leather crossbody Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-furla-luce.webp"
+   "imgCut": "cut/otr-furla-luce.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/53a4395c-56e1-45f4-a246-b20ac6462a3e.jpeg"
   },
   {
    "id": "otr-sm-ruskin",
@@ -3338,7 +3414,8 @@
    "q": "Steve Madden Ruskin suede boots Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-sm-ruskin.webp"
+   "imgCut": "cut/otr-sm-ruskin.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/58ae71c6-fa4f-49d6-aaa1-21a1dad03a93.jpeg"
   },
   {
    "id": "otr-tb-bellevaux",
@@ -3370,7 +3447,8 @@
    "q": "Timberland Bellevaux suede Chelsea boots Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-tb-bellevaux.webp"
+   "imgCut": "cut/otr-tb-bellevaux.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/e8a2ccc5-e12d-47d6-b1eb-886b9a118fd0.jpeg"
   },
   {
    "id": "otr-unisa-barley",
@@ -3402,7 +3480,8 @@
    "q": "Unisa Leather ankle boots Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/otr-unisa-barley.webp"
+   "imgCut": "cut/otr-unisa-barley.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/11/b7072e16-866e-4038-a1fd-fd846b1bd5c6.jpeg"
   },
   {
    "id": "gig-smaxmara-turtleneck-gris",
@@ -3437,7 +3516,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/gig-smaxmara-turtleneck-gris.webp"
+   "imgCut": "cut/gig-smaxmara-turtleneck-gris.webp",
+   "imgCutDe": "https://img.giglio.com/imager/prodZoom/I86125.020_2/s-max-mara.jpg"
   },
   {
    "id": "gig-maxmara-studio-pant-camel",
@@ -3508,7 +3588,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/gig-polo-rl-woolcash-navy.webp"
+   "imgCut": "cut/gig-polo-rl-woolcash-navy.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I71222.009_2/polo-ralph-lauren.jpg"
   },
   {
    "id": "era-aninebing-brie",
@@ -3579,7 +3660,8 @@
    "tipoTalla": "vaquero",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCut": "cut/era-coh-raine-black.webp"
+   "imgCut": "cut/era-coh-raine-black.webp",
+   "imgCutDe": "https://www.eraldo.com/cdn/shop/files/7315635_3200x.jpg"
   },
   {
    "id": "ss-frame-black-cropped-cashmere-mockneck-sweater",
@@ -3992,7 +4074,9 @@
    "estampado": false,
    "q": "Moschino Moschino Couture Neck Scarf Giglio",
    "visto": "2026-12-06",
-   "alta": "2026-12-06"
+   "alta": "2026-12-06",
+   "imgCutMal": true,
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/416111.002_1/moschino-couture.jpg"
   },
   {
    "id": "b-sp-pearl-bow-earrings",
@@ -4024,7 +4108,8 @@
    "q": "Self-Portrait Pearl and Crystal Bow Earrings Italist",
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCut": "cut/b-sp-pearl-bow-earrings.webp"
+   "imgCut": "cut/b-sp-pearl-bow-earrings.webp",
+   "imgCutDe": "https://italist.com/cdn/shop/files/10634981.jpg?v=1781174855"
   },
   {
    "id": "ss-blumar-khaki-printed-jeans",
@@ -4094,7 +4179,8 @@
    "precioEUR": 50.99,
    "link": "https://www.otrium.es/product/long-dress-rose",
    "region": "eu",
-   "imgCut": "cut/otr-bash-long-dress-rose.webp"
+   "imgCut": "cut/otr-bash-long-dress-rose.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/447d7133-2dbd-4cff-b0c7-09547eebdb90.jpeg"
   },
   {
    "id": "otr-bash-daya-ecru",
@@ -4127,7 +4213,8 @@
    "precioEUR": 47.99,
    "link": "https://www.otrium.es/product/robe-daya-ecru",
    "region": "eu",
-   "imgCut": "cut/otr-bash-daya-ecru.webp"
+   "imgCut": "cut/otr-bash-daya-ecru.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/18b99b02-173f-44ff-ab27-d1cbfb2f81d6.jpeg"
   },
   {
    "id": "otr-bash-nastasia-vert",
@@ -4160,7 +4247,8 @@
    "precioEUR": 72.99,
    "link": "https://www.otrium.es/product/robe-nastasia-vert",
    "region": "eu",
-   "imgCut": "cut/otr-bash-nastasia-vert.webp"
+   "imgCut": "cut/otr-bash-nastasia-vert.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/d35250cc-70d2-4dab-a1b4-57551cc1f8d5.jpeg"
   },
   {
    "id": "otr-bash-long-dress-blue",
@@ -4193,7 +4281,8 @@
    "precioEUR": 106,
    "link": "https://www.otrium.es/product/long-dress-blue-5",
    "region": "eu",
-   "imgCut": "cut/otr-bash-long-dress-blue.webp"
+   "imgCut": "cut/otr-bash-long-dress-blue.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/01185375-eca7-4dad-931e-f50fd074e1e0.jpeg"
   },
   {
    "id": "otr-icode-parrot-shirtdress",
@@ -4226,7 +4315,8 @@
    "precioEUR": 40.99,
    "link": "https://www.otrium.es/product/mauve-long-shirt-dress-with-parrot-print-parma",
    "region": "eu",
-   "imgCut": "cut/otr-icode-parrot-shirtdress.webp"
+   "imgCut": "cut/otr-icode-parrot-shirtdress.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/14b241ab-9814-4829-a9fd-ebe45082f306.jpeg"
   },
   {
    "id": "otr-louisemisha-marjorie",
@@ -4259,7 +4349,8 @@
    "precioEUR": 70.99,
    "link": "https://www.otrium.es/product/dress-marjorie-straw-bohemian-hindi",
    "region": "eu",
-   "imgCut": "cut/otr-louisemisha-marjorie.webp"
+   "imgCut": "cut/otr-louisemisha-marjorie.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2025/08/3664368337306_01K3RFT3DPBG0ZQC3S5RPR1QFA.jpg"
   },
   {
    "id": "otr-stenstroms-desiree",
@@ -4292,7 +4383,8 @@
    "precioEUR": 40.99,
    "link": "https://www.otrium.es/product/desiree-dress-beige-pattern",
    "region": "eu",
-   "imgCut": "cut/otr-stenstroms-desiree.webp"
+   "imgCut": "cut/otr-stenstroms-desiree.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2024/12/7311609860821_01JEZ6K1G3R94SP5V7FYAK7CQE.jpg"
   },
   {
    "id": "otr-iro-palomo-burgundy",
@@ -4325,7 +4417,8 @@
    "precioEUR": 69.99,
    "link": "https://www.otrium.es/product/palomo-dress-burgundy",
    "region": "eu",
-   "imgCut": "cut/otr-iro-palomo-burgundy.webp"
+   "imgCut": "cut/otr-iro-palomo-burgundy.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/12/c1694aa0-fd0a-4926-bc7c-85c56622e258.jpeg"
   },
   {
    "id": "otr-stories-rosalyn-beige",
@@ -4358,7 +4451,8 @@
    "precioEUR": 34.99,
    "link": "https://www.otrium.es/product/rosalyn-dress-beige",
    "region": "eu",
-   "imgCut": "cut/otr-stories-rosalyn-beige.webp"
+   "imgCut": "cut/otr-stories-rosalyn-beige.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/04/d5f99567-d4c5-4e87-92c0-3a860e321bb4.jpeg"
   },
   {
    "id": "otr-marciano-nouveau-floral",
@@ -4391,7 +4485,8 @@
    "precioEUR": 69.99,
    "link": "https://www.otrium.es/product/nouveau-floral-maxi-noveau-fleur",
    "region": "eu",
-   "imgCut": "cut/otr-marciano-nouveau-floral.webp"
+   "imgCut": "cut/otr-marciano-nouveau-floral.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/3b9f6a31-6b3b-4e72-a756-5d15a0df2a7f.jpeg"
   },
   {
    "id": "otr-pinko-accogliere-satin",
@@ -4424,7 +4519,8 @@
    "precioEUR": 47.99,
    "link": "https://www.otrium.es/product/accogliere-1-abito-satin-stamp-multicolor-pinkgreen",
    "region": "eu",
-   "imgCut": "cut/otr-pinko-accogliere-satin.webp"
+   "imgCut": "cut/otr-pinko-accogliere-satin.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2023/06/de8cab3c-19bc-40c1-ad07-ad615d8e9ac2.jpg"
   },
   {
    "id": "otr-reiss-button-knit-midi",
@@ -4457,7 +4553,8 @@
    "precioEUR": 82.99,
    "link": "https://www.otrium.es/product/button-front-knitted-midi-dress-black-ivory",
    "region": "eu",
-   "imgCut": "cut/otr-reiss-button-knit-midi.webp"
+   "imgCut": "cut/otr-reiss-button-knit-midi.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/dfd62ec6-1460-4863-9e73-c5764e33f034.jpeg"
   },
   {
    "id": "otr-tedbaker-leelia-skirt",
@@ -4489,7 +4586,9 @@
    "precioAntes": "179 €",
    "precioEUR": 54.99,
    "link": "https://www.otrium.es/product/wms-leelia-printed-midi-bias-cut-skirt-ivory",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/a04333c2-d997-4e57-8aa4-a0477ff93610.jpeg"
   },
   {
    "id": "otr-richroyal-leopard-denim-skirt",
@@ -4522,7 +4621,8 @@
    "precioEUR": 37.99,
    "link": "https://www.otrium.es/product/long-leopard-print-denim-skirt-caffee-latte",
    "region": "eu",
-   "imgCut": "cut/otr-richroyal-leopard-denim-skirt.webp"
+   "imgCut": "cut/otr-richroyal-leopard-denim-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/bbbbd2c8-c287-4461-900a-94bfe65e7b69.jpeg"
   },
   {
    "id": "otr-reiss-axelle-linen-skirt",
@@ -4555,7 +4655,8 @@
    "precioEUR": 35.99,
    "link": "https://www.otrium.es/product/axelle-linen-skirt-rust",
    "region": "eu",
-   "imgCut": "cut/otr-reiss-axelle-linen-skirt.webp"
+   "imgCut": "cut/otr-reiss-axelle-linen-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2024/10/5059999358031_01J9RQR745GDWQ472MYMJ8X57C.jpg"
   },
   {
    "id": "otr-kooples-daisy-skirt",
@@ -4588,7 +4689,8 @@
    "precioEUR": 25.99,
    "link": "https://www.otrium.es/product/smock-print-daisy-dot-short-skirt-pink",
    "region": "eu",
-   "imgCut": "cut/otr-kooples-daisy-skirt.webp"
+   "imgCut": "cut/otr-kooples-daisy-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/5f013a12-3d20-412e-ab11-378fd608bca0.jpeg"
   },
   {
    "id": "otr-pinko-goku-skirt",
@@ -4621,7 +4723,8 @@
    "precioEUR": 41.99,
    "link": "https://www.otrium.es/product/goku-skirt-white-black",
    "region": "eu",
-   "imgCut": "cut/otr-pinko-goku-skirt.webp"
+   "imgCut": "cut/otr-pinko-goku-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2025/04/8057769220585_01JR7RJ5NWDR561WTRR6B4A0HB.jpg"
   },
   {
    "id": "otr-paige-manhattan-bluemoon",
@@ -4718,7 +4821,8 @@
    "precioEUR": 79.99,
    "link": "https://www.otrium.es/product/flare-pin-stitch-jean-blue",
    "region": "eu",
-   "imgCut": "cut/otr-reiss-flare-pinstitch.webp"
+   "imgCut": "cut/otr-reiss-flare-pinstitch.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/cab04149-520a-4ca1-9d94-38667b9bc803.jpeg"
   },
   {
    "id": "otr-bash-wide-offwhite",
@@ -4750,7 +4854,9 @@
    "precioAntes": "195 €",
    "precioEUR": 50.99,
    "link": "https://www.otrium.es/product/wide-trousers-offwhite",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/7e5e0860-71e0-4de9-913b-3af355b7a6bc.jpeg"
   },
   {
    "id": "otr-iro-hanifi-midblue",
@@ -4783,7 +4889,8 @@
    "precioEUR": 41.99,
    "link": "https://www.otrium.es/product/hanifi-trouser-mid-blue",
    "region": "eu",
-   "imgCut": "cut/otr-iro-hanifi-midblue.webp"
+   "imgCut": "cut/otr-iro-hanifi-midblue.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/26f0625c-82e8-485b-bc85-f03e680457b4.jpeg"
   },
   {
    "id": "otr-kooples-wide-ecru",
@@ -4815,7 +4922,9 @@
    "precioAntes": "225 €",
    "precioEUR": 42.99,
    "link": "https://www.otrium.es/product/pantalon-costume-wide-ecru",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/abe0185b-699f-4f59-ba54-0eba4299fcb1.jpeg"
   },
   {
    "id": "otr-reiss-wideleg-burgundy",
@@ -4848,7 +4957,8 @@
    "precioEUR": 95.99,
    "link": "https://www.otrium.es/product/wide-leg-trouser-burgundy-3",
    "region": "eu",
-   "imgCut": "cut/otr-reiss-wideleg-burgundy.webp"
+   "imgCut": "cut/otr-reiss-wideleg-burgundy.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/e88b47ca-220e-42f8-a0b2-67c79a527a39.jpeg"
   },
   {
    "id": "otr-paulsmith-trousers-green",
@@ -4881,7 +4991,8 @@
    "precioEUR": 83.99,
    "link": "https://www.otrium.es/product/trousers-lt-greyish-green",
    "region": "eu",
-   "imgCut": "cut/otr-paulsmith-trousers-green.webp"
+   "imgCut": "cut/otr-paulsmith-trousers-green.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/5c1170d5-a903-4ca5-96d6-c3b83a01c456.jpeg"
   },
   {
    "id": "otr-reiss-check-blazer",
@@ -4914,7 +5025,8 @@
    "precioEUR": 98.99,
    "link": "https://www.otrium.es/product/sb-check-blazer-grey",
    "region": "eu",
-   "imgCut": "cut/otr-reiss-check-blazer.webp"
+   "imgCut": "cut/otr-reiss-check-blazer.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/67a32d96-8608-4e17-95f7-fa637091017a.jpeg"
   },
   {
    "id": "otr-kooples-suit-jacket-ecru",
@@ -4947,7 +5059,8 @@
    "precioEUR": 57.99,
    "link": "https://www.otrium.es/product/straight-suit-jacket-ecru",
    "region": "eu",
-   "imgCut": "cut/otr-kooples-suit-jacket-ecru.webp"
+   "imgCut": "cut/otr-kooples-suit-jacket-ecru.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/ecddbfb9-74ce-4d1d-9dcc-c5f48a4f0255.jpeg"
   },
   {
    "id": "otr-bash-venus-terracota",
@@ -4980,7 +5093,8 @@
    "precioEUR": 57.99,
    "link": "https://www.otrium.es/product/veste-venus-terracota",
    "region": "eu",
-   "imgCut": "cut/otr-bash-venus-terracota.webp"
+   "imgCut": "cut/otr-bash-venus-terracota.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/3f6aa819-54f4-4a3e-9c53-bcc15ddc65f9.jpeg"
   },
   {
    "id": "otr-tedbaker-koma-boucle",
@@ -5045,7 +5159,8 @@
    "precioEUR": 85.99,
    "link": "https://www.otrium.es/product/beige-houndstooth-suit-jacket",
    "region": "eu",
-   "imgCut": "cut/otr-ikks-houndstooth-jacket.webp"
+   "imgCut": "cut/otr-ikks-houndstooth-jacket.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/bfb49129-8f02-447f-b969-a324a1513b3b.jpeg"
   },
   {
    "id": "otr-reiss-paisley-top",
@@ -5078,7 +5193,8 @@
    "precioEUR": 79.99,
    "link": "https://www.otrium.es/product/paisley-print-top-red",
    "region": "eu",
-   "imgCut": "cut/otr-reiss-paisley-top.webp"
+   "imgCut": "cut/otr-reiss-paisley-top.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/f152cfc0-b3a0-467c-a7bc-95a2914c7d35.jpeg"
   },
   {
    "id": "otr-paige-persephone-floral",
@@ -5175,7 +5291,8 @@
    "precioEUR": 39.99,
    "link": "https://www.otrium.es/product/printed-blouse-spring-blush",
    "region": "eu",
-   "imgCut": "cut/otr-rr-spring-blush-blouse.webp"
+   "imgCut": "cut/otr-rr-spring-blush-blouse.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/94e9644a-9955-4b32-ab64-0890deeb6318.jpeg"
   },
   {
    "id": "otr-ss-fig-stripe-shirt",
@@ -5208,7 +5325,8 @@
    "precioEUR": 52.99,
    "link": "https://www.otrium.es/product/embroidery-girlfriend-shirt-fig-stripe",
    "region": "eu",
-   "imgCut": "cut/otr-ss-fig-stripe-shirt.webp"
+   "imgCut": "cut/otr-ss-fig-stripe-shirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/f3fc642f-bc7e-4275-892a-dacbde644798.jpeg"
   },
   {
    "id": "otr-iro-milanna-white",
@@ -5241,7 +5359,8 @@
    "precioEUR": 47.99,
    "link": "https://www.otrium.es/product/milanna-shirt-white",
    "region": "eu",
-   "imgCut": "cut/otr-iro-milanna-white.webp"
+   "imgCut": "cut/otr-iro-milanna-white.webp",
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/3d21d8c6-cb7a-4ba2-92f4-3e130854993a.jpeg"
   },
   {
    "id": "zal-samsoe-amelie-print",
@@ -5274,7 +5393,8 @@
    "precioEUR": 52.95,
    "link": "https://www.zalando.es/samsoee-samsoee-amelie-dress-vestido-informal-multi-colored-sa321c0m5-t11.html",
    "region": "eu",
-   "imgCut": "cut/zal-samsoe-amelie-print.webp"
+   "imgCut": "cut/zal-samsoe-amelie-print.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/aab5d8b87608427a9120cf2f149f18f9/c68b5a2241004d25921af38275ce150d.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-samsoe-amelie-greige",
@@ -5307,7 +5427,8 @@
    "precioEUR": 55.95,
    "link": "https://www.zalando.es/samsoee-samsoee-amelie-dress-vestido-camisero-greige-sa321c0ld-k12.html",
    "region": "eu",
-   "imgCut": "cut/zal-samsoe-amelie-greige.webp"
+   "imgCut": "cut/zal-samsoe-amelie-greige.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/910a552df0974077b907cb4ab2909e36/8c0faba1bb7d471b903f4a597e836931.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-samsoe-samaj-skirt",
@@ -5340,7 +5461,8 @@
    "precioEUR": 49.95,
    "link": "https://www.zalando.es/samsoee-samsoee-samaj-skirt-minifalda-black-sa321b05l-q11.html",
    "region": "eu",
-   "imgCut": "cut/zal-samsoe-samaj-skirt.webp"
+   "imgCut": "cut/zal-samsoe-samaj-skirt.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/700398e28c4647c2908b7b134943c983/437d7cd4122b40aeb65c28fc666293cd.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-prl-oxford-shirtdress-white",
@@ -5372,7 +5494,9 @@
    "precioAntes": "285,00 €",
    "precioEUR": 158.0,
    "link": "https://www.zalando.es/polo-ralph-lauren-cory-long-sleeve-day-dress-vestido-camisero-white-po221c0f7-a11.html",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/457adceae36b46b9aac3fcc9a6c37b03/d4680af727a64b358a02ae8ceaa0a060.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-prl-ricky-ecru",
@@ -5404,7 +5528,9 @@
    "precioAntes": "245,00 €",
    "precioEUR": 138.0,
    "link": "https://www.zalando.es/polo-ralph-lauren-the-ricky-pant-pantalones-ecru-po221a07x-a11.html",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/ef7f3dfad12c491eb5986e9070b18d11/94026912c7e34d469cf3fd47ace6a4cc.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-prl-chino-wide-navy",
@@ -5437,7 +5563,8 @@
    "precioEUR": 108.0,
    "link": "https://www.zalando.es/polo-ralph-lauren-cropped-flat-front-pantalones-newport-navy-po221a04s-k12.html",
    "region": "eu",
-   "imgCut": "cut/zal-prl-chino-wide-navy.webp"
+   "imgCut": "cut/zal-prl-chino-wide-navy.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/bc73df2f24194922867818721f293c99/1ce9cc8cc39d4b438766c6985f6aa541.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-bup-cata-stripe",
@@ -5470,7 +5597,8 @@
    "precioEUR": 108.0,
    "link": "https://www.zalando.es/baum-und-pferdgarten-cata-vestido-camisero-blue-bp421c06b-k11.html",
    "region": "eu",
-   "imgCut": "cut/zal-bup-cata-stripe.webp"
+   "imgCut": "cut/zal-bup-cata-stripe.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/980f4564d6744d34b9bf690acbc5ccd2/2f862cc0f2d74ff6a3466d4cfa65600e.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-bup-amaran-dress",
@@ -5503,7 +5631,8 @@
    "precioEUR": 86.0,
    "link": "https://www.zalando.es/baum-und-pferdgarten-amaran-vestido-de-coctel-blackwhite-bp421c06e-q11.html",
    "region": "eu",
-   "imgCut": "cut/zal-bup-amaran-dress.webp"
+   "imgCut": "cut/zal-bup-amaran-dress.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/be1d1fe0be924ce48de849d821fba448/10b9c15f0f2046d191aa216f407b9c85.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-bup-shevin-leopard-skirt",
@@ -5536,7 +5665,8 @@
    "precioEUR": 86.0,
    "link": "https://www.zalando.es/baum-und-pferdgarten-shevin-falda-acampanada-brown-bp421b034-o11.html",
    "region": "eu",
-   "imgCut": "cut/zal-bup-shevin-leopard-skirt.webp"
+   "imgCut": "cut/zal-bup-shevin-leopard-skirt.webp",
+   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/2ae13a5c95e74cdea8001078451f923b/7e446a2b68154289b59fd0812e8ce052.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "gig-twinset-floral-dot-mini",
@@ -5607,7 +5737,8 @@
    "precioEUR": 174.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-emporio-armani-ew004144af13341.html?cSel=002",
    "region": "eu",
-   "imgCut": "cut/gig-armani-velvet-mini-negro.webp"
+   "imgCut": "cut/gig-armani-velvet-mini-negro.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/J00130.002_2/emporio-armani.jpg"
   },
   {
    "id": "gig-imetoile-wrap-midi-negro",
@@ -5679,7 +5810,9 @@
    "precioAntes": "237,00 €",
    "precioEUR": 130.17,
    "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-twinset-261tp2680.html?cSel=001",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/H95184.001_2/twinset.jpg"
   },
   {
    "id": "gig-maxmara-tweed-pant-negro",
@@ -5751,7 +5884,8 @@
    "precioEUR": 165.75,
    "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-s-max-mara-2629136053600.html?cSel=022",
    "region": "eu",
-   "imgCut": "cut/gig-smaxmara-wool-wide-beige.webp"
+   "imgCut": "cut/gig-smaxmara-wool-wide-beige.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I86121.022_2/s-max-mara.jpg"
   },
   {
    "id": "gig-twinset-cashmere-pencil-blanco",
@@ -5785,7 +5919,9 @@
    "precioAntes": "178,00 €",
    "precioEUR": 123.83,
    "link": "https://www.giglio.com/es-es/ropa-mujer_falda-twinset-262tt3352.html?cSel=001",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I93497.001_4/twinset.jpg"
   },
   {
    "id": "gig-pinko-pdg-midi-gris",
@@ -5820,7 +5956,8 @@
    "precioEUR": 185.5,
    "link": "https://www.giglio.com/es-es/ropa-mujer_falda-pinko-107448a3ff.html?cSel=020",
    "region": "eu",
-   "imgCut": "cut/gig-pinko-pdg-midi-gris.webp"
+   "imgCut": "cut/gig-pinko-pdg-midi-gris.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I87360.020_2/pinko.jpg"
   },
   {
    "id": "gig-diesel-denim-mini-azul",
@@ -5924,7 +6061,8 @@
    "precioEUR": 120.41,
    "link": "https://www.giglio.com/es-es/accesorios-mujer_bufanda-twinset-262to5730.html?cSel=002",
    "region": "eu",
-   "imgCut": "cut/gig-twinset-coat-fauxfur-negro.webp"
+   "imgCut": "cut/gig-twinset-coat-fauxfur-negro.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/J04435.002_2/twinset.jpg"
   },
   {
    "id": "gig-polo-rl-cable-avellana",
@@ -5959,7 +6097,8 @@
    "precioEUR": 164.49,
    "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-polo-ralph-lauren-211a91216-283.html?cSel=119",
    "region": "eu",
-   "imgCut": "cut/gig-polo-rl-cable-avellana.webp"
+   "imgCut": "cut/gig-polo-rl-cable-avellana.webp",
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I87616.119_2/polo-ralph-lauren.jpg"
   },
   {
    "id": "gig-smaxmara-silkcash-gris",
@@ -5995,7 +6134,8 @@
    "precioEUR": 117.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_top-s-max-mara-2629366021600.html?cSel=020",
    "region": "eu",
-   "imgCut": "cut/gig-smaxmara-silkcash-gris.webp"
+   "imgCut": "cut/gig-smaxmara-silkcash-gris.webp",
+   "imgCutDe": "https://img.giglio.com/imager/prodZoom/I91147.020_2/s-max-mara.jpg"
   },
   {
    "id": "gig-pinko-linen-blazer-blanco",
@@ -6064,7 +6204,8 @@
    "precioEUR": 188.0,
    "link": "https://www.eraldo.com/products/staud-rocco-mini-dress-316127",
    "region": "eu",
-   "imgCut": "cut/era-staud-rocco-mini-blanco.webp"
+   "imgCut": "cut/era-staud-rocco-mini-blanco.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0863/6573/3195/files/7385165.jpg?v=1766617384"
   },
   {
    "id": "era-faithfull-elena-mini-blanco",
@@ -6099,7 +6240,8 @@
    "precioEUR": 120.0,
    "link": "https://www.eraldo.com/products/faithfull-the-brand-dresses-311814",
    "region": "eu",
-   "imgCut": "cut/era-faithfull-elena-mini-blanco.webp"
+   "imgCut": "cut/era-faithfull-elena-mini-blanco.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0863/6573/3195/files/7398135_b0490d10-efb6-4912-8a81-b246b33b5d59.jpg?v=1763541243"
   },
   {
    "id": "era-coh-genova-azul",
@@ -6135,7 +6277,8 @@
    "precioEUR": 175.0,
    "link": "https://www.eraldo.com/products/citizens-of-humanity-genova-jeans-306521",
    "region": "eu",
-   "imgCut": "cut/era-coh-genova-azul.webp"
+   "imgCut": "cut/era-coh-genova-azul.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0863/6573/3195/files/7315675.jpg?v=1758837947"
   },
   {
    "id": "era-rl-dutan-pleated-beige",
@@ -6173,7 +6316,8 @@
    "precioEUR": 198.0,
    "link": "https://www.eraldo.com/products/ralph-lauren-dutan-pleated-trousers-322680",
    "region": "eu",
-   "imgCut": "cut/era-rl-dutan-pleated-beige.webp"
+   "imgCut": "cut/era-rl-dutan-pleated-beige.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0863/6573/3195/files/7419975.jpg?v=1771456091"
   },
   {
    "id": "era-faithfull-gingham-pant-marron",
@@ -6209,7 +6353,8 @@
    "precioEUR": 130.0,
    "link": "https://www.eraldo.com/products/faithfull-the-brand-trousers-314566",
    "region": "eu",
-   "imgCut": "cut/era-faithfull-gingham-pant-marron.webp"
+   "imgCut": "cut/era-faithfull-gingham-pant-marron.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0863/6573/3195/files/7398305.jpg?v=1765441163"
   },
   {
    "id": "era-farmrio-floral-tie-skirt",
@@ -6245,7 +6390,8 @@
    "precioEUR": 49.0,
    "link": "https://www.eraldo.com/products/farm-rio-skirts-313316",
    "region": "eu",
-   "imgCut": "cut/era-farmrio-floral-tie-skirt.webp"
+   "imgCut": "cut/era-farmrio-floral-tie-skirt.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0863/6573/3195/files/7444555.jpg?v=1764751603"
   },
   {
    "id": "out-marantetoile-okley-negro",
@@ -6281,7 +6427,8 @@
    "precioEUR": 140,
    "link": "https://theoutnet.com/es-es/products/okley-printed-crepe-de-chine-midi-dress",
    "region": "eu",
-   "imgCut": "cut/out-marantetoile-okley-negro.webp"
+   "imgCut": "cut/out-marantetoile-okley-negro.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/951bf536-48c9-40ba-a690-720b46d1628b.jpg"
   },
   {
    "id": "out-maje-leopard-shirtdress",
@@ -6320,7 +6467,8 @@
    "precioEUR": 150,
    "link": "https://theoutnet.com/es-es/products/pleated-leopard-print-poplin-midi-shirt-dress",
    "region": "eu",
-   "imgCut": "cut/out-maje-leopard-shirtdress.webp"
+   "imgCut": "cut/out-maje-leopard-shirtdress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/cd1f1c53-013e-45e4-9220-8eb374611355.jpg"
   },
   {
    "id": "out-zimmermann-striped-knit-skirt",
@@ -6357,7 +6505,8 @@
    "precioEUR": 91,
    "link": "https://theoutnet.com/es-es/products/zimmermann-striped-knitted-midi-skirt",
    "region": "eu",
-   "imgCut": "cut/out-zimmermann-striped-knit-skirt.webp"
+   "imgCut": "cut/out-zimmermann-striped-knit-skirt.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/7465c230-813f-4e64-9480-cfec309f6184.jpg"
   },
   {
    "id": "out-aninebing-sara-houndstooth",
@@ -6395,7 +6544,8 @@
    "precioEUR": 192,
    "link": "https://theoutnet.com/es-es/products/anine-bing-sara-houndstooth-wool-blend-blazer",
    "region": "eu",
-   "imgCut": "cut/out-aninebing-sara-houndstooth.webp"
+   "imgCut": "cut/out-aninebing-sara-houndstooth.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bc24bc7-69ac-4e94-bc8f-3e89803bd4bd.jpg"
   },
   {
    "id": "out-vince-striped-crew-sweater",
@@ -6433,7 +6583,8 @@
    "precioEUR": 77,
    "link": "https://theoutnet.com/es-es/products/vince-striped-ribbed-cotton-blend-crew-neck-sweater",
    "region": "eu",
-   "imgCut": "cut/out-vince-striped-crew-sweater.webp"
+   "imgCut": "cut/out-vince-striped-crew-sweater.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b4b51538-6c68-4724-9aaf-20cecac68034.jpg"
   },
   {
    "id": "out-sandro-straight-jeans",
@@ -6468,7 +6619,8 @@
    "precioEUR": 78,
    "link": "https://theoutnet.com/es-es/products/sandro-high-rise-straight-leg-jeans",
    "region": "eu",
-   "imgCut": "cut/out-sandro-straight-jeans.webp"
+   "imgCut": "cut/out-sandro-straight-jeans.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/de31073b-7941-4eda-98e1-3ea577de457a.jpg"
   },
   {
    "id": "yoox-maje-vestido-midi-morado",
@@ -6501,7 +6653,8 @@
    "precioEUR": 79,
    "link": "https://www.yoox.com/es/15390642UF/item",
    "region": "eu",
-   "imgCut": "cut/yoox-maje-vestido-midi-morado.webp"
+   "imgCut": "cut/yoox-maje-vestido-midi-morado.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/15/15390642UF_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-maje-falda-midi-negra",
@@ -6534,7 +6687,8 @@
    "precioEUR": 91,
    "link": "https://www.yoox.com/es/30507603BQ/item",
    "region": "eu",
-   "imgCut": "cut/yoox-maje-falda-midi-negra.webp"
+   "imgCut": "cut/yoox-maje-falda-midi-negra.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/30/30507603BQ_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-bash-minivestido-gris",
@@ -6567,7 +6721,8 @@
    "precioEUR": 36,
    "link": "https://www.yoox.com/es/15481879GC/item",
    "region": "eu",
-   "imgCut": "cut/yoox-bash-minivestido-gris.webp"
+   "imgCut": "cut/yoox-bash-minivestido-gris.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/15/15481879GC_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-bash-vaqueros-negros",
@@ -6600,7 +6755,8 @@
    "precioEUR": 62,
    "link": "https://www.yoox.com/es/30575075VE/item",
    "region": "eu",
-   "imgCut": "cut/yoox-bash-vaqueros-negros.webp"
+   "imgCut": "cut/yoox-bash-vaqueros-negros.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/30/30575075VE_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-bash-jersey-chocolate",
@@ -6633,7 +6789,8 @@
    "precioEUR": 67,
    "link": "https://www.yoox.com/es/14556763JF/item",
    "region": "eu",
-   "imgCut": "cut/yoox-bash-jersey-chocolate.webp"
+   "imgCut": "cut/yoox-bash-jersey-chocolate.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/14/14556763JF_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-bash-abrigo-marino",
@@ -6668,7 +6825,8 @@
    "precioEUR": 121,
    "link": "https://www.yoox.com/es/16464557CQ/item",
    "region": "eu",
-   "imgCut": "cut/yoox-bash-abrigo-marino.webp"
+   "imgCut": "cut/yoox-bash-abrigo-marino.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/16/16464557CQ_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-wmm-pantalon-campana-beige",
@@ -6701,7 +6859,8 @@
    "precioEUR": 77,
    "link": "https://www.yoox.com/es/30491686ML/item",
    "region": "eu",
-   "imgCut": "cut/yoox-wmm-pantalon-campana-beige.webp"
+   "imgCut": "cut/yoox-wmm-pantalon-campana-beige.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/30/30491686ML_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-wmm-minivestido-verde",
@@ -6734,7 +6893,8 @@
    "precioEUR": 112,
    "link": "https://www.yoox.com/es/15465544EL/item",
    "region": "eu",
-   "imgCut": "cut/yoox-wmm-minivestido-verde.webp"
+   "imgCut": "cut/yoox-wmm-minivestido-verde.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/15/15465544EL_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-sbc-minivestido-ladrillo",
@@ -6769,7 +6929,8 @@
    "precioEUR": 110,
    "link": "https://www.yoox.com/es/15244419ME/item",
    "region": "eu",
-   "imgCut": "cut/yoox-sbc-minivestido-ladrillo.webp"
+   "imgCut": "cut/yoox-sbc-minivestido-ladrillo.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/15/15244419ME_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "yoox-sbc-pantalon-campana-turquesa",
@@ -6802,7 +6963,8 @@
    "precioEUR": 88,
    "link": "https://www.yoox.com/es/13762772MM/item",
    "region": "eu",
-   "imgCut": "cut/yoox-sbc-pantalon-campana-turquesa.webp"
+   "imgCut": "cut/yoox-sbc-pantalon-campana-turquesa.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/13/13762772MM_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
    "id": "ss-marantetoile-pink-leonio-blouse",
@@ -6908,7 +7070,8 @@
    "precioEUR": 132,
    "link": "https://theoutnet.com/es-es/products/paige-dawson-double-breasted-linen-blend-blazer",
    "region": "eu",
-   "imgCut": "cut/out-paige-dawson-linen-blazer.webp"
+   "imgCut": "cut/out-paige-dawson-linen-blazer.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4a747eec-8862-4c1b-a8bd-2c030c228902.jpg"
   },
   {
    "id": "nap-faith-hedy-red",
@@ -6947,7 +7110,8 @@
    "precioEUR": 180,
    "link": "https://www.net-a-porter.com/en-es/shop/product/faithfull/clothing/maxi-dresses/hedy-layered-gathered-linen-and-crepe-maxi-dress/46376663162989088",
    "region": "eu",
-   "imgCut": "cut/nap-faith-hedy-red.webp"
+   "imgCut": "cut/nap-faith-hedy-red.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162989088/in/w2000_q60.jpg"
   },
   {
    "id": "nap-rixo-cathy-blue",
@@ -6984,7 +7148,8 @@
    "precioEUR": 195,
    "link": "https://www.net-a-porter.com/en-es/shop/product/rixo/clothing/midi-dresses/cathy-floral-print-crepe-midi-dress/46376663163107650",
    "region": "eu",
-   "imgCut": "cut/nap-rixo-cathy-blue.webp"
+   "imgCut": "cut/nap-rixo-cathy-blue.webp",
+   "imgCutDe": "https://www.mytheresa.com/image/1094/1238/100/31/P01202608.jpg"
   },
   {
    "id": "nap-rixo-amari-check",
@@ -7020,7 +7185,8 @@
    "precioEUR": 195,
    "link": "https://www.net-a-porter.com/en-es/shop/product/rixo/clothing/midi-dresses/amari-bow-detailed-lace-trimmed-checked-woven-midi-dress/46376663163107656",
    "region": "eu",
-   "imgCut": "cut/nap-rixo-amari-check.webp"
+   "imgCut": "cut/nap-rixo-amari-check.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163107656/in/w2000_q60.jpg"
   },
   {
    "id": "nap-polo-jersey-maxi-white",
@@ -7057,7 +7223,8 @@
    "precioEUR": 135,
    "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/maxi-dresses/gathered-jersey-maxi-dress/46376663163106706",
    "region": "eu",
-   "imgCut": "cut/nap-polo-jersey-maxi-white.webp"
+   "imgCut": "cut/nap-polo-jersey-maxi-white.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163106706/in/w2000_q60.jpg"
   },
   {
    "id": "nap-polo-stripe-mini",
@@ -7092,7 +7259,8 @@
    "precioEUR": 117,
    "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/mini-dresses/striped-cotton-jersey-mini-dress/46376663163106763",
    "region": "eu",
-   "imgCut": "cut/nap-polo-stripe-mini.webp"
+   "imgCut": "cut/nap-polo-stripe-mini.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163106763/in/w2000_q60.jpg"
   },
   {
    "id": "nap-mother-brooke-latte",
@@ -7134,7 +7302,8 @@
    "precioEUR": 150,
    "link": "https://www.net-a-porter.com/en-es/shop/product/mother/clothing/bootcut/high-waisted-patch-pocket-brooke-sneak-flared-jeans/46376663162942623",
    "region": "eu",
-   "imgCut": "cut/nap-mother-brooke-latte.webp"
+   "imgCut": "cut/nap-mother-brooke-latte.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162942623/in/w2000_q60.jpg"
   },
   {
    "id": "nap-coh-genova-dark",
@@ -7176,7 +7345,8 @@
    "precioEUR": 140,
    "link": "https://www.net-a-porter.com/en-es/shop/product/citizens-of-humanity/clothing/bootcut/genova-low-rise-bootcut-jeans/46376663162940662",
    "region": "eu",
-   "imgCut": "cut/nap-coh-genova-dark.webp"
+   "imgCut": "cut/nap-coh-genova-dark.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162940662/in/w2000_q60.jpg"
   },
   {
    "id": "nap-polo-flared-tan",
@@ -7211,7 +7381,8 @@
    "precioEUR": 147,
    "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/wide-leg/stretch-cotton-twill-flared-pants/46376663163106721",
    "region": "eu",
-   "imgCut": "cut/nap-polo-flared-tan.webp"
+   "imgCut": "cut/nap-polo-flared-tan.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163106721/in/w2000_q60.jpg"
   },
   {
    "id": "nap-faith-jensen-print",
@@ -7246,7 +7417,8 @@
    "precioEUR": 150,
    "link": "https://www.net-a-porter.com/en-es/shop/product/faithfull/clothing/wide-leg/jensen-printed-satin-wide-leg-pants/46376663162989086",
    "region": "eu",
-   "imgCut": "cut/nap-faith-jensen-print.webp"
+   "imgCut": "cut/nap-faith-jensen-print.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162989086/in/w2000_q60.jpg"
   },
   {
    "id": "nap-faith-ana-gingham",
@@ -7283,7 +7455,8 @@
    "precioEUR": 120,
    "link": "https://www.net-a-porter.com/en-es/shop/product/faithfull/clothing/tanks-and-camis/ana-gingham-linen-peplum-top/46376663162989123",
    "region": "eu",
-   "imgCut": "cut/nap-faith-ana-gingham.webp"
+   "imgCut": "cut/nap-faith-ana-gingham.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162989123/in/w2000_q60.jpg"
   },
   {
    "id": "nap-ulla-floral-blouse",
@@ -7321,7 +7494,8 @@
    "precioEUR": 140,
    "link": "https://www.net-a-porter.com/en-es/shop/product/ulla-johnson/clothing/blouses/gathered-floral-print-stretch-jersey-blouse/46376663163140741",
    "region": "eu",
-   "imgCut": "cut/nap-ulla-floral-blouse.webp"
+   "imgCut": "cut/nap-ulla-floral-blouse.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163140741/in/w2000_q60.jpg"
   },
   {
    "id": "nap-coh-kayla-shirt",
@@ -7359,7 +7533,9 @@
    "precioAntes": "330 €",
    "precioEUR": 165,
    "link": "https://www.net-a-porter.com/en-es/shop/product/citizens-of-humanity/clothing/shirts/kayla-checked-cotton-poplin-shirt/46376663163089301",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163089301/in/w2000_q60.jpg"
   },
   {
    "id": "nap-etoile-maria-dots",
@@ -7395,7 +7571,9 @@
    "precioAntes": "195 €",
    "precioEUR": 137,
    "link": "https://www.net-a-porter.com/en-es/shop/product/marant-etoile/clothing/blouses/maria-polka-dot-organic-cotton-voile-blouse/46376663163069061",
-   "region": "eu"
+   "region": "eu",
+   "imgCutMal": true,
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163069061/in/w2000_q60.jpg"
   },
   {
    "id": "nap-faith-casia-stripe",
@@ -7431,7 +7609,8 @@
    "precioEUR": 130,
    "link": "https://www.net-a-porter.com/en-es/shop/product/faithfull/clothing/maxi/casia-striped-cotton-blend-maxi-skirt/46376663162894475",
    "region": "eu",
-   "imgCut": "cut/nap-faith-casia-stripe.webp"
+   "imgCut": "cut/nap-faith-casia-stripe.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162894475/in/w2000_q60.jpg"
   },
   {
    "id": "nap-coh-emi-navy",
@@ -7469,7 +7648,8 @@
    "precioEUR": 174,
    "link": "https://www.net-a-porter.com/en-es/shop/product/citizens-of-humanity/clothing/midi/emi-cotton-poplin-midi-skirt/46376663163073885",
    "region": "eu",
-   "imgCut": "cut/nap-coh-emi-navy.webp"
+   "imgCut": "cut/nap-coh-emi-navy.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163073885/in/w2000_q60.jpg"
   },
   {
    "id": "nap-staud-zandra-black",
@@ -7505,7 +7685,8 @@
    "precioEUR": 183,
    "link": "https://www.net-a-porter.com/en-es/shop/product/staud/clothing/mini/zandra-button-detailed-linen-blend-mini-wrap-skirt/46376663162985429",
    "region": "eu",
-   "imgCut": "cut/nap-staud-zandra-black.webp"
+   "imgCut": "cut/nap-staud-zandra-black.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162985429/in/w2000_q60.jpg"
   },
   {
    "id": "nap-polo-blazer-brown",
@@ -7541,7 +7722,8 @@
    "precioEUR": 248,
    "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/blazers/single-breasted-cotton-and-wool-blend-blazer/46376663163050158",
    "region": "eu",
-   "imgCut": "cut/nap-polo-blazer-brown.webp"
+   "imgCut": "cut/nap-polo-blazer-brown.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163050158/in/w2000_q60.jpg"
   },
   {
    "id": "nap-anine-sali-grey",
@@ -7578,7 +7760,8 @@
    "precioEUR": 357,
    "link": "https://www.net-a-porter.com/en-es/shop/product/anine-bing/clothing/short/sali-double-breasted-wool-felt-blazer/46376663163139882",
    "region": "eu",
-   "imgCut": "cut/nap-anine-sali-grey.webp"
+   "imgCut": "cut/nap-anine-sali-grey.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163139882/in/w2000_q60.jpg"
   },
   {
    "id": "nap-frankie-pembroke-camel",
@@ -7615,7 +7798,8 @@
    "precioEUR": 213,
    "link": "https://www.net-a-porter.com/en-es/shop/product/the-frankie-shop/clothing/trench-coats/pembroke-brushed-trench-coat/46376663162949557",
    "region": "eu",
-   "imgCut": "cut/nap-frankie-pembroke-camel.webp"
+   "imgCut": "cut/nap-frankie-pembroke-camel.webp",
+   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162949557/in/w2000_q60.jpg"
   },
   {
    "id": "us-b-hunter-bel-molly-dress-in-aperol-ikat",
@@ -7719,7 +7903,8 @@
    "precioEUR": 357,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-dena-dress-in-sierra-paisley-orange",
    "region": "us",
-   "imgCut": "cut/us-b-cara-cara-dena-dress-in-sierra-paisley.webp"
+   "imgCut": "cut/us-b-cara-cara-dena-dress-in-sierra-paisley.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/dena.sierra.webp?v=1781822251"
   },
   {
    "id": "us-b-cara-cara-cherry-dress-in-flora-meadow",
@@ -7754,7 +7939,8 @@
    "precioEUR": 321,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-cherry-dress-in-flora-meadow-light",
    "region": "us",
-   "imgCut": "cut/us-b-cara-cara-cherry-dress-in-flora-meadow.webp"
+   "imgCut": "cut/us-b-cara-cara-cherry-dress-in-flora-meadow.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/cherry.flora.webp?v=1781820018"
   },
   {
    "id": "us-b-cara-cara-hannah-top-in-talavera-tile",
@@ -7789,7 +7975,8 @@
    "precioEUR": 141,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-hannah-top-in-talavera-tile-ivory",
    "region": "us",
-   "imgCut": "cut/us-b-cara-cara-hannah-top-in-talavera-tile.webp"
+   "imgCut": "cut/us-b-cara-cara-hannah-top-in-talavera-tile.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/hannah.talavera.png?v=1781819414"
   },
   {
    "id": "us-b-cara-cara-diya-skirt-in-talavera-tile",
@@ -7824,7 +8011,8 @@
    "precioEUR": 255,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-diya-skirt-in-talavera-tile-ivory",
    "region": "us",
-   "imgCut": "cut/us-b-cara-cara-diya-skirt-in-talavera-tile.webp"
+   "imgCut": "cut/us-b-cara-cara-diya-skirt-in-talavera-tile.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/diya.talavera.webp?v=1781819623"
   },
   {
    "id": "us-b-apiece-apa-lore-smocked-mini-dress-in-n",
@@ -7859,7 +8047,8 @@
    "precioEUR": 203,
    "link": "https://shoponeonline.com/collections/sale/products/apiece-apart-lore-smocked-mini-dress-in-navy-floral-stamp",
    "region": "us",
-   "imgCut": "cut/us-b-apiece-apa-lore-smocked-mini-dress-in-n.webp"
+   "imgCut": "cut/us-b-apiece-apa-lore-smocked-mini-dress-in-n.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/Screenshot2026-04-17at2.58.50PM.png?v=1776452422"
   },
   {
    "id": "us-b-l-agence-kendra-high-rise-crop-flare",
@@ -7895,7 +8084,8 @@
    "precioEUR": 43,
    "link": "https://shoponeonline.com/collections/sale/products/lagence-kendra-high-rise-crop-flare-in-blanc",
    "region": "us",
-   "imgCut": "cut/us-b-l-agence-kendra-high-rise-crop-flare.webp"
+   "imgCut": "cut/us-b-l-agence-kendra-high-rise-crop-flare.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/kendra.blanc.png?v=1772797643"
   },
   {
    "id": "us-b-l-agence-calista-cowl-neck-cami-in-gr",
@@ -7931,7 +8121,8 @@
    "precioEUR": 152,
    "link": "https://shoponeonline.com/collections/sale/products/lagence-calista-cowl-neck-cami-in-grey-multi-watercolor-butterfly",
    "region": "us",
-   "imgCut": "cut/us-b-l-agence-calista-cowl-neck-cami-in-gr.webp"
+   "imgCut": "cut/us-b-l-agence-calista-cowl-neck-cami-in-gr.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/Screenshot2026-04-17at11.24.11AM.png?v=1776439579"
   },
   {
    "id": "us-b-velvet-alexa-dress",
@@ -8115,7 +8306,8 @@
    "precioEUR": 113,
    "link": "https://shopsplash.com/products/valencia-midi-dress-lucy-broderie-black",
    "region": "us",
-   "imgCut": "cut/us-b-faithfull--valencia-midi-dress-lucy-bro.webp"
+   "imgCut": "cut/us-b-faithfull--valencia-midi-dress-lucy-bro.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0505/3638/2648/files/2_7b810a34-85b2-4303-9f33-a6c21a6dc3f0.png?v=1785172393"
   },
   {
    "id": "us-b-ser-o-ya-keri-dress-butter",
@@ -8255,7 +8447,8 @@
    "precioEUR": 299,
    "link": "https://www.tootsies.com/Cashmere-Plaid-Cardigan/V067679637-VINCE.html",
    "region": "us",
-   "imgCut": "cut/us-b-vince-cashmere-plaid-cardigan.webp"
+   "imgCut": "cut/us-b-vince-cashmere-plaid-cardigan.webp",
+   "imgCutDe": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dw7ef05fff/images/products/V067679637-BLKCOMBO_v1.jpg"
   },
   {
    "id": "us-b-cinq-a-sep-mae-bouquet-jelica-floral-ha",
@@ -8299,7 +8492,8 @@
    "precioEUR": 256,
    "link": "https://www.tootsies.com/Mae-Bouquet-Jelica-Floral-Halterneck-Midi-Dress/ZD317610466Z-CINQ-A_SEPT.html",
    "region": "us",
-   "imgCut": "cut/us-b-cinq-a-sep-mae-bouquet-jelica-floral-ha.webp"
+   "imgCut": "cut/us-b-cinq-a-sep-mae-bouquet-jelica-floral-ha.webp",
+   "imgCutDe": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dw35b17595/images/products/ZD317610466Z-WINEBRRY_v1.jpg"
   },
   {
    "id": "us-b-dl1961-lisette-silk-shirt",
@@ -8418,7 +8612,8 @@
    "precioEUR": 85,
    "link": "https://www.tootsies.com/Drake-Knit-Midi-Skirt/4719279KNT-RONNY-KOBO.html",
    "region": "us",
-   "imgCut": "cut/us-b-ronny-kobo-drake-knit-midi-skirt.webp"
+   "imgCut": "cut/us-b-ronny-kobo-drake-knit-midi-skirt.webp",
+   "imgCutDe": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dwc4eb4a82/images/products/4719279KNT-RUSTCOMB_v1.jpg"
   },
   {
    "id": "us-sim-vince-shaker-wool-cashmere-blend-v",
@@ -8844,7 +9039,8 @@
    "precioEUR": 167,
    "link": "https://shop.simon.com/products/veronica-beard-womens-tunis-dress-cinnamon-multi",
    "region": "us",
-   "imgCut": "cut/us-sim-veronica-b-women-s-tunis-dress-cinnamon.webp"
+   "imgCut": "cut/us-sim-veronica-b-women-s-tunis-dress-cinnamon.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3bd469b942c6403f8d5246ea52b9a2de_7c324e0d-f966-4850-a1fc-ba7c27e3dcd8.jpg?v=1719864469"
   },
   {
    "id": "us-sim-sandro-tweed-wool-blend-jacket",
@@ -9310,7 +9506,8 @@
    "precioEUR": 141,
    "link": "https://www.mytheresa.com/us/en/women/velvet-romilly-cotton-blend-midi-dress-blue-p01202469",
    "region": "us",
-   "imgCut": "cut/us-rv-velvet-by--romilly-cotton-blend-maxi-dr.webp"
+   "imgCut": "cut/us-rv-velvet-by--romilly-cotton-blend-maxi-dr.webp",
+   "imgCutDe": "https://www.mytheresa.com/image/1094/1238/100/21/P01202469.jpg"
   },
   {
    "id": "us-rv-line-dot-rowan-sweater-dress",
@@ -9611,7 +9808,8 @@
    "precioEUR": 614,
    "link": "https://theoutnet.com/en-us/products/max-mara-arona-wool-felt-wrap-coat",
    "region": "us",
-   "imgCut": "cut/us-out-max-mara-max-mara-arona-wool-felt-wra.webp"
+   "imgCut": "cut/us-out-max-mara-max-mara-arona-wool-felt-wra.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1commerce-product-265545444658918-09bc6769d9bd25ec3d160322.jpg"
   },
   {
    "id": "us-out-vince-vince-crinkled-satin-maxi-sl",
@@ -9649,7 +9847,8 @@
    "precioEUR": 171,
    "link": "https://theoutnet.com/en-us/products/vince-crinkled-satin-maxi-slip-dress-1",
    "region": "us",
-   "imgCut": "cut/us-out-vince-vince-crinkled-satin-maxi-sl.webp"
+   "imgCut": "cut/us-out-vince-vince-crinkled-satin-maxi-sl.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/47cb5524-6102-4c86-81ea-aca1a13318d4.jpg"
   },
   {
    "id": "us-out-theory-theory-treeca-2-cropped-slim",
@@ -9685,7 +9884,8 @@
    "precioEUR": 95,
    "link": "https://theoutnet.com/EN-US/products/theory-treeca-2-cropped-slim-leg-pants-in-stretch-wool",
    "region": "us",
-   "imgCut": "cut/us-out-theory-theory-treeca-2-cropped-slim.webp"
+   "imgCut": "cut/us-out-theory-theory-treeca-2-cropped-slim.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/493b1b08-4a9b-4cd6-a300-5bf4f67e42c8.jpg"
   },
   {
    "id": "us-out-frame-frame-the-vertical-high-rise",
@@ -9730,7 +9930,8 @@
    "precioEUR": 87,
    "link": "https://theoutnet.com/en-us/products/frame-the-vertical-high-rise-straight-leg-jeans-1",
    "region": "us",
-   "imgCut": "cut/us-out-frame-frame-the-vertical-high-rise.webp"
+   "imgCut": "cut/us-out-frame-frame-the-vertical-high-rise.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d16c12af-903f-4426-a280-f867caf137c4_b5dc0778-64af-4a7b-b3ed-2870f2eae7d6.jpg"
   },
   {
    "id": "us-out-chinti-par-chinti-parker-cashmere-polo",
@@ -9768,7 +9969,8 @@
    "precioEUR": 105,
    "link": "https://theoutnet.com/EN-US/products/chinti-parker-cashmere-polo-sweater",
    "region": "us",
-   "imgCut": "cut/us-out-chinti-par-chinti-parker-cashmere-polo.webp"
+   "imgCut": "cut/us-out-chinti-par-chinti-parker-cashmere-polo.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/12c0c1a8-3fc3-4087-bce3-93caa20d18d2.jpg"
   },
   {
    "id": "us-out-rodebjer-rodebjer-floral-print-satin",
@@ -9805,7 +10007,8 @@
    "precioEUR": 75,
    "link": "https://theoutnet.com/en-us/products/rodebjer-floral-print-satin-midi-dress-1",
    "region": "us",
-   "imgCut": "cut/us-out-rodebjer-rodebjer-floral-print-satin.webp"
+   "imgCut": "cut/us-out-rodebjer-rodebjer-floral-print-satin.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/05e11ef1-d2dd-4368-b01c-3adcd025a6ea_e701c92f-cb3d-4c00-93af-c5618bc5a3cf.jpg"
   },
   {
    "id": "us-out-vince-vince-layered-checked-crepe",
@@ -9842,7 +10045,8 @@
    "precioEUR": 171,
    "link": "https://theoutnet.com/en-us/products/vince-layered-checked-crepe-de-chine-midi-dress",
    "region": "us",
-   "imgCut": "cut/us-out-vince-vince-layered-checked-crepe.webp"
+   "imgCut": "cut/us-out-vince-vince-layered-checked-crepe.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1291b9b5-ad7e-40bf-b6cb-7ad06f68eb21_871058b0-8ad5-4426-bc8b-74c55c1632c1.jpg"
   },
   {
    "id": "us-out-vince-vince-crinkled-satin-midi-dr",
@@ -9880,7 +10084,8 @@
    "precioEUR": 147,
    "link": "https://theoutnet.com/en-us/products/vince-crinkled-satin-midi-dress",
    "region": "us",
-   "imgCut": "cut/us-out-vince-vince-crinkled-satin-midi-dr.webp"
+   "imgCut": "cut/us-out-vince-vince-crinkled-satin-midi-dr.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/fb3d1146-4d3c-47ab-bde0-e15803a8bc84.jpg"
   },
   {
    "id": "us-out-mikael-agh-mikael-aghal-floral-print-co",
@@ -9920,7 +10125,8 @@
    "precioEUR": 279,
    "link": "https://theoutnet.com/en-us/products/mikael-aghal-floral-print-cotton-poplin-midi-dress-1",
    "region": "us",
-   "imgCut": "cut/us-out-mikael-agh-mikael-aghal-floral-print-co.webp"
+   "imgCut": "cut/us-out-mikael-agh-mikael-aghal-floral-print-co.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/136df555-d483-410b-b800-699ef8e91a14.jpg"
   },
   {
    "id": "us-out-alex-mill-alex-mill-striped-cotton-pop",
@@ -9957,7 +10163,8 @@
    "precioEUR": 31,
    "link": "https://theoutnet.com/en-us/products/alex-mill-striped-cotton-poplin-shirt-3",
    "region": "us",
-   "imgCut": "cut/us-out-alex-mill-alex-mill-striped-cotton-pop.webp"
+   "imgCut": "cut/us-out-alex-mill-alex-mill-striped-cotton-pop.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/c903dfcf-f352-41e1-af00-a3b06ab1cae5.jpg"
   },
   {
    "id": "us-out-vince-vince-silk-satin-shirt",
@@ -9995,7 +10202,8 @@
    "precioEUR": 149,
    "link": "https://theoutnet.com/en-us/products/vince-silk-satin-shirt",
    "region": "us",
-   "imgCut": "cut/us-out-vince-vince-silk-satin-shirt.webp"
+   "imgCut": "cut/us-out-vince-vince-silk-satin-shirt.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/17f553a3-53d9-4a80-b0f3-cdeded8e9788_9c98e7a5-f6ca-4412-9b92-26fce13e1914.jpg"
   },
   {
    "id": "us-out-theory-theory-double-breasted-wool",
@@ -10036,7 +10244,8 @@
    "precioEUR": 191,
    "link": "https://theoutnet.com/en-us/products/theory-double-breasted-wool-blend-tailored-blazer-1",
    "region": "us",
-   "imgCut": "cut/us-out-theory-theory-double-breasted-wool.webp"
+   "imgCut": "cut/us-out-theory-theory-double-breasted-wool.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d46c2044-ddb3-4e62-9256-b25bdbf47e9a_0d0fed77-eb0f-4763-ac3f-196281b3563a.jpg"
   },
   {
    "id": "us-out-rails-rails-getty-high-rise-wide-l",
@@ -10071,7 +10280,8 @@
    "precioEUR": 99,
    "link": "https://theoutnet.com/en-us/products/rails-getty-high-rise-wide-leg-jeans",
    "region": "us",
-   "imgCut": "cut/us-out-rails-rails-getty-high-rise-wide-l.webp"
+   "imgCut": "cut/us-out-rails-rails-getty-high-rise-wide-l.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/46376663163169163_F.jpg"
   },
   {
    "id": "us-out-weekend-ma-weekend-max-mara-luglio-brod",
@@ -10107,7 +10317,8 @@
    "precioEUR": 261,
    "link": "https://theoutnet.com/en-us/products/weekend-max-mara-luglio-broderie-anglaise-trimmed-linen-midi-dress",
    "region": "us",
-   "imgCut": "cut/us-out-weekend-ma-weekend-max-mara-luglio-brod.webp"
+   "imgCut": "cut/us-out-weekend-ma-weekend-max-mara-luglio-brod.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/f4ac5e3b-59c5-47d7-aed9-f8c697639e4e.jpg"
   },
   {
    "id": "us-out-toteme-toteme-floral-print-stretch",
@@ -10146,7 +10357,8 @@
    "precioEUR": 95,
    "link": "https://theoutnet.com/en-us/products/toteme-floral-print-stretch-jersey-midi-wrap-skirt",
    "region": "us",
-   "imgCut": "cut/us-out-toteme-toteme-floral-print-stretch.webp"
+   "imgCut": "cut/us-out-toteme-toteme-floral-print-stretch.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e35f191f-ae8e-4329-a275-60c060a0dace_a86f868f-b6d6-43ca-ac28-c5e1d595d490.jpg"
   },
   {
    "id": "us-out-erdem-erdem-floral-print-cotton-bl",
@@ -10184,7 +10396,8 @@
    "precioEUR": 411,
    "link": "https://theoutnet.com/EN-US/products/floral-print-cotton-blend-faille-midi-skirt-1",
    "region": "us",
-   "imgCut": "cut/us-out-erdem-erdem-floral-print-cotton-bl.webp"
+   "imgCut": "cut/us-out-erdem-erdem-floral-print-cotton-bl.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/f284cc31-6394-4974-b59b-d486cb99d1bb.jpg"
   },
   {
    "id": "us-out-nanushka-nanushka-double-breasted-woo",
@@ -10219,7 +10432,8 @@
    "precioEUR": 256,
    "link": "https://theoutnet.com/en-us/products/double-breasted-wool-blend-felt-blazer",
    "region": "us",
-   "imgCut": "cut/us-out-nanushka-nanushka-double-breasted-woo.webp"
+   "imgCut": "cut/us-out-nanushka-nanushka-double-breasted-woo.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1d536ad2-69c3-4423-9e8c-2873049e84e1.jpg"
   },
   {
    "id": "us-out-frame-frame-striped-cashmere-and-c",
@@ -10256,7 +10470,9 @@
    "precioAntes": "$488",
    "precioEUR": 105,
    "link": "https://theoutnet.com/en-us/products/frame-striped-cashmere-and-cotton-blend-polo-sweater",
-   "region": "us"
+   "region": "us",
+   "imgCutMal": true,
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4685b4ba-55de-4d20-94f7-2c51eb92c9a0_f16e1d6e-e031-4a70-9139-51f87fbd79e8.jpg"
   },
   {
    "id": "us-out-lemlem-lemlem-printed-crepe-de-chin",
@@ -10294,7 +10510,8 @@
    "precioEUR": 146,
    "link": "https://theoutnet.com/en-us/products/lemlem-printed-crepe-de-chine-midi-dress",
    "region": "us",
-   "imgCut": "cut/us-out-lemlem-lemlem-printed-crepe-de-chin.webp"
+   "imgCut": "cut/us-out-lemlem-lemlem-printed-crepe-de-chin.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/3a39618a-d221-4ff7-a49f-98c5f136f28b_22604a14-2a08-44ae-97e6-fe6fda092123.jpg"
   },
   {
    "id": "us-out2-theory-wool-flannel-blazer",
@@ -10337,7 +10554,8 @@
    "precioEUR": 211,
    "link": "https://theoutnet.com/en-us/products/theory-wool-flannel-blazer-1",
    "region": "us",
-   "imgCut": "cut/us-out2-theory-wool-flannel-blazer.webp"
+   "imgCut": "cut/us-out2-theory-wool-flannel-blazer.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e4dd06fb-f7b2-444b-bd00-e0259a514b7c.jpg"
   },
   {
    "id": "us-out2-sandro-double-breasted-wool-blend-f",
@@ -10376,7 +10594,8 @@
    "precioEUR": 401,
    "link": "https://theoutnet.com/en-us/products/double-breasted-wool-blend-felt-coat-3607172130138",
    "region": "us",
-   "imgCut": "cut/us-out2-sandro-double-breasted-wool-blend-f.webp"
+   "imgCut": "cut/us-out2-sandro-double-breasted-wool-blend-f.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/TON_SFPOU00800Black_1.jpg"
   },
   {
    "id": "us-out2-bally-women-s-wool-felt-long-coat",
@@ -10412,7 +10631,8 @@
    "precioEUR": 514,
    "link": "https://theoutnet.com/en-us/products/bally-womens-wool-felt-long-coat",
    "region": "us",
-   "imgCut": "cut/us-out2-bally-women-s-wool-felt-long-coat.webp"
+   "imgCut": "cut/us-out2-bally-women-s-wool-felt-long-coat.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/27e47171-baaf-4bf6-93ea-1c97db6f7146.jpg"
   },
   {
    "id": "us-b2-velvet-by--women-s-laney-pant",
