@@ -269,17 +269,24 @@ function makeLooks(){const off=seed-1,r=rng(seed*7919+occ.length),v=visible(),by
   const PRINT=/estampad|print|flor|floral|leopard|cebra|zebra|rayas|stripe|cuadros|plaid|paisley|caball|pony|fresa|strawberr|cereza|cherr|serpiente|snake|tropical|multicolor|shibori|patchwork|jacquard|degradad/i,isPrint=p=>PRINT.test((p.nombre||'')+' '+(p.nombreEn||'')+' '+(p.color||''));
   const NEU=['neutral','dark','light','earth'],fams=p=>{const f=famOf((p.color||'')+' '+p.nombre);return f.length?f:['neutral']};
   const harm=(p,base)=>{const f=fams(p),bf=base.flatMap(fams),isN=f.every(x=>NEU.includes(x)),baseN=bf.every(x=>NEU.includes(x));return comboPenalty(p,base)+(isN?2:0)+(f.some(x=>!NEU.includes(x)&&bf.includes(x))?2:0)-(!isN&&!baseN&&!f.some(x=>bf.includes(x))?4:0)+(noMod(p)?3:-8)-(isPrint(p)&&base.some(isPrint)?14:0)-(lkOut.has(p.id)?9:0)};
-  const pickH=(arr,base,i)=>{if(!arr.length)return null;const c=arr.filter(x=>!usedX.has(x.id)).slice(0,16).map(x=>[x,harm(x,base)+r()*1.5]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);const x=c[(i+off)%Math.min(4,c.length)]||arr[0];usedX.add(x.id);return x};const usedX=new Set();
+  const pickH=(arr,base,i)=>{if(!arr.length)return null;const main=base[0],ms=main?stOf(main):[],fit=arr.filter(x=>main&&colorOK(x,main)&&sameSt(x,ms)),pool=fit.length?fit:arr.filter(x=>main&&colorOK(x,main));if(!pool.length)return null;const c=pool.filter(x=>!usedX.has(x.id)).slice(0,16).map(x=>[x,harm(x,base)+r()*1.5]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);const x=c[(i+off)%Math.min(4,c.length)]||pool[0];usedX.add(x.id);return x};const usedX=new Set();
   const pref=a=>{const ok=a.filter(noMod);return ok.length?ok:a};
+  /* temporada: nada de lino, sandalias ni rafia con frío; nada de lana, botas ni abrigo con calor (hemisferio según el país) */
+  const SUR=['AR','CL','UY','PY','AU','NZ','ZA','BR','PE','BO'],mo=(new Date().getMonth()+(SUR.includes(CC)?6:0))%12,cold=[10,11,0,1,2].includes(mo),hot=[5,6,7].includes(mo);
+  const txt=p=>(p.nombre||'')+' '+(p.nombreEn||'')+' '+(p.color||''),SUMMER=/\blino\b|linen|sandal|espadri|chancl|flip.?flop|thong|raf+ia|straw|paja|ganchillo|crochet|swim|ba[ñn]ador|bikini|\bshorts\b|strapless|palabra de honor|eyelet|broderie|beach|playa|tank|cami\b/i,WINTER=/\blana\b|wool|cachemir|cashmere|abrigo|\bcoat\b|\bbot(a|as|ín|ines)\b|boot|terciopelo|velvet|fieltro|felt|shearling|borrego|\bpelo\b|\bfur\b|tweed|\bpana\b|corduroy|jersey|sweater|cardigan|c[aá]rdigan/i,SLEEVELESS=/sin mangas|sleeveless|tirantes|strap|halter/i;
+  const inSeason=p=>cold?!SUMMER.test(txt(p)):hot?!WINTER.test(txt(p)):true,seas=a=>{const ok=a.filter(inSeason);return ok.length>=2?ok:a};
+  /* estilo: un solo estilo por outfit; color: los complementos son neutros o repiten un color de la prenda principal */
+  const stOf=p=>matchStyles(p),sameSt=(p,m)=>{const a=stOf(p);return !a.length||!m.length||a.some(x=>m.includes(x))};
+  const colorOK=(p,main)=>{const f=fams(p);return f.every(x=>NEU.includes(x))||f.some(x=>!NEU.includes(x)&&fams(main).includes(x))};
   const strict=a=>a.filter(noMod);/* complementos: solo con foto de producto, sin persona */
-  const dresses=pref(best(by('vestido'))),tops=pref(best(by('top'))),bottoms=pref(best(by('bottom').concat(by('falda')))),coats=strict(best(by('abrigo').concat(by('chaqueta')))),shoes=strict(best(by('calzado'))),bags=strict(best(by('bolso'))),acc=strict(best(by('accesorio')));
+  const dresses=seas(pref(best(by('vestido')))),tops=seas(pref(best(by('top')))),bottoms=seas(pref(best(by('bottom').concat(by('falda'))))),coats=hot?[]:seas(strict(best(by('abrigo').concat(by('chaqueta'))))),shoes=seas(strict(best(by('calzado')))),bags=seas(strict(best(by('bolso')))),acc=seas(strict(best(by('accesorio'))));
   const looks=[],used=new Set(),titles=t('lk_titles')[occ]||t('lk_titles').todo,tips=t('lk_tip');
   const pick=(arr,i)=>arr.length?arr[(i+off*3)%arr.length]:null;
   for(let i=0;i<3;i++){let base=[];const sep=(occ==='oficina'||occ==='finde')&&tops.length&&bottoms.length;
-    if(sep||!dresses.length){const tp=pick(tops,i),bt=pick(bottoms,i);if(tp&&bt&&harm(bt,[tp])>-2&&!badPair(tp,bt)&&!(isPrint(tp)&&isPrint(bt)))base=[tp,bt]}
+    if(sep||!dresses.length){const tp=pick(tops,i),bt=pick(bottoms,i);if(tp&&bt&&harm(bt,[tp])>-2&&!badPair(tp,bt)&&!(isPrint(tp)&&isPrint(bt))&&(colorOK(bt,tp)||colorOK(tp,bt))&&sameSt(bt,stOf(tp)))base=[tp,bt]}
     if(!base.length){const d=dresses.slice(off*3%Math.max(1,dresses.length)).concat(dresses).find(x=>!used.has(x.id))||pick(dresses,i);if(d)base=[d]}
     if(!base.length)break;base.forEach(x=>used.add(x.id));
-    const extra=[];[[(occ!=='playa'&&(occ==='cena'||i!==1)),coats],[true,shoes],[true,bags],[i%2===0,acc]].forEach(([on,arr])=>{if(!on)return;const x=pickH(arr,base.concat(extra),i);if(x&&!(isPrint(x)&&base.concat(extra).some(isPrint)))extra.push(x)});
+    const extra=[];[[(occ!=='playa'&&(cold||occ==='cena'||i!==1)),coats],[true,shoes],[true,bags],[i%2===0,acc]].forEach(([on,arr])=>{if(!on)return;const x=pickH(arr,base.concat(extra),i);if(x&&!(isPrint(x)&&base.concat(extra).some(isPrint)))extra.push(x)});
     const pz=[...base,...extra];if(pz.length<2)continue;
     const exp=base.length===1?t('lk_dress',nm(base[0]).toLowerCase(),base[0].marca):t('lk_set',nm(base[0]).toLowerCase(),nm(base[1]).toLowerCase());
     const add=extra.length?' '+t('lk_add',extra.map(x=>nm(x).toLowerCase()).join(', ')):'';
