@@ -125,7 +125,8 @@ function collage(pz){/* composición fija tipo revista: la prenda principal gran
   if(dr)S.push([dr,4,5,48,90]);else{if(tp)S.push([tp,4,4,48,44]);if(bt)S.push([bt,8,50,40,46])}
   if(co){S.push([co,57,4,39,40]);if(bg)S.push([bg,58,49,24,21]);if(ac)S.push([ac,84,52,13,15])}else{if(bg)S.push([bg,60,10,34,32]);if(ac)S.push([ac,62,47,20,17])}
   if(sh)S.push([sh,60,75,34,20]);
-  const pc=([p,l,tt,w,h])=>p.gone?`<span class="pc${p.foto!=='modelo'?' prod':''}" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" title="${esc(nm(p)+' · '+t('gone_pc'))}">${pic(p)}</span>`:`<a class="pc${p.foto!=='modelo'?' prod':''}" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" href="${esc(buyUrl(p))}" target="_blank" rel="noopener sponsored" title="${esc(nm(p))}">${pic(p)}</a>`;
+  const pim=p=>p.imgCut&&/^cut\/[\w.-]+\.webp$/.test(p.imgCut)?`<img class="cutimg" src="${esc(p.imgCut)}" alt="${esc(nm(p))}" loading="lazy">`:pic(p);/* foto recortada (fondo transparente) preparada para el collage */
+  const pc=([p,l,tt,w,h])=>p.gone?`<span class="pc${p.foto!=='modelo'?' prod':''}" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" title="${esc(nm(p)+' · '+t('gone_pc'))}">${pim(p)}</span>`:`<a class="pc${p.foto!=='modelo'?' prod':''}" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" href="${esc(buyUrl(p))}" target="_blank" rel="noopener sponsored" title="${esc(nm(p))}">${pim(p)}</a>`;
   return `<div class="board">${S.map(pc).join('')}</div>`}
 
 
@@ -301,7 +302,7 @@ function makeLooks(){const off=seed-1,r=rng(seed*7919+occ.length),v=visible(),by
 /* prendas del armario como piezas de look (foto propia o de tienda) */
 const cUrl={};async function warmClosetUrls(){for(const i of closet){if(cUrl[i.id])continue;if(i.foto){const u=await photoUrl('p_'+i.id);if(u)cUrl[i.id]=u}else if(i.imgUrl)cUrl[i.id]=i.imgUrl}}
 const ownItem=i=>({id:'w:'+i.id,own:true,marca:i.marca||'',nombre:i.nombre,categoria:i.categoria,color:t('col_list')[i.color]||'',img:cUrl[i.id]||'',_c:i.color});
-const slim=p=>{const o={};['id','marca','nombre','nombreEn','categoria','color','img','foto'].forEach(k=>{if(p[k]!=null)o[k]=p[k]});return o};
+const slim=p=>{const o={};['id','marca','nombre','nombreEn','categoria','color','img','imgCut','foto'].forEach(k=>{if(p[k]!=null)o[k]=p[k]});return o};
 const lookCatIds=L=>L.items?L.items.filter(x=>x.src!=='w').map(x=>x.id):(L.ids||[]);
 const gonePz=(L,id)=>{const sp=L.snap&&L.snap[id];return sp?Object.assign({},sp,{gone:true}):null};
 const findCat=(L,id)=>all.find(p=>p.id===id)||gonePz(L,id);
