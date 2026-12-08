@@ -346,7 +346,7 @@ function render(){
   {const n=(sOrd!=='ti'?1:0)+((sMinE||sMax)?1:0)+(mySizes('ropa').length||mySizes('vaquero').length||mySizes('calzado').length?1:0);$('#fCount').textContent=n?n:''}
   if(sMinE||sMax)base=base.filter(p=>{const e=Number(p.precioEUR);return e>0&&(!sMinE||e>=sMinE)&&(!sMax||e<=sMax)});
   if(sOrd==='desc')base=[...base].sort((a,b)=>disc(b)-disc(a));else if(sOrd==='bajo')base=[...base].sort((a,b)=>(Number(a.precioEUR)||1e9)-(Number(b.precioEUR)||1e9));else if(sOrd==='nuevo')base=[...base].sort((a,b)=>isNew(b)-isNew(a));
-  const nv=v0.filter(isNew);$('#newBox').innerHTML=nv.length?`<h3 class="because">${t('new_h',nv.length)}</h3><div class="hscroll">${nv.slice(0,12).map(card).join('')}</div>`:'';
+  $('#newBox').innerHTML='';
   $('#oCount').textContent=(all.length?t('n_products',all.length):'')+(updated?' · '+t('updated',updated):'');
   $('#oHidden').textContent=hid?t('n_hidden',hid):'';
   if(sQ)base=base.filter(matchQ);
