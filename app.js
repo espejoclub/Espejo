@@ -125,7 +125,7 @@ function collage(pz){/* composición fija tipo revista: la prenda principal gran
   if(dr)S.push([dr,4,5,48,90]);else{if(tp)S.push([tp,4,4,48,44]);if(bt)S.push([bt,8,50,40,46])}
   if(co){S.push([co,57,4,39,40]);if(bg)S.push([bg,58,49,24,21]);if(ac)S.push([ac,84,52,13,15])}else{if(bg)S.push([bg,60,10,34,32]);if(ac)S.push([ac,62,47,20,17])}
   if(sh)S.push([sh,60,75,34,20]);
-  const pc=([p,l,tt,w,h])=>p.gone?`<span class="pc" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" title="${esc(nm(p)+' · '+t('gone_pc'))}">${pic(p)}</span>`:`<a class="pc" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" href="${esc(buyUrl(p))}" target="_blank" rel="noopener sponsored" title="${esc(nm(p))}">${pic(p)}</a>`;
+  const pc=([p,l,tt,w,h])=>p.gone?`<span class="pc${p.foto!=='modelo'?' prod':''}" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" title="${esc(nm(p)+' · '+t('gone_pc'))}">${pic(p)}</span>`:`<a class="pc${p.foto!=='modelo'?' prod':''}" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" href="${esc(buyUrl(p))}" target="_blank" rel="noopener sponsored" title="${esc(nm(p))}">${pic(p)}</a>`;
   return `<div class="board">${S.map(pc).join('')}</div>`}
 
 
@@ -277,9 +277,14 @@ function makeLooks(){const off=seed-1,r=rng(seed*7919+occ.length),v=visible(),by
   const inSeason=p=>cold?!SUMMER.test(txt(p)):hot?!WINTER.test(txt(p)):true,seas=a=>{const ok=a.filter(inSeason);return ok.length>=2?ok:a};
   /* estilo: un solo estilo por outfit; color: los complementos son neutros o repiten un color de la prenda principal */
   const stOf=p=>matchStyles(p),sameSt=(p,m)=>{const a=stOf(p);return !a.length||!m.length||a.some(x=>m.includes(x))};
-  const colorOK=(p,main)=>{const f=fams(p);return f.every(x=>NEU.includes(x))||f.some(x=>!NEU.includes(x)&&fams(main).includes(x))};
-  const strict=a=>a.filter(noMod);/* complementos: solo con foto de producto, sin persona */
-  const dresses=seas(pref(best(by('vestido')))),tops=seas(pref(best(by('top')))),bottoms=seas(pref(best(by('bottom').concat(by('falda'))))),coats=hot?[]:seas(strict(best(by('abrigo').concat(by('chaqueta'))))),shoes=seas(strict(best(by('calzado')))),bags=seas(strict(best(by('bolso')))),acc=seas(strict(best(by('accesorio'))));
+  const HUE={rosa:/rosa|pink|fucsia|fuchsia|magenta|blush/i,rojo:/rojo|red\b|burdeos|burgundy|granate|cereza|cherry|wine|vino/i,naranja:/naranja|orange|coral|terracota|teja|rust|óxido/i,amarillo:/amarill|yellow|mostaza|mustard|butter|mantequilla|lim[oó]n|lemon/i,verde:/verde|green|oliva|olive|khaki|caqui|salvia|sage|menta|mint|esmeralda/i,azul:/azul|blue|celeste|navy|marino|turquesa|teal|aqua/i,morado:/morado|purple|lila|lilac|lavanda|lavender|malva|violet/i};
+  const NEUW=/negro|black|blanco|white|crema|cream|marfil|ivory|beige|camel|arena|sand|gris|grey|gray|marr[oó]n|brown|chocolate|tan\b|cognac|co[ñn]ac|caramel|taupe|nude|natural|plata|silver|oro|gold|denim|vaquero|piedra|stone|hueso|bone|ecru|crudo/i;
+  const hues=p=>{const c=p.color||'';return Object.keys(HUE).filter(k=>HUE[k].test(c))};
+  const solidNeutral=p=>!isPrint(p)&&!hues(p).length;
+  /* un complemento vale si es neutro y liso, o si repite un color de la prenda principal; los estampados de complemento solo con prenda principal neutra y lisa */
+  const colorOK=(p,main)=>{const h=hues(p);if(isPrint(p)||/leopard|animal|cebra|zebra|serpiente|snake|pony/i.test(txt(p)))return solidNeutral(main)&&!h.length;if(!h.length)return true;const mh=hues(main);return mh.length>0&&h.every(x=>mh.includes(x))};
+  const pri=a=>a.filter(noMod).concat(a.filter(p=>!noMod(p)));/* primero las fotos sin persona, pero también valen las de modelo */
+  const dresses=seas(pri(best(by('vestido')))),tops=seas(pri(best(by('top')))),bottoms=seas(pri(best(by('bottom').concat(by('falda'))))),coats=hot?[]:seas(pri(best(by('abrigo').concat(by('chaqueta'))))),shoes=seas(pri(best(by('calzado')))),bags=seas(pri(best(by('bolso')))),acc=seas(pri(best(by('accesorio'))));
   const looks=[],used=new Set(),titles=t('lk_titles')[occ]||t('lk_titles').todo,tips=t('lk_tip');
   const pick=(arr,i)=>arr.length?arr[(i+off*3)%arr.length]:null;
   for(let i=0;i<3;i++){let base=[];const sep=(occ==='oficina'||occ==='finde')&&tops.length&&bottoms.length;
