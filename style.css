@@ -387,3 +387,7 @@ h3.because{font-size:26px;margin:18px 0 12px}
 /* lista de prendas del outfit: en el móvil el precio va debajo del nombre para que el nombre no se parta palabra a palabra */
 .prow .pnote{display:none}
 @media(max-width:640px){.prow{grid-template-columns:60px minmax(0,1fr);row-gap:4px}.prow .th{grid-row:span 2}.prow>div:last-child{grid-column:2;text-align:left!important;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.prow .buy{margin:0}}
+
+/* cambiar o quitar una prenda del outfit */
+.lkmenu{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;padding:0 0 10px}
+.crslot i[data-crswap]{right:30px}
