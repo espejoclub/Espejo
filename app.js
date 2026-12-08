@@ -122,9 +122,9 @@ function card(p){const u=buyUrl(p),f=fits(p);return `<div class="card">${p.descu
 const W={top:1.1,vestido:2.3,bottom:1.8,falda:1.5,abrigo:1.35,bolso:.95,calzado:.8,accesorio:.55};
 function collage(pz){/* composición fija tipo revista: la prenda principal grande a la izquierda, complementos más pequeños a la derecha */
   const g=c=>pz.find(p=>p.categoria===c),dr=g('vestido'),tp=g('top'),bt=g('bottom')||g('falda'),co=g('abrigo')||g('chaqueta'),sh=g('calzado'),bg=g('bolso'),ac=g('accesorio'),S=[];
-  if(dr)S.push([dr,3,4,50,92]);else{if(tp)S.push([tp,3,3,50,46]);if(bt)S.push([bt,8,47,42,51])}
-  if(co){S.push([co,56,3,41,44]);if(bg)S.push([bg,58,49,25,24]);if(ac)S.push([ac,84,51,14,18])}else{if(bg)S.push([bg,58,8,36,36]);if(ac)S.push([ac,60,47,22,20])}
-  if(sh)S.push([sh,57,73,40,24]);
+  if(dr)S.push([dr,4,5,48,90]);else{if(tp)S.push([tp,4,4,48,44]);if(bt)S.push([bt,8,50,40,46])}
+  if(co){S.push([co,57,4,39,40]);if(bg)S.push([bg,58,49,24,21]);if(ac)S.push([ac,84,52,13,15])}else{if(bg)S.push([bg,60,10,34,32]);if(ac)S.push([ac,62,47,20,17])}
+  if(sh)S.push([sh,60,75,34,20]);
   const pc=([p,l,tt,w,h])=>p.gone?`<span class="pc" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" title="${esc(nm(p)+' · '+t('gone_pc'))}">${pic(p)}</span>`:`<a class="pc" style="left:${l}%;top:${tt}%;width:${w}%;height:${h}%" href="${esc(buyUrl(p))}" target="_blank" rel="noopener sponsored" title="${esc(nm(p))}">${pic(p)}</a>`;
   return `<div class="board">${S.map(pc).join('')}</div>`}
 
@@ -271,7 +271,8 @@ function makeLooks(){const off=seed-1,r=rng(seed*7919+occ.length),v=visible(),by
   const harm=(p,base)=>{const f=fams(p),bf=base.flatMap(fams),isN=f.every(x=>NEU.includes(x)),baseN=bf.every(x=>NEU.includes(x));return comboPenalty(p,base)+(isN?2:0)+(f.some(x=>!NEU.includes(x)&&bf.includes(x))?2:0)-(!isN&&!baseN&&!f.some(x=>bf.includes(x))?4:0)+(noMod(p)?3:-8)-(isPrint(p)&&base.some(isPrint)?14:0)-(lkOut.has(p.id)?9:0)};
   const pickH=(arr,base,i)=>{if(!arr.length)return null;const c=arr.filter(x=>!usedX.has(x.id)).slice(0,16).map(x=>[x,harm(x,base)+r()*1.5]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);const x=c[(i+off)%Math.min(4,c.length)]||arr[0];usedX.add(x.id);return x};const usedX=new Set();
   const pref=a=>{const ok=a.filter(noMod);return ok.length?ok:a};
-  const dresses=pref(best(by('vestido'))),tops=pref(best(by('top'))),bottoms=pref(best(by('bottom').concat(by('falda')))),coats=best(by('abrigo').concat(by('chaqueta'))),shoes=best(by('calzado')),bags=best(by('bolso')),acc=best(by('accesorio'));
+  const strict=a=>a.filter(noMod);/* complementos: solo con foto de producto, sin persona */
+  const dresses=pref(best(by('vestido'))),tops=pref(best(by('top'))),bottoms=pref(best(by('bottom').concat(by('falda')))),coats=strict(best(by('abrigo').concat(by('chaqueta')))),shoes=strict(best(by('calzado'))),bags=strict(best(by('bolso'))),acc=strict(best(by('accesorio')));
   const looks=[],used=new Set(),titles=t('lk_titles')[occ]||t('lk_titles').todo,tips=t('lk_tip');
   const pick=(arr,i)=>arr.length?arr[(i+off*3)%arr.length]:null;
   for(let i=0;i<3;i++){let base=[];const sep=(occ==='oficina'||occ==='finde')&&tops.length&&bottoms.length;
@@ -900,7 +901,8 @@ async function cutOne(src){if(CUT_MEM[src]!==undefined)return CUT_MEM[src];let c
   try{if(cache){const hit=await cache.match(src);if(hit){const b=await hit.blob();return CUT_MEM[src]=b.size?URL.createObjectURL(b):''}}
     const r=await fetch(proxied(src),{mode:'cors'});if(!r.ok)throw 0;const b=await r.blob(),cut=await cutout(b,{skipWhite:true});
     if(cache)await cache.put(src,new Response(cut||new Blob([]),{headers:{'content-type':'image/png'}}));return CUT_MEM[src]=cut?URL.createObjectURL(cut):''}catch(e){return CUT_MEM[src]=''}}
-function cutBoards(){document.querySelectorAll('.board .pc img:not([data-cut]),.mlook img:not([data-cut])').forEach(im=>{const src=im.getAttribute('src')||'';im.dataset.cut='1';if(!/^https:/.test(src))return;cutQ.push(im)});runCut()}
+/* las fotos de tienda ya no se recortan en los collages: el recorte se comía partes de la prenda (manchas blancas) */
+function cutBoards(){document.querySelectorAll('.mlook img:not([data-cut])').forEach(im=>{const src=im.getAttribute('src')||'';im.dataset.cut='1';if(!/^https:/.test(src))return;cutQ.push(im)});runCut()}
 async function runCut(){if(cutBusy)return;cutBusy=true;while(cutQ.length){const im=cutQ.shift(),src=im.getAttribute('src');const u=await cutOne(src);if(u&&im.isConnected){im.src=u;im.classList.add('cutok')}}cutBusy=false}
 new MutationObserver(()=>{clearTimeout(window._cbT);window._cbT=setTimeout(cutBoards,120)}).observe(document.body,{childList:true,subtree:true});
 
