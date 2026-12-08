@@ -534,29 +534,41 @@ async function photoColors(file){const bm=await decodeImg(file);const c=document
   for(let i=0;i<d.length;i+=4){const px=[d[i],d[i+1],d[i+2]];let bi=0,bd=1e9;ref.forEach((r,j)=>{if(j===13)return;const dd=cdist(px,r);if(dd<bd){bd=dd;bi=j}});cnt[bi]++}
   const tot=cnt.reduce((a,b)=>a+b,0);return cnt.map((n,i)=>({i,w:n/tot})).filter(x=>x.w>.12).sort((a,b)=>b.w-a.w).slice(0,3)}
 function topStyle(){const s=STYLES.find(x=>x.id===sty);return s||(pal.length?styleRank()[0].s:null)}
-/* huella visual de una foto: recorta el fondo y resume la prenda en una rejilla de colores 10x14 (para reconocer la misma prenda del catálogo) */
-async function fpOf(src){const blob=src instanceof Blob?src:await (await fetch(src,{mode:'cors'})).blob(),bm=await decodeImg(blob),BW=bm.width,BH=bm.height,k=Math.min(96/BW,120/BH,1),w=Math.max(4,Math.round(BW*k)),h=Math.max(4,Math.round(BH*k));
-  const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(bm,0,0,w,h);const d=g.getImageData(0,0,w,h).data;
-  let x0=0,y0=0,x1=w,y1=h,fg=null;const px=(x,y)=>(y*w+x)*4;
-  for(let it=0;it<3;it++){const bs=[];for(let x=x0;x<x1;x++){for(const y of[y0,y1-1]){const i=px(x,y);if(d[i+3]>128)bs.push([d[i],d[i+1],d[i+2]])}}for(let y=y0;y<y1;y++){for(const x of[x0,x1-1]){const i=px(x,y);if(d[i+3]>128)bs.push([d[i],d[i+1],d[i+2]])}}
-    const med=j=>{const a=bs.map(b=>b[j]).sort((p,q)=>p-q);return a[a.length>>1]},bg=bs.length?[med(0),med(1),med(2)]:null;
-    fg=(x,y)=>{const i=px(x,y);if(d[i+3]<=128)return false;return !bg||Math.abs(d[i]-bg[0])+Math.abs(d[i+1]-bg[1])+Math.abs(d[i+2]-bg[2])>30};
-    let a=1e9,b=-1,e=1e9,f=-1,n=0;for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++)if(fg(x,y)){n++;if(x<a)a=x;if(x>b)b=x;if(y<e)e=y;if(y>f)f=y}
-    if(n<20)return null;if(a===x0&&b===x1-1&&e===y0&&f===y1-1)break;x0=a;x1=b+1;y0=e;y1=f+1}
-  const W=x1-x0,H=y1-y0,GY=14,GX=10,v=new Float32Array(GY*GX*3).fill(255);
-  for(let i=0;i<GY;i++)for(let j=0;j<GX;j++){const ya=y0+Math.floor(i*H/GY),yb=Math.max(ya+1,y0+Math.floor((i+1)*H/GY)),xa=x0+Math.floor(j*W/GX),xb=Math.max(xa+1,x0+Math.floor((j+1)*W/GX));let n=0,r=0,gg=0,bb=0;
-    for(let y=ya;y<yb;y++)for(let x=xa;x<xb;x++)if(fg(x,y)){const q=px(x,y);r+=d[q];gg+=d[q+1];bb+=d[q+2];n++}if(n){const o=(i*GX+j)*3;v[o]=r/n;v[o+1]=gg/n;v[o+2]=bb/n}}
-  return {v,r:W/H}}
-const fpDist=(a,b)=>{let s=0;for(let i=0;i<a.v.length;i++)s+=Math.abs(a.v[i]-b.v[i]);return s/a.v.length+40*Math.abs(Math.log(a.r/b.r))};
-const FP={};async function fpCat(p){if(FP[p.id]!==undefined)return FP[p.id];try{FP[p.id]=await fpOf(p.imgCut&&/^cut\//.test(p.imgCut)?p.imgCut:'https://images.weserv.nl/?url='+encodeURIComponent(String(p.img).replace(/^https?:\/\//,''))+'&w=140&h=175&fit=inside&output=png')}catch(e){FP[p.id]=null}return FP[p.id]}
+/* huella visual de una foto: separa cada prenda del fondo y la resume en una rejilla de colores 10x14 + un histograma de tonos
+   (para reconocer la misma prenda del catálogo aunque la foto sea una captura con más cosas alrededor) */
+async function fpOf(src,multi){const blob=src instanceof Blob?src:await (await fetch(src,{mode:'cors'})).blob(),bm=await decodeImg(blob),BW=bm.width,BH=bm.height,k=Math.min(96/BW,120/BH,1),w=Math.max(4,Math.round(BW*k)),h=Math.max(4,Math.round(BH*k));
+  const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(bm,0,0,w,h);const d=g.getImageData(0,0,w,h).data,N=w*h;
+  const bs=[];for(let x=0;x<w;x++)for(const y of[0,h-1])bs.push(y*w+x);for(let y=0;y<h;y++)for(const x of[0,w-1])bs.push(y*w+x);
+  const ok=bs.filter(p=>d[p*4+3]>128),med=j=>{const a=ok.map(p=>d[p*4+j]).sort((p,q)=>p-q);return a[a.length>>1]},bg=ok.length?[med(0),med(1),med(2)]:null;
+  const fg=new Uint8Array(N);for(let p=0;p<N;p++){const q=p*4;fg[p]=d[q+3]>128&&(!bg||Math.abs(d[q]-bg[0])+Math.abs(d[q+1]-bg[1])+Math.abs(d[q+2]-bg[2])>30)?1:0}
+  const feat=m=>{let x0=w,x1=-1,y0=h,y1=-1,n=0;for(let p=0;p<N;p++)if(m[p]){const x=p%w,y=(p/w)|0;n++;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}if(n<40)return null;
+    const W=x1-x0+1,H=y1-y0+1,GY=14,GX=10,v=new Float32Array(GY*GX*3).fill(255),hist=new Float32Array(48);let hn=0;
+    for(let i=0;i<GY;i++)for(let j=0;j<GX;j++){const ya=y0+Math.floor(i*H/GY),yb=Math.max(ya+1,y0+Math.floor((i+1)*H/GY)),xa=x0+Math.floor(j*W/GX),xb=Math.max(xa+1,x0+Math.floor((j+1)*W/GX));let cn=0,r=0,gg=0,bb=0;
+      for(let y=ya;y<yb;y++)for(let x=xa;x<xb;x++){const p=y*w+x;if(!m[p])continue;const q=p*4,R=d[q],G=d[q+1],B=d[q+2];r+=R;gg+=G;bb+=B;cn++;
+        if(Math.min(R,G,B)<225){const mx=Math.max(R,G,B),mn=Math.min(R,G,B),df=mx-mn;let hh=0;if(df){hh=mx===R?((G-B)/df+6)%6:mx===G?(B-R)/df+2:(R-G)/df+4}const sat=mx?df/mx:0;hist[Math.min(11,Math.floor(hh*2))*4+Math.min(3,Math.floor(sat*4))]++;hn++}}
+      if(cn){const o=(i*GX+j)*3;v[o]=r/cn;v[o+1]=gg/cn;v[o+2]=bb/cn}}
+    if(hn)for(let i=0;i<48;i++)hist[i]/=hn;return {v,r:W/H,h:hist,n}};
+  if(!multi){const f=feat(fg);return f?[f]:[]}
+  /* varias prendas en la foto: une las zonas cercanas (rayas, estampados) y mira cada bloque grande por separado */
+  const dl=new Uint8Array(N),R=3;for(let p=0;p<N;p++)if(fg[p]){const x=p%w,y=(p/w)|0;for(let yy=Math.max(0,y-R);yy<=Math.min(h-1,y+R);yy++)for(let xx=Math.max(0,x-R);xx<=Math.min(w-1,x+R);xx++)dl[yy*w+xx]=1}
+  const lab=new Int32Array(N),comps=[];let L=0;for(let p=0;p<N;p++){if(!dl[p]||lab[p])continue;L++;const st=[p];lab[p]=L;let n=0;while(st.length){const q=st.pop();n++;const x=q%w,y=(q/w)|0;for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const X=x+dx,Y=y+dy;if(X<0||Y<0||X>=w||Y>=h)continue;const t2=Y*w+X;if(dl[t2]&&!lab[t2]){lab[t2]=L;st.push(t2)}}}comps.push([L,n])}
+  comps.sort((a,b)=>b[1]-a[1]);const big=comps[0]?comps[0][1]:0,out=[];
+  for(const[l,n]of comps.slice(0,4)){if(n<Math.max(400,big*.2))continue;const m=new Uint8Array(N);for(let p=0;p<N;p++)m[p]=lab[p]===l&&fg[p]?1:0;const f=feat(m);if(f)out.push(f)}
+  if(!out.length){const f=feat(fg);if(f)out.push(f)}return out}
+const fpDist=(a,b)=>{let s=0,hs=0;for(let i=0;i<a.v.length;i++)s+=Math.abs(a.v[i]-b.v[i]);for(let i=0;i<48;i++)hs+=Math.abs(a.h[i]-b.h[i]);return (s/a.v.length+40*Math.abs(Math.log(a.r/b.r)))*.6+hs*50*.4};
+const FP={};async function fpCat(p){if(FP[p.id]!==undefined)return FP[p.id];try{const f=await fpOf(p.imgCut&&/^cut\//.test(p.imgCut)?p.imgCut:'https://images.weserv.nl/?url='+encodeURIComponent(String(p.img).replace(/^https?:\/\//,''))+'&w=140&h=175&fit=inside&output=png');FP[p.id]=f[0]||null}catch(e){FP[p.id]=null}return FP[p.id]}
 /* busca en el catálogo la misma prenda de la foto (o la más parecida a la vista) */
-async function simExact(blob){const me=await fpOf(blob).catch(()=>null);if(!me)return {near:[]};
-  const cats=simCat!=='look'?[simCat]:simData.kind&&simData.kind.cat?[simData.kind.cat]:simData.pieces&&simData.pieces.length?[...new Set(simData.pieces.map(d=>d.cat))]:['vestido','top','bottom','falda','chaqueta','abrigo','calzado','bolso'];
+async function simExact(blob){const mine=await fpOf(blob,true).catch(()=>[]);if(!mine.length)return {near:[]};
+  const cats=simCat!=='look'?[simCat]:simData.kind&&simData.kind.cat&&mine.length===1?[simData.kind.cat]:['vestido','top','bottom','falda','chaqueta','abrigo','calzado','bolso'];
   const grp=c=>c==='bottom'||c==='falda'?['bottom','falda']:c==='abrigo'||c==='chaqueta'?['abrigo','chaqueta']:[c],cc=[...new Set(cats.flatMap(grp))];
-  const pool=sorted().filter(p=>inZone(p)&&cc.includes(p.categoria)&&okUrl(p.img)).slice(0,90),res=[];
-  for(let i=0;i<pool.length;i+=8){await Promise.all(pool.slice(i,i+8).map(async p=>{const f=await fpCat(p);if(f)res.push([p,fpDist(me,f)])}))}
-  res.sort((a,b)=>a[1]-b[1]);const b0=res[0],b1=res[1];
-  return {exact:b0&&b0[1]<22&&(!b1||b0[1]<b1[1]*.8)?b0[0]:null,close:b0&&b0[1]<30?b0[0]:null,near:res.filter(x=>x[1]<34).slice(0,4).map(x=>x[0])}}
+  const pool=sorted().filter(p=>inZone(p)&&cc.includes(p.categoria)&&okUrl(p.img)).slice(0,120),fps=[];
+  for(let i=0;i<pool.length;i+=8){await Promise.all(pool.slice(i,i+8).map(async p=>{const f=await fpCat(p);if(f)fps.push([p,f])}))}
+  /* para cada prenda de la foto, la mejor del catálogo; «es esta» si destaca claramente sobre la segunda */
+  const exact=[],near=new Map();
+  for(const me of mine){const r=fps.map(([p,f])=>[p,fpDist(me,f)]).sort((a,b)=>a[1]-b[1]);if(!r.length)continue;
+    if(r[0][1]<40&&(!r[1]||r[0][1]<r[1][1]*.8))exact.push(r[0][0]);r.filter(x=>x[1]<45).slice(0,3).forEach(([p,dd])=>{if(!near.has(p)||near.get(p)>dd)near.set(p,dd)})}
+  const nr=[...near.entries()].sort((a,b)=>a[1]-b[1]).map(x=>x[0]).filter(p=>!exact.includes(p));
+  return {exact:exact[0]||null,exacts:[...new Set(exact)],close:!exact.length&&nr[0]&&near.get(nr[0])<38?nr[0]:null,near:nr.slice(0,4)}}
 function simMatch(cols){const pool0=visible().length>=8?visible():sorted().filter(inZone);const cref=cols.map(c=>({r:rgbOf(COLHEX[c.i]),w:c.w}));
   const cscore=p=>{const r=rgbOf(colorOf((p.color||'')+' '+p.nombre));return Math.max(...cref.map(c=>c.w*Math.max(0,1-cdist(r,c.r)/420)))};
   const sc=p=>cscore(p)*4+itemScore(p,STYLES.find(x=>x.id===sty))*.4+(parseInt(String(p.descuento).replace(/\D/g,''))||0)/100;
@@ -574,9 +586,9 @@ function simRecs(){const st=topStyle(),stn=st?sName(st):t('sty_todo'),keys=st?(L
 function renderSim(){chips($('#simCat'),[['look',t('sim_look')],...abcCat().map(k=>[k,t('cat_'+k)])],simCat,'data-simcat');
   $('label[for="simIn"]').textContent=simData?t('sim_btn2'):t('sim_btn');
   if(!simData){$('#simRes').innerHTML='';return}
-  const{url,cols}=simData,EX=simData.ex||{near:[]},PZ=simCat==='look'?(simData.pieces||[]):null,opts0=PZ&&PZ.length?[...new Set(PZ.flatMap(d=>candidates(d).slice(0,PZ.length>2?2:3)))].slice(0,6):simMatch(cols),opts=[...new Set([...EX.near,...opts0])].filter(p=>p!==(EX.exact||EX.close)).slice(0,5),has=PZ?[]:simCloset(cols),recs=simRecs(),names=cols.map(c=>t('col_list')[c.i].toLowerCase()).join(', ');
+  const{url,cols}=simData,EX=simData.ex||{near:[]},PZ=simCat==='look'?(simData.pieces||[]):null,opts0=PZ&&PZ.length?[...new Set(PZ.flatMap(d=>candidates(d).slice(0,PZ.length>2?2:3)))].slice(0,6):simMatch(cols),opts=[...new Set([...EX.near,...opts0])].filter(p=>!(EX.exacts||[]).includes(p)&&p!==EX.close).slice(0,5),has=PZ?[]:simCloset(cols),recs=simRecs(),names=cols.map(c=>t('col_list')[c.i].toLowerCase()).join(', ');
   const msg=!closet.length?`<div class="simmsg">${esc(t('sim_noc'))}</div>`:PZ?(PZ.length?PZ.map(d=>{const h=matchCloset(d);return `<div class="simmsg${h?'':' ok'}">${esc(h?t('sim_p_has',d.name,h.nombre):t('sim_p_no',d.name))}</div>`}).join(''):`<div class="simmsg">${esc(t('sim_nopz'))}</div>`):has.length?`<div class="simmsg">${esc(t('sim_has',has.slice(0,3).map(i=>i.nombre).join(', ')))}</div>`:`<div class="simmsg ok">${esc(t('sim_hasnt'))}</div>`;
-  $('#simRes').innerHTML=`<div class="simtop"><img src="${url}" alt=""><div>${simData.kind?`<p style="margin:0 0 4px"><b>${esc(t('sim_seen',(LANG==='en'?simData.kind.en:simData.kind.es).toLowerCase()))}</b></p>`:''}<p class="small" style="margin:0">${esc(t('sim_cols',names))}</p><div class="pal" style="margin-top:8px">${cols.map(c=>`<span style="background:${COLHEX[c.i]}"></span>`).join('')}</div></div></div>${EX.exact||EX.close?`<h3>${t(EX.exact?'sim_exact':'sim_exact2')}</h3><div class="grid" style="margin-bottom:14px">${card(EX.exact||EX.close)}</div>`:''}${msg}${(()=>{const pr=+(simData.price||0),bv=buyVerdict(simCat==='look'?'top':simCat,cols,pr);return `<div class="buybox"><h3>${t('buy_h')}</h3><label class="small">${t('buy_price')} <input id="buyPrice" type="number" inputmode="decimal" min="0" value="${pr||''}"></label><p><b>${t('buy_'+bv.v)}</b></p><p class="small">${t('buy_looks',bv.looks)}${bv.cpu?' · '+t('buy_cpu',money(bv.cpu/(RATE[curOf()]||1)*(RATE[curOf()]||1))):''}</p></div>`})()}<h3>${t('sim_opts')}</h3>${opts.length?`<div class="grid">${opts.map(card).join('')}</div>`:''}${opts.length<5?`<p class="small">${t('sim_few')}</p>`:''}<h3>${t('sim_inv')}</h3>${recs.map(r=>`<p class="rec">${esc(r.txt)}</p>${r.p?`<div class="grid" style="margin-bottom:14px">${card(r.p)}</div>`:''}`).join('')}<p class="small">${t('sim_how')}</p>`}
+  $('#simRes').innerHTML=`<div class="simtop"><img src="${url}" alt=""><div>${simData.kind?`<p style="margin:0 0 4px"><b>${esc(t('sim_seen',(LANG==='en'?simData.kind.en:simData.kind.es).toLowerCase()))}</b></p>`:''}<p class="small" style="margin:0">${esc(t('sim_cols',names))}</p><div class="pal" style="margin-top:8px">${cols.map(c=>`<span style="background:${COLHEX[c.i]}"></span>`).join('')}</div></div></div>${(EX.exacts&&EX.exacts.length)||EX.close?`<h3>${t(EX.exacts&&EX.exacts.length?'sim_exact':'sim_exact2')}</h3><div class="grid" style="margin-bottom:14px">${(EX.exacts&&EX.exacts.length?EX.exacts:[EX.close]).map(card).join('')}</div>`:''}${msg}${(()=>{const pr=+(simData.price||0),bv=buyVerdict(simCat==='look'?'top':simCat,cols,pr);return `<div class="buybox"><h3>${t('buy_h')}</h3><label class="small">${t('buy_price')} <input id="buyPrice" type="number" inputmode="decimal" min="0" value="${pr||''}"></label><p><b>${t('buy_'+bv.v)}</b></p><p class="small">${t('buy_looks',bv.looks)}${bv.cpu?' · '+t('buy_cpu',money(bv.cpu/(RATE[curOf()]||1)*(RATE[curOf()]||1))):''}</p></div>`})()}<h3>${t('sim_opts')}</h3>${opts.length?`<div class="grid">${opts.map(card).join('')}</div>`:''}${opts.length<5?`<p class="small">${t('sim_few')}</p>`:''}<h3>${t('sim_inv')}</h3>${recs.map(r=>`<p class="rec">${esc(r.txt)}</p>${r.p?`<div class="grid" style="margin-bottom:14px">${card(r.p)}</div>`:''}`).join('')}<p class="small">${t('sim_how')}</p>`}
 $('#simIn').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;$('#simRes').innerHTML=`<p class="small">${t('sim_wait')}</p>`;
   try{const b=await shrink(f,700);simData={url:URL.createObjectURL(b),blob:b,cols:await photoColors(b),kind:null};try{const m=await getVis();if(m&&m.classify)simData.kind=await m.classify(b);if(m&&m.analyze)simData.pieces=(await m.analyze(b,COLHEX)).map(d=>({...d,name:dName(d)}))}catch(er){}try{simData.ex=await simExact(b)}catch(er){}}catch(err){simData=null}e.target.value='';renderSim()});
 
