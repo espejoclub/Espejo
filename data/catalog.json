@@ -407,8 +407,8 @@
    "q": "STAUD Suede zip-top satchel Farfetch",
    "visto": "2026-12-06",
    "alta": "2026-12-06",
-   "imgCutMal": true,
-   "imgCutDe": "https://cdn-images.farfetch-contents.com/30/99/02/20/30990220_60581659_1000.jpg"
+   "imgCutDe": "https://cdn-images.farfetch-contents.com/30/99/02/20/30990220_60581659_1000.jpg",
+   "imgCut": "cut/c-staud-suede-satchel.webp"
   },
   {
    "id": "out-ganni-chelsea-red",
@@ -462,8 +462,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCutMal": true,
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e1e47dc1-43ba-4133-a99d-faa761bf2b1e_89f0315c-bf33-43a7-8f9d-753902d2cfc8.jpg?v=1783186809"
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e1e47dc1-43ba-4133-a99d-faa761bf2b1e_89f0315c-bf33-43a7-8f9d-753902d2cfc8.jpg?v=1783186809",
+   "imgCut": "cut/out-ganni-chelsea-red.webp"
   },
   {
    "id": "out-ganni-chelsea-black",
@@ -1123,8 +1123,8 @@
    ],
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCutMal": true,
-   "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262553F029000_1/jacquemus-black-le-foulard-tulipe-scarf.jpg"
+   "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262553F029000_1/jacquemus-black-le-foulard-tulipe-scarf.jpg",
+   "imgCut": "cut/ss-jacque-black-le-foulard-tulipe-scarf.webp"
   },
   {
    "id": "c-jacquemus-pointed-flats",
@@ -2741,8 +2741,8 @@
    "q": "Reiss Wool-cashmere crew-neck sweater Otrium",
    "visto": "2026-12-07",
    "alta": "2026-12-07",
-   "imgCutMal": true,
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/1bb142d3-f918-45b1-b3b4-8d4ff15371ba.jpeg"
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/1bb142d3-f918-45b1-b3b4-8d4ff15371ba.jpeg",
+   "imgCut": "cut/otr-reiss-woolcash-cream.webp"
   },
   {
    "id": "otr-fc-mozart-green",
@@ -4855,8 +4855,8 @@
    "precioEUR": 50.99,
    "link": "https://www.otrium.es/product/wide-trousers-offwhite",
    "region": "eu",
-   "imgCutMal": true,
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/7e5e0860-71e0-4de9-913b-3af355b7a6bc.jpeg"
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/7e5e0860-71e0-4de9-913b-3af355b7a6bc.jpeg",
+   "imgCut": "cut/otr-bash-wide-offwhite.webp"
   },
   {
    "id": "otr-iro-hanifi-midblue",
@@ -4923,8 +4923,8 @@
    "precioEUR": 42.99,
    "link": "https://www.otrium.es/product/pantalon-costume-wide-ecru",
    "region": "eu",
-   "imgCutMal": true,
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/abe0185b-699f-4f59-ba54-0eba4299fcb1.jpeg"
+   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/abe0185b-699f-4f59-ba54-0eba4299fcb1.jpeg",
+   "imgCut": "cut/otr-kooples-wide-ecru.webp"
   },
   {
    "id": "otr-reiss-wideleg-burgundy",
@@ -5920,8 +5920,8 @@
    "precioEUR": 123.83,
    "link": "https://www.giglio.com/es-es/ropa-mujer_falda-twinset-262tt3352.html?cSel=001",
    "region": "eu",
-   "imgCutMal": true,
-   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I93497.001_4/twinset.jpg"
+   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I93497.001_4/twinset.jpg",
+   "imgCut": "cut/gig-twinset-cashmere-pencil-blanco.webp"
   },
   {
    "id": "gig-pinko-pdg-midi-gris",
@@ -10471,8 +10471,8 @@
    "precioEUR": 105,
    "link": "https://theoutnet.com/en-us/products/frame-striped-cashmere-and-cotton-blend-polo-sweater",
    "region": "us",
-   "imgCutMal": true,
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4685b4ba-55de-4d20-94f7-2c51eb92c9a0_f16e1d6e-e031-4a70-9139-51f87fbd79e8.jpg"
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4685b4ba-55de-4d20-94f7-2c51eb92c9a0_f16e1d6e-e031-4a70-9139-51f87fbd79e8.jpg",
+   "imgCut": "cut/us-out-frame-frame-striped-cashmere-and-c.webp"
   },
   {
    "id": "us-out-lemlem-lemlem-printed-crepe-de-chin",
