@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "prendas": [
   {
    "id": "e-nap-staud-bea-patent",
@@ -70,7 +70,7 @@
    "tallas": [
     "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sbp-staud-tommy-beaded.webp",
    "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/staud/staud3273674732/staud3273674732_1747855004593_2-0.jpg"
@@ -110,7 +110,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/staud-piazza-plaid-dress.webp",
    "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_R26P2139VN-VLPD-XS_ECOM_1.jpg?v=1779486607&width=1179"
@@ -150,7 +150,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/staud-lyra-plaid-midi.webp",
    "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_R26P2176VN-VLPD-XS_ECOM_1.jpg"
@@ -163,17 +163,17 @@
    "categoria": "bolso",
    "color": "azul marino",
    "precioAntes": "$395",
-   "precio": "$277",
-   "precioEUR": 238,
+   "precio": "$237",
+   "precioEUR": 204,
    "precios": {
     "us": {
-     "precio": "$277",
+     "precio": "$237",
      "antes": "$395",
-     "eur": 238,
+     "eur": 204,
      "link": "https://staud.clothing/products/christos-large-tote-monday-stripe"
     }
    },
-   "descuento": "-30%",
+   "descuento": "-40%",
    "tienda": "STAUD",
    "region": "us",
    "boutique": false,
@@ -184,9 +184,9 @@
    "estampado": true,
    "q": "STAUD Christos large striped tote STAUD",
    "tallas": [
-    "OS"
+    "MONDAY STRIPE"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/staud-christos-stripe-tote.webp",
    "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_H26P7007PC-MONS-OS_ECOM_2.jpg?v=1777088159&width=1179"
@@ -199,17 +199,17 @@
    "categoria": "top",
    "color": "azul",
    "precioAntes": "$345",
-   "precio": "$242",
-   "precioEUR": 208,
+   "precio": "$207",
+   "precioEUR": 178,
    "precios": {
     "us": {
-     "precio": "$242",
+     "precio": "$207",
      "antes": "$345",
-     "eur": 208,
+     "eur": 178,
      "link": "https://staud.clothing/products/giada-sweater-beach-lady"
     }
    },
-   "descuento": "-30%",
+   "descuento": "-40%",
    "tienda": "STAUD",
    "region": "us",
    "boutique": false,
@@ -226,7 +226,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/staud-giada-sweater.webp",
    "imgCutDe": "https://staud.clothing/cdn/shop/files/STAUD_R26P3113CA-BCLD-XS_ECOM_1.jpg?v=1778596001&width=1179"
@@ -239,13 +239,13 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "$275",
-   "precio": "$69",
-   "precioEUR": 59,
+   "precio": "$193",
+   "precioEUR": 166,
    "precios": {
     "us": {
-     "precio": "$69",
+     "precio": "$193",
      "antes": "$275",
-     "eur": 59,
+     "eur": 166,
      "link": "https://www.ssense.com/en-us/women/product/staud/black-silvia-top/16997661"
     },
     "int": {
@@ -255,7 +255,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/staud/black-silvia-top/16997661"
     }
    },
-   "descuento": "-75%",
+   "descuento": "-30%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -270,7 +270,7 @@
     "US 10",
     "US 12"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -285,9 +285,9 @@
    "precioEUR": 118.0,
    "precios": {
     "us": {
-     "precio": "$43",
+     "precio": "$94",
      "antes": "$285",
-     "eur": 37,
+     "eur": 81,
      "link": "https://www.ssense.com/en-us/women/product/staud/white-eleanora-blouse/12952921"
     },
     "eu": {
@@ -310,7 +310,7 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -321,13 +321,13 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "$170",
-   "precio": "$26",
-   "precioEUR": 22,
+   "precio": "$83",
+   "precioEUR": 71,
    "precios": {
     "us": {
-     "precio": "$26",
+     "precio": "$83",
      "antes": "$170",
-     "eur": 22,
+     "eur": 71,
      "link": "https://www.ssense.com/en-us/women/product/staud/black-kyra-tank-top/11923191"
     },
     "int": {
@@ -337,7 +337,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/staud/black-kyra-tank-top/11923191"
     }
    },
-   "descuento": "-85%",
+   "descuento": "-51%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -350,7 +350,7 @@
    "tallas": [
     "US 10"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -465,49 +465,10 @@
    "tallas": [
     "35"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e1e47dc1-43ba-4133-a99d-faa761bf2b1e_89f0315c-bf33-43a7-8f9d-753902d2cfc8.jpg?v=1783186809",
    "imgCut": "cut/out-ganni-chelsea-red.webp"
-  },
-  {
-   "id": "out-ganni-chelsea-black",
-   "marca": "Ganni",
-   "nombre": "Botines Chelsea de piel",
-   "nombreEn": "Leather Chelsea boots",
-   "categoria": "calzado",
-   "color": "negro",
-   "precioAntes": "$759",
-   "precio": "$114",
-   "precioEUR": 98,
-   "precios": {
-    "us": {
-     "precio": "$114",
-     "antes": "$759",
-     "eur": 98,
-     "link": "https://theoutnet.com/en-us/products/s27444911099black"
-    }
-   },
-   "descuento": "-85%",
-   "tienda": "The Outnet",
-   "region": "us",
-   "boutique": false,
-   "link": "https://theoutnet.com/en-us/products/s27444911099black",
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/608476a7-dfaa-47c3-b149-cdcbff4fb0d5.jpg?v=1783392183",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Ganni Leather Chelsea boots The Outnet",
-   "tallas": [
-    "37",
-    "38",
-    "39",
-    "40"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "imgCut": "cut/out-ganni-chelsea-black.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/608476a7-dfaa-47c3-b149-cdcbff4fb0d5.jpg?v=1783392183"
   },
   {
    "id": "e-ganni-buckled-boots",
@@ -556,7 +517,7 @@
     "41",
     "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-15",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-buckled-boots.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/57b94497-612f-4b1f-a452-c46879354bac.jpg?v=1783390065"
@@ -577,17 +538,11 @@
      "antes": "595 €",
      "eur": 378.0,
      "link": "https://theoutnet.com/es-es/products/ganni-laces-leather-shoulder-bag-in-black"
-    },
-    "us": {
-     "precio": "$342",
-     "antes": "$759",
-     "eur": 294,
-     "link": "https://theoutnet.com/en-us/products/ganni-laces-leather-shoulder-bag-in-black"
     }
    },
    "descuento": "-36%",
    "tienda": "The Outnet",
-   "region": "g",
+   "region": "eu",
    "boutique": false,
    "link": "https://theoutnet.com/es-es/products/ganni-laces-leather-shoulder-bag-in-black",
    "linkVerificado": true,
@@ -616,17 +571,11 @@
      "antes": "795 €",
      "eur": 404.0,
      "link": "https://theoutnet.com/es-es/products/ganni-recycled-leather-shoulder-bag-in-anthracite"
-    },
-    "us": {
-     "precio": "$355",
-     "antes": "$1,014",
-     "eur": 305,
-     "link": "https://theoutnet.com/en-us/products/ganni-recycled-leather-shoulder-bag-in-anthracite"
     }
    },
    "descuento": "-49%",
    "tienda": "The Outnet",
-   "region": "g",
+   "region": "eu",
    "boutique": false,
    "link": "https://theoutnet.com/es-es/products/ganni-recycled-leather-shoulder-bag-in-anthracite",
    "linkVerificado": true,
@@ -647,13 +596,13 @@
    "categoria": "bottom",
    "color": "negro",
    "precioAntes": "$195",
-   "precio": "$35",
-   "precioEUR": 30,
+   "precio": "$29",
+   "precioEUR": 25,
    "precios": {
     "us": {
-     "precio": "$35",
+     "precio": "$29",
      "antes": "$195",
-     "eur": 30,
+     "eur": 25,
      "link": "https://www.ssense.com/en-us/women/product/ganni/black-curve-trousers/14638501"
     },
     "int": {
@@ -663,7 +612,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/black-curve-trousers/14638501"
     }
    },
-   "descuento": "-82%",
+   "descuento": "-85%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -676,7 +625,7 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -687,13 +636,13 @@
    "categoria": "vestido",
    "color": "negro",
    "precioAntes": "$375",
-   "precio": "$60",
-   "precioEUR": 52,
+   "precio": "$56",
+   "precioEUR": 48,
    "precios": {
     "us": {
-     "precio": "$60",
+     "precio": "$56",
      "antes": "$375",
-     "eur": 52,
+     "eur": 48,
      "link": "https://www.ssense.com/en-us/women/product/ganni/black-bow-minidress/14146551"
     },
     "int": {
@@ -703,7 +652,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/black-bow-minidress/14146551"
     }
    },
-   "descuento": "-84%",
+   "descuento": "-85%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -717,7 +666,7 @@
     "XS",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -728,13 +677,13 @@
    "categoria": "vestido",
    "color": "beige",
    "precioAntes": "$375",
-   "precio": "$60",
-   "precioEUR": 52,
+   "precio": "$56",
+   "precioEUR": 48,
    "precios": {
     "us": {
-     "precio": "$60",
+     "precio": "$56",
      "antes": "$375",
-     "eur": 52,
+     "eur": 48,
      "link": "https://www.ssense.com/en-us/women/product/ganni/blue-and-beige-snake-printed-midi-dress/14621351"
     },
     "int": {
@@ -744,7 +693,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/blue-and-beige-snake-printed-midi-dress/14621351"
     }
    },
-   "descuento": "-84%",
+   "descuento": "-85%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -758,7 +707,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -769,13 +718,13 @@
    "categoria": "bottom",
    "color": "beige",
    "precioAntes": "$325",
-   "precio": "$65",
-   "precioEUR": 56,
+   "precio": "$55",
+   "precioEUR": 47,
    "precios": {
     "us": {
-     "precio": "$65",
+     "precio": "$55",
      "antes": "$325",
-     "eur": 56,
+     "eur": 47,
      "link": "https://www.ssense.com/en-us/women/product/ganni/beige-cropped-trousers/14742931"
     },
     "int": {
@@ -785,7 +734,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-cropped-trousers/14742931"
     }
    },
-   "descuento": "-80%",
+   "descuento": "-83%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -798,7 +747,7 @@
    "tallas": [
     "XXL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -809,13 +758,13 @@
    "categoria": "top",
    "color": "lila",
    "precioAntes": "$145",
-   "precio": "$65",
-   "precioEUR": 56,
+   "precio": "$51",
+   "precioEUR": 44,
    "precios": {
     "us": {
-     "precio": "$65",
+     "precio": "$51",
      "antes": "$145",
-     "eur": 56,
+     "eur": 44,
      "link": "https://www.ssense.com/en-us/women/product/ganni/black-printed-turtleneck/10775161"
     },
     "int": {
@@ -825,7 +774,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/black-printed-turtleneck/10775161"
     }
    },
-   "descuento": "-55%",
+   "descuento": "-65%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -838,7 +787,7 @@
    "tallas": [
     "XXS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -849,13 +798,13 @@
    "categoria": "vestido",
    "color": "gris",
    "precioAntes": "$295",
-   "precio": "$71",
-   "precioEUR": 61,
+   "precio": "$59",
+   "precioEUR": 51,
    "precios": {
     "us": {
-     "precio": "$71",
+     "precio": "$59",
      "antes": "$295",
-     "eur": 61,
+     "eur": 51,
      "link": "https://www.ssense.com/en-us/women/product/ganni/blue-floral-minidress/15920231"
     },
     "int": {
@@ -865,7 +814,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/blue-floral-minidress/15920231"
     }
    },
-   "descuento": "-76%",
+   "descuento": "-80%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -878,7 +827,7 @@
    "tallas": [
     "XXL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -888,16 +837,10 @@
    "nombreEn": "Small Easy Shopper tote",
    "categoria": "bolso",
    "color": "crudo",
-   "precioAntes": "$210",
-   "precio": "$84",
-   "precioEUR": 72,
+   "precioAntes": "$270",
+   "precio": "$130",
+   "precioEUR": 112,
    "precios": {
-    "us": {
-     "precio": "$84",
-     "antes": "$210",
-     "eur": 72,
-     "link": "https://www.ssense.com/en-us/women/product/ganni/beige-small-easy-shopper-tote/19390931"
-    },
     "int": {
      "precio": "$130",
      "antes": "$270",
@@ -905,11 +848,11 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-small-easy-shopper-tote/19390931"
     }
    },
-   "descuento": "-60%",
+   "descuento": "-52%",
    "tienda": "Ssense",
-   "region": "g",
+   "region": "int",
    "boutique": false,
-   "link": "https://www.ssense.com/en-us/women/product/ganni/beige-small-easy-shopper-tote/19390931",
+   "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-small-easy-shopper-tote/19390931",
    "linkVerificado": true,
    "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262144F049005_1/ganni-beige-small-easy-shopper-tote.jpg",
    "foto": "producto",
@@ -931,13 +874,13 @@
    "categoria": "vestido",
    "color": "negro",
    "precioAntes": "$375",
-   "precio": "$94",
-   "precioEUR": 81,
+   "precio": "$75",
+   "precioEUR": 64,
    "precios": {
     "us": {
-     "precio": "$94",
+     "precio": "$75",
      "antes": "$375",
-     "eur": 81,
+     "eur": 64,
      "link": "https://www.ssense.com/en-us/women/product/ganni/black-floral-minidress/15924871"
     },
     "int": {
@@ -947,7 +890,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/black-floral-minidress/15924871"
     }
    },
-   "descuento": "-75%",
+   "descuento": "-80%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -961,7 +904,7 @@
     "XS",
     "XXL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -971,16 +914,10 @@
    "nombreEn": "Pony printed large tote",
    "categoria": "bolso",
    "color": "crudo",
-   "precioAntes": "$255",
-   "precio": "$94",
-   "precioEUR": 81,
+   "precioAntes": "$310",
+   "precio": "$146",
+   "precioEUR": 126,
    "precios": {
-    "us": {
-     "precio": "$94",
-     "antes": "$255",
-     "eur": 81,
-     "link": "https://www.ssense.com/en-us/women/product/ganni/beige-pony-printed-large-tote/19101971"
-    },
     "int": {
      "precio": "$146",
      "antes": "$310",
@@ -988,11 +925,11 @@
      "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-pony-printed-large-tote/19101971"
     }
    },
-   "descuento": "-63%",
+   "descuento": "-53%",
    "tienda": "Ssense",
-   "region": "g",
+   "region": "int",
    "boutique": false,
-   "link": "https://www.ssense.com/en-us/women/product/ganni/beige-pony-printed-large-tote/19101971",
+   "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-pony-printed-large-tote/19101971",
    "linkVerificado": true,
    "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/261144F049013_1/ganni-beige-pony-printed-large-tote.jpg",
    "foto": "producto",
@@ -1048,7 +985,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -1067,17 +1004,11 @@
      "antes": "575 €",
      "eur": 399.0,
      "link": "https://theoutnet.com/es-es/products/jacquemus-le-chiquito-moyen-leather-tote-1"
-    },
-    "us": {
-     "precio": "$310",
-     "antes": "$620",
-     "eur": 267,
-     "link": "https://theoutnet.com/en-us/products/jacquemus-le-chiquito-moyen-leather-tote-1"
     }
    },
    "descuento": "-31%",
    "tienda": "The Outnet",
-   "region": "g",
+   "region": "eu",
    "boutique": false,
    "link": "https://theoutnet.com/es-es/products/jacquemus-le-chiquito-moyen-leather-tote-1",
    "linkVerificado": true,
@@ -1098,13 +1029,13 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "$320",
-   "precio": "$112",
-   "precioEUR": 96,
+   "precio": "$80",
+   "precioEUR": 69,
    "precios": {
     "us": {
-     "precio": "$112",
+     "precio": "$80",
      "antes": "$320",
-     "eur": 96,
+     "eur": 69,
      "link": "https://www.ssense.com/en-us/women/product/jacquemus/black-la-maille-nuvola-tank-top/10661491"
     },
     "int": {
@@ -1114,7 +1045,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/jacquemus/black-la-maille-nuvola-tank-top/10661491"
     }
    },
-   "descuento": "-65%",
+   "descuento": "-75%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -1127,44 +1058,8 @@
    "tallas": [
     "FR 36"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
-  },
-  {
-   "id": "ss-jacque-black-le-foulard-tulipe-scarf",
-   "marca": "Jacquemus",
-   "nombre": "Pañuelo negro Le Foulard Tulipe",
-   "nombreEn": "Le Foulard Tulipe scarf",
-   "categoria": "accesorio",
-   "color": "negro",
-   "precioAntes": "$280",
-   "precio": "$154",
-   "precioEUR": 132,
-   "precios": {
-    "us": {
-     "precio": "$154",
-     "antes": "$280",
-     "eur": 132,
-     "link": "https://www.ssense.com/en-us/women/product/jacquemus/black-le-foulard-tulipe-scarf/19485541"
-    }
-   },
-   "descuento": "-45%",
-   "tienda": "Ssense",
-   "region": "us",
-   "boutique": false,
-   "link": "https://www.ssense.com/en-us/women/product/jacquemus/black-le-foulard-tulipe-scarf/19485541",
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262553F029000_1/jacquemus-black-le-foulard-tulipe-scarf.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Jacquemus Le Foulard Tulipe scarf Ssense",
-   "tallas": [
-    "One Size"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262553F029000_1/jacquemus-black-le-foulard-tulipe-scarf.jpg",
-   "imgCut": "cut/ss-jacque-black-le-foulard-tulipe-scarf.webp"
   },
   {
    "id": "c-jacquemus-pointed-flats",
@@ -1207,17 +1102,17 @@
    "categoria": "calzado",
    "color": "blanco",
    "precioAntes": "$920",
-   "precio": "$276",
-   "precioEUR": 237,
+   "precio": "$313",
+   "precioEUR": 269,
    "precios": {
     "us": {
-     "precio": "$276",
+     "precio": "$313",
      "antes": "$920",
-     "eur": 237,
+     "eur": 269,
      "link": "https://www.ssense.com/en-us/women/product/jacquemus/white-the-low-turni-heels/18934861"
     }
    },
-   "descuento": "-70%",
+   "descuento": "-66%",
    "tienda": "Ssense",
    "region": "us",
    "boutique": false,
@@ -1231,7 +1126,7 @@
     "FR 39",
     "FR 40"
    ],
-   "visto": "2026-12-06",
+   "visto": "2026-12-15",
    "alta": "2026-12-06",
    "imgCut": "cut/d-jacquemus-low-turni.webp",
    "imgCutDe": "https://img.ssensemedia.com/images/w_640/261553F122005_1/jacquemus-white-the-low-turni-heels.jpg"
@@ -1273,42 +1168,6 @@
    "imgCutDe": "https://is8.revolveassets.com/images/p4/n/d/ULLA-WY64_V1.jpg"
   },
   {
-   "id": "d-ulla-marina-scallop-bag",
-   "marca": "Ulla Johnson",
-   "nombre": "Bolso de hombro de rafia Marina con ondas",
-   "nombreEn": "Marina raffia scallop shoulder bag",
-   "categoria": "bolso",
-   "color": "natural",
-   "precioAntes": "$490",
-   "precio": "$294",
-   "precioEUR": 253,
-   "precios": {
-    "us": {
-     "precio": "$294",
-     "antes": "$490",
-     "eur": 253,
-     "link": "https://www.shopbop.com/marina-raffia-scallop-pouchette-ulla/vp/v=1/1585414553.htm"
-    }
-   },
-   "descuento": "-40%",
-   "tienda": "Shopbop",
-   "region": "us",
-   "boutique": false,
-   "link": "https://www.shopbop.com/marina-raffia-scallop-pouchette-ulla/vp/v=1/1585414553.htm",
-   "linkVerificado": true,
-   "img": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/ullaj/ullaj2373914a9b/ullaj2373914a9b_1785249488322_2-0.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Ulla Johnson Marina raffia scallop shoulder bag Shopbop",
-   "tallas": [
-    "Única"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-06",
-   "imgCut": "cut/d-ulla-marina-scallop-bag.webp",
-   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/ullaj/ullaj2373914a9b/ullaj2373914a9b_1785249488322_2-0.jpg"
-  },
-  {
    "id": "nor-tory-kira-travel-loafer",
    "marca": "Tory Burch",
    "nombre": "Mocasines Kira Travel",
@@ -1336,7 +1195,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Tory Burch Kira travel loafer Nordstrom",
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/nor-tory-kira-travel-loafer.webp",
    "imgCutDe": "https://n.nordstrommedia.com/it/9bc45412-5d64-4140-bb2b-ad3da8a050a0.jpeg"
@@ -1408,7 +1267,7 @@
    "tallas": [
     "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/nor-tory-mini-perry-tote.webp",
    "imgCutDe": "https://n.nordstrommedia.com/it/503683ba-9531-48f8-9b4e-6cd3d12c67a0.jpeg"
@@ -1445,42 +1304,6 @@
    "alta": "2026-12-07",
    "imgCut": "cut/nor-tory-buckle-strap-pump.webp",
    "imgCutDe": "https://n.nordstrommedia.com/it/211ce7b7-f7af-4739-89bc-e839e59a1582.jpeg"
-  },
-  {
-   "id": "sbp-tory-reva-travel-leopard",
-   "marca": "Tory Burch",
-   "nombre": "Bailarinas Reva Travel de leopardo",
-   "nombreEn": "Reva travel ballet flats leopard",
-   "categoria": "calzado",
-   "color": "leopardo",
-   "precioAntes": "$250",
-   "precio": "$117.50",
-   "precioEUR": 101,
-   "precios": {
-    "us": {
-     "precio": "$117.50",
-     "antes": "$250",
-     "eur": 101,
-     "link": "https://www.shopbop.com/reva-travel-ballet-tory-burch/vp/v=1/1541764850.htm"
-    }
-   },
-   "descuento": "-53%",
-   "tienda": "Shopbop",
-   "region": "us",
-   "boutique": false,
-   "link": "https://www.shopbop.com/reva-travel-ballet-tory-burch/vp/v=1/1541764850.htm",
-   "linkVerificado": true,
-   "img": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/toryb/toryb5122325cd7/toryb5122325cd7_1756241646408_2-0.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Tory Burch Reva travel ballet flats leopard Shopbop",
-   "tallas": [
-    "5"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "imgCut": "cut/sbp-tory-reva-travel-leopard.webp",
-   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/toryb/toryb5122325cd7/toryb5122325cd7_1756241646408_2-0.jpg"
   },
   {
    "id": "nor-samedelman-lea-loafer",
@@ -1543,7 +1366,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Sam Edelman Perla knee high boot Nordstrom",
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/nor-samedelman-perla-boot.webp",
    "imgCutDe": "https://n.nordstrommedia.com/it/a9718d79-fdd0-43c5-b93d-bb9765ac74e1.jpeg"
@@ -1576,7 +1399,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Sam Edelman Michaela Mary Jane flat Nordstrom",
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/nor-samedelman-michaela-maryjane.webp",
    "imgCutDe": "https://n.nordstrommedia.com/it/9494f11f-72bf-44ff-9337-48779a4f4c6f.jpeg"
@@ -1589,17 +1412,17 @@
    "categoria": "calzado",
    "color": "marfil",
    "precioAntes": "$160",
-   "precio": "$80",
-   "precioEUR": 69,
+   "precio": "$64",
+   "precioEUR": 55,
    "precios": {
     "us": {
-     "precio": "$80",
+     "precio": "$64",
      "antes": "$160",
-     "eur": 69,
+     "eur": 55,
      "link": "https://www.shopbop.com/shira-woven-flat-sam-edelman/vp/v=1/1552080567.htm"
     }
    },
-   "descuento": "-50%",
+   "descuento": "-60%",
    "tienda": "Shopbop",
    "region": "us",
    "boutique": false,
@@ -1612,10 +1435,9 @@
    "tallas": [
     "5.5",
     "9.5",
-    "10",
     "11"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sbp-samedelman-shira-woven.webp",
    "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/samed/samed4276813149/samed4276813149_1782768865795_2-0.jpg"
@@ -1682,17 +1504,16 @@
    "estampado": false,
    "q": "Vince Teo suede loafer Shop Simon",
    "tallas": [
-    "US 6",
-    "US 6.5",
+    "US 11",
     "US 7",
-    "US 7.5",
-    "US 8.5",
     "US 9",
     "US 9.5",
+    "US 6.5",
     "US 10",
-    "US 11"
+    "US 7.5",
+    "US 6"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sim-vince-teo-loafer.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0a6e2eb7d9f74ab3a44c510cbb576d60.jpg?v=1795028864"
@@ -1728,7 +1549,7 @@
    "tallas": [
     "US 5.5"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sim-vince-nora-loafer.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6a6291423cce47e3b494b07bdbd38dc3.jpg?v=1791221967"
@@ -1809,7 +1630,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-garden-of-life-blouse.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73520.005_2/farm-rio.jpg"
@@ -1834,7 +1655,7 @@
     "us": {
      "precio": "$130",
      "antes": "$260",
-     "eur": 111,
+     "eur": 112,
      "link": "https://www.farmrio.com/products/emily-floral-tapestry-off-white-midi-dress"
     }
    },
@@ -1857,7 +1678,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -1878,9 +1699,9 @@
      "link": "https://farmrio.eu/products/emily-floral-tapestry-off-white-maxi-dress"
     },
     "us": {
-     "precio": "$208",
+     "precio": "$149",
      "antes": "$298",
-     "eur": 178,
+     "eur": 128,
      "link": "https://www.farmrio.com/products/emily-floral-tapestry-off-white-maxi-dress"
     }
    },
@@ -1902,7 +1723,7 @@
     "M",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-emily-drawstring-midi.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73542.001_2/farm-rio.jpg"
@@ -1983,7 +1804,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-coast-scarf-blouse.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73532.001_2/farm-rio.jpg"
@@ -1996,17 +1817,17 @@
    "categoria": "vestido",
    "color": "crudo",
    "precioAntes": "$280",
-   "precio": "$84",
-   "precioEUR": 72,
+   "precio": "$140",
+   "precioEUR": 120,
    "precios": {
     "us": {
-     "precio": "$84",
+     "precio": "$140",
      "antes": "$280",
-     "eur": 72,
+     "eur": 120,
      "link": "https://farmrio.com/products/ainika-rustic-flowers-winter-white-short-sleeve-ma"
     }
    },
-   "descuento": "-70%",
+   "descuento": "-50%",
    "tienda": "FARM Rio",
    "region": "us",
    "boutique": false,
@@ -2021,9 +1842,9 @@
     "XXS",
     "XS",
     "S",
-    "M"
+    "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-ainika-rustic-maxi.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/J16711.001_2/farm-rio.jpg"
@@ -2036,17 +1857,17 @@
    "categoria": "vestido",
    "color": "burdeos",
    "precioAntes": "$298",
-   "precio": "$89",
-   "precioEUR": 76,
+   "precio": "$149",
+   "precioEUR": 128,
    "precios": {
     "us": {
-     "precio": "$89",
+     "precio": "$149",
      "antes": "$298",
-     "eur": 76,
+     "eur": 128,
      "link": "https://www.farmrio.com/products/delhi-floral-burgundy-velvet-maxi-dress"
     }
    },
-   "descuento": "-70%",
+   "descuento": "-50%",
    "tienda": "FARM Rio",
    "region": "us",
    "boutique": false,
@@ -2065,7 +1886,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-delhi-velvet-maxi.webp",
    "imgCutDe": "https://img.giglio.com/imager/prodZoom/J39120.014_2/farm-rio.jpg"
@@ -2103,7 +1924,7 @@
     "XXS",
     "XS"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-fresh-fish-skirt.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73534.001_2/farm-rio.jpg"
@@ -2209,9 +2030,9 @@
    "estampado": true,
    "q": "Loeffler Randall Nara gingham wool scarf Loeffler Randall",
    "tallas": [
-    "OS"
+    "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/lr-nara-gingham-scarf.webp",
    "imgCutDe": "https://loefflerrandall.com/cdn/shop/files/NARA-WO-BRLGG_1.jpg?v=1762192038"
@@ -2245,9 +2066,9 @@
    "estampado": true,
    "q": "Loeffler Randall Kenzie leopard jersey mini bag Loeffler Randall",
    "tallas": [
-    "OS"
+    "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/lr-kenzie-leopard-bag.webp",
    "imgCutDe": "https://loefflerrandall.com/cdn/shop/files/KENZIE-JE-LEPRD_1.jpg?v=1761921331"
@@ -2281,9 +2102,9 @@
    "estampado": true,
    "q": "Loeffler Randall Astrid leopard jersey scrunchie Loeffler Randall",
    "tallas": [
-    "OS"
+    "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/lr-astrid-leopard-scrunchie.webp",
    "imgCutDe": "https://loefflerrandall.com/cdn/shop/files/ASTRID-JE-LEPRD_1.jpg?v=1758562959"
@@ -2317,9 +2138,9 @@
    "estampado": false,
    "q": "Loeffler Randall Valerie moiré bow clutch Loeffler Randall",
    "tallas": [
-    "OS"
+    "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/lr-valerie-bow-clutch.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/VALERIE-MO-PPINK_1.jpg?v=1770651385"
@@ -2332,17 +2153,17 @@
    "categoria": "calzado",
    "color": "camel",
    "precioAntes": "$495",
-   "precio": "$247.50",
-   "precioEUR": 213,
+   "precio": "$198",
+   "precioEUR": 170,
    "precios": {
     "us": {
-     "precio": "$247.50",
+     "precio": "$198",
      "antes": "$495",
-     "eur": 213,
+     "eur": 170,
      "link": "https://www.shopbop.com/danna-suede-loafer-simkhai/vp/v=1/1581405198.htm"
     }
    },
-   "descuento": "-50%",
+   "descuento": "-60%",
    "tienda": "Shopbop",
    "region": "us",
    "boutique": false,
@@ -2353,14 +2174,14 @@
    "estampado": false,
    "q": "Simkhai Danna suede loafers Shopbop",
    "tallas": [
-    "EU 35",
-    "EU 37",
-    "EU 38",
-    "EU 39",
-    "EU 40",
-    "EU 41"
+    "35",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sbp-simkhai-danna-loafers.webp",
    "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/jondb/jondb320822268a/jondb320822268a_1780423448280_2-0.jpg"
@@ -2396,7 +2217,7 @@
    "tallas": [
     "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sbp-alc-rita-straw-bag.webp",
    "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/alccc/alccc4317279443/alccc4317279443_1782425197882_2-0.jpg"
@@ -2409,17 +2230,17 @@
    "categoria": "bolso",
    "color": "leopardo",
    "precioAntes": "$228",
-   "precio": "$152.76",
-   "precioEUR": 131,
+   "precio": "$136.80",
+   "precioEUR": 118,
    "precios": {
     "us": {
-     "precio": "$152.76",
+     "precio": "$136.80",
      "antes": "$228",
-     "eur": 131,
+     "eur": 118,
      "link": "https://www.shopbop.com/mini-bag-marc-jacobs/vp/v=1/1593412625.htm"
     }
    },
-   "descuento": "-33%",
+   "descuento": "-40%",
    "tienda": "Shopbop",
    "region": "us",
    "boutique": false,
@@ -2432,46 +2253,10 @@
    "tallas": [
     "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/sbp-marcjacobs-leopard-mini.webp",
    "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/mjadb/mjadb3437815318/mjadb3437815318_1789075687758_2-0.jpg"
-  },
-  {
-   "id": "sbp-isabelmarant-yenky-tote",
-   "marca": "Isabel Marant",
-   "nombre": "Bolso tote pequeño Yenky de lona",
-   "nombreEn": "Small Yenky canvas tote",
-   "categoria": "bolso",
-   "color": "caqui",
-   "precioAntes": "$280",
-   "precio": "$196",
-   "precioEUR": 169,
-   "precios": {
-    "us": {
-     "precio": "$196",
-     "antes": "$280",
-     "eur": 169,
-     "link": "https://www.shopbop.com/small-yenky-isabel-marant/vp/v=1/1542918680.htm"
-    }
-   },
-   "descuento": "-30%",
-   "tienda": "Shopbop",
-   "region": "us",
-   "boutique": false,
-   "link": "https://www.shopbop.com/small-yenky-isabel-marant/vp/v=1/1542918680.htm",
-   "linkVerificado": true,
-   "img": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/ismdb/ismdb3260210719/ismdb3260210719_1783702974229_2-0.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Isabel Marant Small Yenky canvas tote Shopbop",
-   "tallas": [
-    "Única"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "imgCutMal": true,
-   "imgCutDe": "https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/ismdb/ismdb3260210719/ismdb3260210719_1783702974229_2-0.jpg"
   },
   {
    "id": "ss-isabel-blue-jaylis-jeans",
@@ -2511,7 +2296,7 @@
     "FR 34"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -2559,41 +2344,7 @@
     "FR 36"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-14",
-   "alta": "2026-12-07"
-  },
-  {
-   "id": "ss-isabel-blue-vesna-denim-miniskirt",
-   "marca": "Isabel Marant",
-   "nombre": "Minifalda vaquera Vesna (Étoile)",
-   "nombreEn": "Étoile Vesna denim miniskirt",
-   "categoria": "falda",
-   "color": "azul claro",
-   "precioAntes": "$395",
-   "precio": "$59",
-   "precioEUR": 51,
-   "precios": {
-    "us": {
-     "precio": "$59",
-     "antes": "$395",
-     "eur": 51,
-     "link": "https://www.ssense.com/en-us/women/product/isabel-marant-etoile/blue-vesna-denim-miniskirt/13553641"
-    }
-   },
-   "descuento": "-85%",
-   "tienda": "Ssense",
-   "region": "us",
-   "boutique": false,
-   "link": "https://www.ssense.com/en-us/women/product/isabel-marant-etoile/blue-vesna-denim-miniskirt/13553641",
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/232599F090004_1/isabel-marant-etoile-blue-vesna-denim-miniskirt.jpg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "Isabel Marant Étoile Vesna denim miniskirt Ssense",
-   "tallas": [
-    "FR 36"
-   ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -2633,7 +2384,7 @@
    "tallas": [
     "FR 40"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -2969,14 +2720,14 @@
    "nombreEn": "Love Berry leather belt",
    "categoria": "accesorio",
    "color": "beige",
-   "precioAntes": "$207",
-   "precio": "$122",
-   "precioEUR": 105,
+   "precioAntes": "$216.07",
+   "precio": "$127.10",
+   "precioEUR": 109,
    "precios": {
     "us": {
-     "precio": "$122",
-     "antes": "$207",
-     "eur": 105,
+     "precio": "$127.10",
+     "antes": "$216.07",
+     "eur": 109,
      "link": "https://italist.com/products/pinko-berry-belt-beige-6141298827"
     }
    },
@@ -2992,11 +2743,10 @@
    "q": "Pinko Love Berry leather belt Italist",
    "tallas": [
     "XS",
-    "S",
-    "M",
-    "L"
+    "L",
+    "M"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/ita-pinko-loveberry-belt-beige.webp",
    "imgCutDe": "https://italist.com/cdn/shop/files/img_0_a84b3977-a536-4c65-baa4-b5371eff256b.jpg?v=1781271774"
@@ -3008,18 +2758,18 @@
    "nombreEn": "Printed silk-blend scarf",
    "categoria": "accesorio",
    "color": "multicolor",
-   "precioAntes": "$240",
-   "precio": "$150",
-   "precioEUR": 129,
+   "precioAntes": "$238.88",
+   "precio": "$149.30",
+   "precioEUR": 128,
    "precios": {
     "us": {
-     "precio": "$150",
-     "antes": "$240",
-     "eur": 129,
+     "precio": "$149.30",
+     "antes": "$238.88",
+     "eur": 128,
      "link": "https://italist.com/products/pinko-scarf-multicolor-6729305227"
     }
    },
-   "descuento": "-38%",
+   "descuento": "-37%",
    "tienda": "Italist",
    "region": "us",
    "boutique": true,
@@ -3032,7 +2782,7 @@
    "tallas": [
     "Única"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-15",
    "alta": "2026-12-07",
    "imgCut": "cut/ita-pinko-silk-scarf.webp",
    "imgCutDe": "https://italist.com/cdn/shop/files/1264793.jpg?v=1787083975"
@@ -3078,14 +2828,14 @@
    "nombreEn": "Sling Heel",
    "categoria": "calzado",
    "color": "negro",
-   "precioAntes": "$463",
-   "precio": "$213",
-   "precioEUR": 183,
+   "precioAntes": "$460.53",
+   "precio": "$211.84",
+   "precioEUR": 182,
    "precios": {
     "us": {
-     "precio": "$213",
-     "antes": "$463",
-     "eur": 183,
+     "precio": "$211.84",
+     "antes": "$460.53",
+     "eur": 182,
      "link": "https://italist.com/products/pinko-sling-heel-black-6306515083"
     }
    },
@@ -3100,13 +2850,9 @@
    "estampado": false,
    "q": "Pinko Sling Heel Italist",
    "tallas": [
-    "36",
-    "37",
-    "38",
-    "39",
-    "40"
+    "36"
    ],
-   "visto": "2026-12-06",
+   "visto": "2026-12-15",
    "alta": "2026-12-06",
    "imgCut": "cut/b-pinko-sling-heel-black.webp",
    "imgCutDe": "https://italist.com/cdn/shop/files/img_0_82e405db-aab4-4905-aea6-c31c2c290596.jpg?v=1781272031"
@@ -3767,13 +3513,13 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "$380",
-   "precio": "$95",
-   "precioEUR": 82,
+   "precio": "$114",
+   "precioEUR": 98,
    "precios": {
     "us": {
-     "precio": "$95",
+     "precio": "$114",
      "antes": "$380",
-     "eur": 82,
+     "eur": 98,
      "link": "https://www.ssense.com/en-us/women/product/frame/black-cropped-cashmere-mockneck-sweater/16901781"
     },
     "int": {
@@ -3783,7 +3529,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/frame/black-cropped-cashmere-mockneck-sweater/16901781"
     }
    },
-   "descuento": "-75%",
+   "descuento": "-70%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -3796,7 +3542,7 @@
    "tallas": [
     "XXS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -3807,13 +3553,13 @@
    "categoria": "falda",
    "color": "rosa",
    "precioAntes": "$370",
-   "precio": "$107",
-   "precioEUR": 92,
+   "precio": "$89",
+   "precioEUR": 77,
    "precios": {
     "us": {
-     "precio": "$107",
+     "precio": "$89",
      "antes": "$370",
-     "eur": 92,
+     "eur": 77,
      "link": "https://www.ssense.com/en-us/women/product/frame/pink-button-miniskirt/13266461"
     },
     "int": {
@@ -3823,7 +3569,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/frame/pink-button-miniskirt/13266461"
     }
    },
-   "descuento": "-71%",
+   "descuento": "-76%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -3839,7 +3585,7 @@
     "US 14",
     "US 16"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -3879,7 +3625,7 @@
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -3890,13 +3636,13 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "$360",
-   "precio": "$94",
-   "precioEUR": 81,
+   "precio": "$79",
+   "precioEUR": 68,
    "precios": {
     "us": {
-     "precio": "$94",
+     "precio": "$79",
      "antes": "$360",
-     "eur": 81,
+     "eur": 68,
      "link": "https://www.ssense.com/en-us/women/product/dion-lee/black-slim-t-shirt/15158301"
     },
     "int": {
@@ -3906,7 +3652,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/dion-lee/black-slim-t-shirt/15158301"
     }
    },
-   "descuento": "-74%",
+   "descuento": "-78%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -3919,7 +3665,7 @@
    "tallas": [
     "XXS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -3930,13 +3676,13 @@
    "categoria": "top",
    "color": "verde salvia",
    "precioAntes": "$610",
-   "precio": "$159",
-   "precioEUR": 137,
+   "precio": "$128",
+   "precioEUR": 110,
    "precios": {
     "us": {
-     "precio": "$159",
+     "precio": "$128",
      "antes": "$610",
-     "eur": 137,
+     "eur": 110,
      "link": "https://www.ssense.com/en-us/women/product/dion-lee/green-snake-diamond-sweater/13669521"
     },
     "int": {
@@ -3946,7 +3692,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/dion-lee/green-snake-diamond-sweater/13669521"
     }
    },
-   "descuento": "-74%",
+   "descuento": "-79%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -3959,7 +3705,7 @@
    "tallas": [
     "S"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -3970,13 +3716,13 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "$390",
-   "precio": "$98",
-   "precioEUR": 84,
+   "precio": "$82",
+   "precioEUR": 71,
    "precios": {
     "us": {
-     "precio": "$98",
+     "precio": "$82",
      "antes": "$390",
-     "eur": 84,
+     "eur": 71,
      "link": "https://www.ssense.com/en-us/women/product/paris-georgia/pink-nina-tank-top/15005201"
     },
     "int": {
@@ -3986,7 +3732,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/pink-nina-tank-top/15005201"
     }
    },
-   "descuento": "-75%",
+   "descuento": "-79%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -4002,7 +3748,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -4013,13 +3759,13 @@
    "categoria": "falda",
    "color": "marrón",
    "precioAntes": "$290",
-   "precio": "$75",
-   "precioEUR": 64,
+   "precio": "$73",
+   "precioEUR": 63,
    "precios": {
     "us": {
-     "precio": "$75",
+     "precio": "$73",
      "antes": "$290",
-     "eur": 64,
+     "eur": 63,
      "link": "https://www.ssense.com/en-us/women/product/paris-georgia/brown-elemental-ida-midi-skirt/18310661"
     },
     "int": {
@@ -4029,7 +3775,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-elemental-ida-midi-skirt/18310661"
     }
    },
-   "descuento": "-74%",
+   "descuento": "-75%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -4043,7 +3789,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -4054,13 +3800,13 @@
    "categoria": "vestido",
    "color": "verde",
    "precioAntes": "$390",
-   "precio": "$121",
-   "precioEUR": 104,
+   "precio": "$101",
+   "precioEUR": 87,
    "precios": {
     "us": {
-     "precio": "$121",
+     "precio": "$101",
      "antes": "$390",
-     "eur": 104,
+     "eur": 87,
      "link": "https://www.ssense.com/en-us/women/product/paris-georgia/green-audrey-minidress/13898081"
     },
     "int": {
@@ -4070,7 +3816,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/green-audrey-minidress/13898081"
     }
    },
-   "descuento": "-69%",
+   "descuento": "-74%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -4083,7 +3829,7 @@
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -4093,16 +3839,10 @@
    "nombreEn": "Brown Elemental Manahou midi dress",
    "categoria": "vestido",
    "color": "marrón",
-   "precioAntes": "$340",
-   "precio": "$146",
-   "precioEUR": 126,
+   "precioAntes": "$615",
+   "precio": "$228",
+   "precioEUR": 196,
    "precios": {
-    "us": {
-     "precio": "$146",
-     "antes": "$340",
-     "eur": 126,
-     "link": "https://www.ssense.com/en-us/women/product/paris-georgia/brown-elemental-manahou-midi-dress/18312711"
-    },
     "int": {
      "precio": "$228",
      "antes": "$615",
@@ -4110,11 +3850,11 @@
      "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-elemental-manahou-midi-dress/18312711"
     }
    },
-   "descuento": "-57%",
+   "descuento": "-63%",
    "tienda": "Ssense",
-   "region": "g",
+   "region": "int",
    "boutique": false,
-   "link": "https://www.ssense.com/en-us/women/product/paris-georgia/brown-elemental-manahou-midi-dress/18312711",
+   "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-elemental-manahou-midi-dress/18312711",
    "linkVerificado": true,
    "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/252438F054020_1/paris-georgia-brown-elemental-manahou-midi-dress.jpg",
    "foto": "modelo",
@@ -4135,13 +3875,13 @@
    "categoria": "vestido",
    "color": "negro",
    "precioAntes": "$550",
-   "precio": "$154",
-   "precioEUR": 132,
+   "precio": "$127",
+   "precioEUR": 109,
    "precios": {
     "us": {
-     "precio": "$154",
+     "precio": "$127",
      "antes": "$550",
-     "eur": 132,
+     "eur": 109,
      "link": "https://www.ssense.com/en-us/women/product/paris-georgia/black-drape-maxi-dress/15005261"
     },
     "int": {
@@ -4151,7 +3891,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/black-drape-maxi-dress/15005261"
     }
    },
-   "descuento": "-72%",
+   "descuento": "-77%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -4164,7 +3904,7 @@
    "tallas": [
     "S"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -4204,7 +3944,7 @@
    "tallas": [
     "UK 4"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -4214,13 +3954,13 @@
    "nombreEn": "Moschino Couture Neck Scarf",
    "categoria": "accesorio",
    "color": "negro",
-   "precioAntes": "$285.00",
-   "precio": "$114.00",
+   "precioAntes": "$285",
+   "precio": "$114",
    "precioEUR": 98,
    "precios": {
     "us": {
-     "precio": "$114.00",
-     "antes": "$285.00",
+     "precio": "$114",
+     "antes": "$285",
      "eur": 98,
      "link": "https://www.giglio.com/en-us/accessories-woman_neck-scarf-moschino-couture-93508265-373.html?cSel=002"
     }
@@ -4235,43 +3975,10 @@
    "foto": "producto",
    "estampado": false,
    "q": "Moschino Moschino Couture Neck Scarf Giglio",
-   "visto": "2026-12-06",
+   "visto": "2026-12-15",
    "alta": "2026-12-06",
    "imgCutMal": true,
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/416111.002_1/moschino-couture.jpg"
-  },
-  {
-   "id": "b-sp-pearl-bow-earrings",
-   "marca": "Self-Portrait",
-   "nombre": "Pendientes de lazo con perlas y cristales",
-   "nombreEn": "Pearl and Crystal Bow Earrings",
-   "categoria": "accesorio",
-   "color": "plateado",
-   "precioAntes": "$461",
-   "precio": "$203",
-   "precioEUR": 175,
-   "precios": {
-    "us": {
-     "precio": "$203",
-     "antes": "$461",
-     "eur": 175,
-     "link": "https://italist.com/products/self-portrait-earrings-silver-2360232075"
-    }
-   },
-   "descuento": "-56%",
-   "tienda": "Italist",
-   "region": "us",
-   "boutique": true,
-   "link": "https://italist.com/products/self-portrait-earrings-silver-2360232075",
-   "linkVerificado": true,
-   "img": "https://italist.com/cdn/shop/files/10634981.jpg?v=1781174855",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Self-Portrait Pearl and Crystal Bow Earrings Italist",
-   "visto": "2026-12-06",
-   "alta": "2026-12-06",
-   "imgCut": "cut/b-sp-pearl-bow-earrings.webp",
-   "imgCutDe": "https://italist.com/cdn/shop/files/10634981.jpg?v=1781174855"
   },
   {
    "id": "ss-blumar-khaki-printed-jeans",
@@ -4281,13 +3988,13 @@
    "categoria": "bottom",
    "color": "caqui",
    "precioAntes": "$760",
-   "precio": "$160",
-   "precioEUR": 138,
+   "precio": "$129",
+   "precioEUR": 111,
    "precios": {
     "us": {
-     "precio": "$160",
+     "precio": "$129",
      "antes": "$760",
-     "eur": 138,
+     "eur": 111,
      "link": "https://www.ssense.com/en-us/women/product/blumarine/khaki-printed-jeans/14879341"
     },
     "int": {
@@ -4297,7 +4004,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/blumarine/khaki-printed-jeans/14879341"
     }
    },
-   "descuento": "-79%",
+   "descuento": "-83%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -4313,7 +4020,7 @@
     "IT 42"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-07"
   },
   {
@@ -7965,7 +7672,7 @@
    "tallas": [
     "8"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$100",
    "precioAntes": "$425",
@@ -7999,7 +7706,7 @@
    "tallas": [
     "0"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$75",
    "precioAntes": "$395",
@@ -8018,7 +7725,7 @@
     "us": {
      "precio": "$417",
      "antes": "$695",
-     "eur": 357,
+     "eur": 359,
      "link": "https://shoponeonline.com/collections/sale/products/cara-cara-dena-dress-in-sierra-paisley-orange"
     }
    },
@@ -8034,11 +7741,11 @@
     "2",
     "6"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$417",
    "precioAntes": "$695",
-   "precioEUR": 357,
+   "precioEUR": 359,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-dena-dress-in-sierra-paisley-orange",
    "region": "us",
    "imgCut": "cut/us-b-cara-cara-dena-dress-in-sierra-paisley.webp",
@@ -8055,7 +7762,7 @@
     "us": {
      "precio": "$375",
      "antes": "$625",
-     "eur": 321,
+     "eur": 322,
      "link": "https://shoponeonline.com/collections/sale/products/cara-cara-cherry-dress-in-flora-meadow-light"
     }
    },
@@ -8070,11 +7777,11 @@
    "tallas": [
     "2"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$375",
    "precioAntes": "$625",
-   "precioEUR": 321,
+   "precioEUR": 322,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-cherry-dress-in-flora-meadow-light",
    "region": "us",
    "imgCut": "cut/us-b-cara-cara-cherry-dress-in-flora-meadow.webp",
@@ -8091,7 +7798,7 @@
     "us": {
      "precio": "$165",
      "antes": "$275",
-     "eur": 141,
+     "eur": 142,
      "link": "https://shoponeonline.com/collections/sale/products/cara-cara-hannah-top-in-talavera-tile-ivory"
     }
    },
@@ -8106,11 +7813,11 @@
    "tallas": [
     "M"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$165",
    "precioAntes": "$275",
-   "precioEUR": 141,
+   "precioEUR": 142,
    "link": "https://shoponeonline.com/collections/sale/products/cara-cara-hannah-top-in-talavera-tile-ivory",
    "region": "us",
    "imgCut": "cut/us-b-cara-cara-hannah-top-in-talavera-tile.webp",
@@ -8142,7 +7849,7 @@
    "tallas": [
     "6"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$297",
    "precioAntes": "$495",
@@ -8163,7 +7870,7 @@
     "us": {
      "precio": "$237",
      "antes": "$395",
-     "eur": 203,
+     "eur": 204,
      "link": "https://shoponeonline.com/collections/sale/products/apiece-apart-lore-smocked-mini-dress-in-navy-floral-stamp"
     }
    },
@@ -8178,11 +7885,11 @@
    "tallas": [
     "M"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$237",
    "precioAntes": "$395",
-   "precioEUR": 203,
+   "precioEUR": 204,
    "link": "https://shoponeonline.com/collections/sale/products/apiece-apart-lore-smocked-mini-dress-in-navy-floral-stamp",
    "region": "us",
    "imgCut": "cut/us-b-apiece-apa-lore-smocked-mini-dress-in-n.webp",
@@ -8214,7 +7921,7 @@
    "tallas": [
     "24"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "tipoTalla": "vaquero",
    "precio": "$50",
@@ -8252,7 +7959,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$177",
    "precioAntes": "$295",
@@ -8286,13 +7993,9 @@
    "estampado": true,
    "q": "Velvet Alexa Dress Saint Bernard",
    "tallas": [
-    "XS",
-    "S",
-    "M",
-    "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$39.90",
    "precioAntes": "$198",
@@ -8324,12 +8027,9 @@
    "estampado": false,
    "q": "Velvet Taylor Heavy Linen Pant Saint Bernard",
    "tallas": [
-    "XS",
-    "S",
-    "M",
     "L"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$63.90",
    "precioAntes": "$258",
@@ -8361,12 +8061,9 @@
    "estampado": false,
    "q": "Velvet Lola Pant Saint Bernard",
    "tallas": [
-    "XS",
-    "S",
-    "M",
-    "L"
+    "M"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$46.90",
    "precioAntes": "$189",
@@ -8385,7 +8082,7 @@
     "us": {
      "precio": "$87.90",
      "antes": "$350",
-     "eur": 75,
+     "eur": 76,
      "link": "https://www.saintbernard.com/products/sea-womens-jolie-skirt"
     }
    },
@@ -8398,87 +8095,14 @@
    "estampado": true,
    "q": "SEA Jolie Skirt Saint Bernard",
    "tallas": [
-    "XS",
-    "S",
-    "M",
     "L"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$87.90",
    "precioAntes": "$350",
-   "precioEUR": 75,
+   "precioEUR": 76,
    "link": "https://www.saintbernard.com/products/sea-womens-jolie-skirt",
-   "region": "us"
-  },
-  {
-   "id": "us-b-faithfull--valencia-midi-dress-lucy-bro",
-   "marca": "Faithfull The Brand",
-   "nombre": "Vestido midi de bordado inglés negro",
-   "nombreEn": "Valencia Midi Dress Lucy Broderie Black",
-   "categoria": "vestido",
-   "color": "negro",
-   "precios": {
-    "us": {
-     "precio": "$132",
-     "antes": "$330",
-     "eur": 113,
-     "link": "https://shopsplash.com/products/valencia-midi-dress-lucy-broderie-black"
-    }
-   },
-   "descuento": "-60%",
-   "tienda": "Shop Splash",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0505/3638/2648/files/2_7b810a34-85b2-4303-9f33-a6c21a6dc3f0.png?v=1785172393",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Faithfull The Brand Valencia Midi Dress Lucy Broderie Black Shop Splash",
-   "tallas": [
-    "XS"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$132",
-   "precioAntes": "$330",
-   "precioEUR": 113,
-   "link": "https://shopsplash.com/products/valencia-midi-dress-lucy-broderie-black",
-   "region": "us",
-   "imgCut": "cut/us-b-faithfull--valencia-midi-dress-lucy-bro.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0505/3638/2648/files/2_7b810a34-85b2-4303-9f33-a6c21a6dc3f0.png?v=1785172393"
-  },
-  {
-   "id": "us-b-ser-o-ya-keri-dress-butter",
-   "marca": "SER.O.YA",
-   "nombre": "Vestido halter de lino",
-   "nombreEn": "Keri Dress Butter",
-   "categoria": "vestido",
-   "color": "amarillo mantequilla",
-   "precios": {
-    "us": {
-     "precio": "$95",
-     "antes": "$318",
-     "eur": 81,
-     "link": "https://shopsplash.com/products/keri-dress-butter"
-    }
-   },
-   "descuento": "-70%",
-   "tienda": "Shop Splash",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://shopsplash.com/cdn/shop/files/KeriDressButter.jpg?v=1777358839",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "SER.O.YA Keri Dress Butter Shop Splash",
-   "tallas": [
-    "M"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$95",
-   "precioAntes": "$318",
-   "precioEUR": 81,
-   "link": "https://shopsplash.com/products/keri-dress-butter",
    "region": "us"
   },
   {
@@ -8507,251 +8131,13 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$115",
    "precioAntes": "$495",
    "precioEUR": 99,
    "link": "https://shopsplash.com/products/salerno-pant-blue-sage-geo",
    "region": "us"
-  },
-  {
-   "id": "us-b-alexis-kalisz-jacket-blue-sage-geo",
-   "marca": "Alexis",
-   "nombre": "Chaqueta con cuello estampado geométrico",
-   "nombreEn": "Kalisz Jacket Blue Sage Geo",
-   "categoria": "chaqueta",
-   "color": "azul y salvia estampado",
-   "precios": {
-    "us": {
-     "precio": "$115",
-     "antes": "$525",
-     "eur": 99,
-     "link": "https://shopsplash.com/products/kalisz-jacket-blue-sage-geo"
-    }
-   },
-   "descuento": "-78%",
-   "tienda": "Shop Splash",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://shopsplash.com/cdn/shop/files/1_38225f58-c426-4cd0-a50d-e8146d7ddc0b.jpg?v=1758806586",
-   "foto": "modelo",
-   "estampado": true,
-   "q": "Alexis Kalisz Jacket Blue Sage Geo Shop Splash",
-   "tallas": [
-    "XS"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$115",
-   "precioAntes": "$525",
-   "precioEUR": 99,
-   "link": "https://shopsplash.com/products/kalisz-jacket-blue-sage-geo",
-   "region": "us"
-  },
-  {
-   "id": "us-b-vince-cashmere-plaid-cardigan",
-   "marca": "Vince",
-   "nombre": "Cárdigan de cachemir de cuadros",
-   "nombreEn": "Cashmere Plaid Cardigan",
-   "categoria": "top",
-   "color": "negro combinado (cuadros)",
-   "precios": {
-    "us": {
-     "precio": "$349",
-     "antes": "$545",
-     "eur": 299,
-     "link": "https://www.tootsies.com/Cashmere-Plaid-Cardigan/V067679637-VINCE.html"
-    }
-   },
-   "descuento": "-36%",
-   "tienda": "Tootsies",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dw7ef05fff/images/products/V067679637-BLKCOMBO_v1.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Vince Cashmere Plaid Cardigan Tootsies",
-   "tallas": [
-    "XS",
-    "S",
-    "M",
-    "L"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$349",
-   "precioAntes": "$545",
-   "precioEUR": 299,
-   "link": "https://www.tootsies.com/Cashmere-Plaid-Cardigan/V067679637-VINCE.html",
-   "region": "us",
-   "imgCut": "cut/us-b-vince-cashmere-plaid-cardigan.webp",
-   "imgCutDe": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dw7ef05fff/images/products/V067679637-BLKCOMBO_v1.jpg"
-  },
-  {
-   "id": "us-b-cinq-a-sep-mae-bouquet-jelica-floral-ha",
-   "marca": "Cinq à Sept",
-   "nombre": "Vestido midi halter de flores",
-   "nombreEn": "Mae Bouquet Jelica Floral Halterneck Midi Dress",
-   "categoria": "vestido",
-   "color": "granate flores",
-   "precios": {
-    "us": {
-     "precio": "$299",
-     "antes": "$495",
-     "eur": 256,
-     "link": "https://www.tootsies.com/Mae-Bouquet-Jelica-Floral-Halterneck-Midi-Dress/ZD317610466Z-CINQ-A_SEPT.html"
-    }
-   },
-   "descuento": "-40%",
-   "tienda": "Tootsies",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dw35b17595/images/products/ZD317610466Z-WINEBRRY_v1.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Cinq à Sept Mae Bouquet Jelica Floral Halterneck Midi Dress Tootsies",
-   "tallas": [
-    "0",
-    "2",
-    "4",
-    "6",
-    "8",
-    "10",
-    "12",
-    "14",
-    "16",
-    "18"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$299",
-   "precioAntes": "$495",
-   "precioEUR": 256,
-   "link": "https://www.tootsies.com/Mae-Bouquet-Jelica-Floral-Halterneck-Midi-Dress/ZD317610466Z-CINQ-A_SEPT.html",
-   "region": "us",
-   "imgCut": "cut/us-b-cinq-a-sep-mae-bouquet-jelica-floral-ha.webp",
-   "imgCutDe": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dw35b17595/images/products/ZD317610466Z-WINEBRRY_v1.jpg"
-  },
-  {
-   "id": "us-b-dl1961-lisette-silk-shirt",
-   "marca": "DL1961",
-   "nombre": "Camisa de seda negra",
-   "nombreEn": "Lisette Silk Shirt",
-   "categoria": "top",
-   "color": "negro",
-   "precios": {
-    "us": {
-     "precio": "$149",
-     "antes": "$300",
-     "eur": 128,
-     "link": "https://www.tootsies.com/8476-DL1961.html"
-    }
-   },
-   "descuento": "-50%",
-   "tienda": "Tootsies",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/v1796687895892/images/products/8476-BLACK_v1.JPG?sw=760&sh=936&sm=fit",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "DL1961 Lisette Silk Shirt Tootsies",
-   "tallas": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$149",
-   "precioAntes": "$300",
-   "precioEUR": 128,
-   "link": "https://www.tootsies.com/8476-DL1961.html",
-   "region": "us"
-  },
-  {
-   "id": "us-b-dl1961-esme-structured-denim-dress",
-   "marca": "DL1961",
-   "nombre": "Vestido vaquero entallado sin mangas",
-   "nombreEn": "Esme Structured Denim Dress",
-   "categoria": "vestido",
-   "color": "índigo oscuro",
-   "precios": {
-    "us": {
-     "precio": "$99",
-     "antes": "$260",
-     "eur": 85,
-     "link": "https://www.tootsies.com/8472-DL1961.html"
-    }
-   },
-   "descuento": "-62%",
-   "tienda": "Tootsies",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/v1796687895892/images/products/8472-AGEDDARK_v1.jpg?sw=760&sh=936&sm=fit",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "DL1961 Esme Structured Denim Dress Tootsies",
-   "tallas": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$99",
-   "precioAntes": "$260",
-   "precioEUR": 85,
-   "link": "https://www.tootsies.com/8472-DL1961.html",
-   "region": "us"
-  },
-  {
-   "id": "us-b-ronny-kobo-drake-knit-midi-skirt",
-   "marca": "Ronny Kobo",
-   "nombre": "Falda midi de punto",
-   "nombreEn": "Drake Knit Midi Skirt",
-   "categoria": "falda",
-   "color": "teja combinado",
-   "precios": {
-    "us": {
-     "precio": "$99",
-     "antes": "$350",
-     "eur": 85,
-     "link": "https://www.tootsies.com/Drake-Knit-Midi-Skirt/4719279KNT-RONNY-KOBO.html"
-    }
-   },
-   "descuento": "-72%",
-   "tienda": "Tootsies",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dwc4eb4a82/images/products/4719279KNT-RUSTCOMB_v1.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Ronny Kobo Drake Knit Midi Skirt Tootsies",
-   "tallas": [
-    "XXS",
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$99",
-   "precioAntes": "$350",
-   "precioEUR": 85,
-   "link": "https://www.tootsies.com/Drake-Knit-Midi-Skirt/4719279KNT-RONNY-KOBO.html",
-   "region": "us",
-   "imgCut": "cut/us-b-ronny-kobo-drake-knit-midi-skirt.webp",
-   "imgCutDe": "https://www.tootsies.com/dw/image/v2/BJZB_PRD/on/demandware.static/-/Sites-master-catalog/default/dwc4eb4a82/images/products/4719279KNT-RUSTCOMB_v1.jpg"
   },
   {
    "id": "us-sim-vince-shaker-wool-cashmere-blend-v",
@@ -8764,7 +8150,7 @@
     "us": {
      "precio": "$249.98",
      "antes": "$465",
-     "eur": 214,
+     "eur": 215,
      "link": "https://shop.simon.com/products/vince-shaker-wool-cashmere-blend-v-neck-sweater"
     }
    },
@@ -8777,17 +8163,16 @@
    "estampado": false,
    "q": "Vince Shaker Wool & Cashmere-Blend V-Neck Sweater Shop Simon",
    "tallas": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "Medium",
+    "XLarge",
+    "Large",
+    "XXLarge"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$249.98",
    "precioAntes": "$465",
-   "precioEUR": 214,
+   "precioEUR": 215,
    "link": "https://shop.simon.com/products/vince-shaker-wool-cashmere-blend-v-neck-sweater",
    "region": "us"
   },
@@ -8800,13 +8185,13 @@
    "color": "camel",
    "precios": {
     "us": {
-     "precio": "$179.98",
+     "precio": "$161.99",
      "antes": "$398",
-     "eur": 154,
+     "eur": 139,
      "link": "https://shop.simon.com/products/vince-100-cashmere-crewneck-sweater"
     }
    },
-   "descuento": "-55%",
+   "descuento": "-59%",
    "tienda": "Shop Simon",
    "boutique": true,
    "linkVerificado": true,
@@ -8815,15 +8200,15 @@
    "estampado": false,
    "q": "Vince 100% Cashmere Crewneck Sweater Shop Simon",
    "tallas": [
-    "M",
-    "L",
-    "XXL"
+    "Large",
+    "XXLarge",
+    "Medium"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
-   "precio": "$179.98",
+   "precio": "$161.99",
    "precioAntes": "$398",
-   "precioEUR": 154,
+   "precioEUR": 139,
    "link": "https://shop.simon.com/products/vince-100-cashmere-crewneck-sweater",
    "region": "us"
   },
@@ -8851,9 +8236,9 @@
    "estampado": false,
    "q": "Vince Cozy High V-Neck Sweater Shop Simon",
    "tallas": [
-    "XXS"
+    "XXSmall"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$98.98",
    "precioAntes": "$248",
@@ -8885,49 +8270,15 @@
    "estampado": false,
    "q": "Theory Wool-Blend Testra Pant Shop Simon",
    "tallas": [
-    "US 0",
-    "US 16"
+    "US 0 (XS)",
+    "US 16 (XL)"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$69.98",
    "precioAntes": "$345",
    "precioEUR": 60,
    "link": "https://shop.simon.com/products/theory-wool-blend-testra-pant-1",
-   "region": "us"
-  },
-  {
-   "id": "us-sim-equipment-leema-silk-shirt-with-pocket",
-   "marca": "Equipment",
-   "nombre": "Camisa de seda de leopardo con bolsillo",
-   "nombreEn": "Leema Silk Shirt With Pocket In Creme Brulee Yellow Multi Leopard",
-   "categoria": "top",
-   "color": "leopardo amarillo",
-   "precios": {
-    "us": {
-     "precio": "$102",
-     "antes": "$275",
-     "eur": 87,
-     "link": "https://shop.simon.com/products/leema-silk-shirt-with-pocket-in-creme-brulee-yellow-multi-leopard"
-    }
-   },
-   "descuento": "-63%",
-   "tienda": "Shop Simon",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://shop.simon.com/cdn/shop/files/57499b4d0de441d8b0f194637019a932_1800x1800.jpg",
-   "foto": "modelo",
-   "estampado": true,
-   "q": "Equipment Leema Silk Shirt With Pocket In Creme Brulee Yellow Multi Leopard Shop Simon",
-   "tallas": [
-    "0X"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$102",
-   "precioAntes": "$275",
-   "precioEUR": 87,
-   "link": "https://shop.simon.com/products/leema-silk-shirt-with-pocket-in-creme-brulee-yellow-multi-leopard",
    "region": "us"
   },
   {
@@ -8941,7 +8292,7 @@
     "us": {
      "precio": "$180",
      "antes": "$308",
-     "eur": 154,
+     "eur": 155,
      "link": "https://shop.simon.com/products/brigatta-long-sleeve-floral-blouse-in-amber-gold"
     }
    },
@@ -8954,13 +8305,13 @@
    "estampado": true,
    "q": "Joie Brigatta Long Sleeve Floral Blouse In Amber Gold Shop Simon",
    "tallas": [
-    "M"
+    "Medium"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$180",
    "precioAntes": "$308",
-   "precioEUR": 154,
+   "precioEUR": 155,
    "link": "https://shop.simon.com/products/brigatta-long-sleeve-floral-blouse-in-amber-gold",
    "region": "us"
   },
@@ -8988,10 +8339,9 @@
    "estampado": false,
    "q": "SIMKHAI Bella Floral Midi Dress Shop Simon",
    "tallas": [
-    "US 0",
-    "US 2"
+    "US 2 (XS)"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$296.98",
    "precioAntes": "$845",
@@ -9010,7 +8360,7 @@
     "us": {
      "precio": "$87.98",
      "antes": "$495",
-     "eur": 75,
+     "eur": 76,
      "link": "https://shop.simon.com/products/maje-maxi-dress-4"
     }
    },
@@ -9023,15 +8373,15 @@
    "estampado": true,
    "q": "Maje Maje Maxi Dress (Imprime Abstrait Bleu) Shop Simon",
    "tallas": [
-    "S",
-    "M",
-    "L"
+    "Medium",
+    "Small",
+    "Large"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$87.98",
    "precioAntes": "$495",
-   "precioEUR": 75,
+   "precioEUR": 76,
    "link": "https://shop.simon.com/products/maje-maxi-dress-4",
    "region": "us"
   },
@@ -9059,9 +8409,10 @@
    "estampado": false,
    "q": "ba&sh Tresor Dress Shop Simon",
    "tallas": [
-    "US 0"
+    "US 0 (XS)",
+    "Large"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$128.99",
    "precioAntes": "$595",
@@ -9080,7 +8431,7 @@
     "us": {
      "precio": "$255.50",
      "antes": "$365",
-     "eur": 219,
+     "eur": 220,
      "link": "https://shop.simon.com/products/pointelle-knit-maxi-skirt-4"
     }
    },
@@ -9093,17 +8444,17 @@
    "estampado": false,
    "q": "Sandro Pointelle knit maxi skirt Shop Simon",
    "tallas": [
-    "US 2",
-    "US 4",
-    "US 6",
-    "US 8",
-    "US 10"
+    "US 4 (S)",
+    "US 2 (XS)",
+    "US 6 (S)",
+    "US 8 (M)",
+    "US 10 (M)"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$255.50",
    "precioAntes": "$365",
-   "precioEUR": 219,
+   "precioEUR": 220,
    "link": "https://shop.simon.com/products/pointelle-knit-maxi-skirt-4",
    "region": "us"
   },
@@ -9116,13 +8467,13 @@
    "color": "gris",
    "precios": {
     "us": {
-     "precio": "$77.99",
+     "precio": "$89.99",
      "antes": "$328",
-     "eur": 67,
+     "eur": 77,
      "link": "https://shop.simon.com/products/vince-satin-slip-skirt-4"
     }
    },
-   "descuento": "-76%",
+   "descuento": "-73%",
    "tienda": "Shop Simon",
    "boutique": true,
    "linkVerificado": true,
@@ -9131,16 +8482,16 @@
    "estampado": false,
    "q": "Vince Satin Slip Skirt Shop Simon",
    "tallas": [
-    "US 2",
-    "US 6",
-    "US 8",
-    "US 12"
+    "US 8 (M)",
+    "US 6 (S)",
+    "US 12 (L)",
+    "US 2 (XS)"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
-   "precio": "$77.99",
+   "precio": "$89.99",
    "precioAntes": "$328",
-   "precioEUR": 67,
+   "precioEUR": 77,
    "link": "https://shop.simon.com/products/vince-satin-slip-skirt-4",
    "region": "us"
   },
@@ -9155,7 +8506,7 @@
     "us": {
      "precio": "$195",
      "antes": "$793",
-     "eur": 167,
+     "eur": 168,
      "link": "https://shop.simon.com/products/veronica-beard-womens-tunis-dress-cinnamon-multi"
     }
    },
@@ -9168,13 +8519,13 @@
    "estampado": true,
    "q": "Veronica Beard Women's Tunis Dress, Cinnamon Multi Shop Simon",
    "tallas": [
-    "US 6"
+    "US 6 (S)"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$195",
    "precioAntes": "$793",
-   "precioEUR": 167,
+   "precioEUR": 168,
    "link": "https://shop.simon.com/products/veronica-beard-womens-tunis-dress-cinnamon-multi",
    "region": "us",
    "imgCut": "cut/us-sim-veronica-b-women-s-tunis-dress-cinnamon.webp",
@@ -9204,9 +8555,9 @@
    "estampado": false,
    "q": "Sandro Tweed Wool-Blend Jacket Shop Simon",
    "tallas": [
-    "EU 40"
+    "EU 40 (M)"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$167.99",
    "precioAntes": "$580",
@@ -9245,7 +8596,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$140",
    "precioAntes": "$280",
@@ -9264,7 +8615,7 @@
     "us": {
      "precio": "$180",
      "antes": "$360",
-     "eur": 154,
+     "eur": 155,
      "link": "https://farmrio.com/products/marvelous-garden-cream-short-sleeve-midi-dress"
     }
    },
@@ -9278,17 +8629,14 @@
    "q": "FARM Rio Cream Marvelous Garden Short Sleeve Midi Dress FARM Rio",
    "tallas": [
     "XXS",
-    "XS",
-    "S",
-    "M",
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$180",
    "precioAntes": "$360",
-   "precioEUR": 154,
+   "precioEUR": 155,
    "link": "https://farmrio.com/products/marvelous-garden-cream-short-sleeve-midi-dress",
    "region": "us"
   },
@@ -9321,7 +8669,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$140",
    "precioAntes": "$280",
@@ -9340,7 +8688,7 @@
     "us": {
      "precio": "$160",
      "antes": "$320",
-     "eur": 137,
+     "eur": 138,
      "link": "https://farmrio.com/products/royal-sea-multicolor-midi-dress"
     }
    },
@@ -9356,11 +8704,11 @@
     "XXS",
     "XS"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$160",
    "precioAntes": "$320",
-   "precioEUR": 137,
+   "precioEUR": 138,
    "link": "https://farmrio.com/products/royal-sea-multicolor-midi-dress",
    "region": "us"
   },
@@ -9375,7 +8723,7 @@
     "us": {
      "precio": "$124",
      "antes": "$248",
-     "eur": 106,
+     "eur": 107,
      "link": "https://farmrio.com/products/flowering-garden-tree-green-sleveeless-midi-dress"
     }
    },
@@ -9395,11 +8743,11 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$124",
    "precioAntes": "$248",
-   "precioEUR": 106,
+   "precioEUR": 107,
    "link": "https://farmrio.com/products/flowering-garden-tree-green-sleveeless-midi-dress",
    "region": "us"
   },
@@ -9431,7 +8779,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$90",
    "precioAntes": "$180",
@@ -9469,7 +8817,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$120",
    "precioAntes": "$248",
@@ -9507,7 +8855,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$68",
    "precioAntes": "$280",
@@ -9534,8 +8882,8 @@
    "tienda": "Revolve",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://is8.revolveassets.com/images/p4/n/uv/AGOL-WJ662_V1.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0025f512e00a4a459e31f7e06e3c9532.jpg?v=1762993644",
+   "foto": "producto",
    "estampado": false,
    "q": "Agolde Henson Jeans in Replica Revolve",
    "tallas": [
@@ -9552,14 +8900,17 @@
     "33",
     "34"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "tipoTalla": "vaquero",
    "precio": "$112",
    "precioAntes": "$238",
    "precioEUR": 96,
    "link": "https://www.revolve.com/mobile/agolde-henson-jeans-in-replica/dp/AGOL-WJ662/",
-   "region": "us"
+   "region": "us",
+   "imgFuente": "https://shop.simon.com/products/henson-mid-rise-jeans-in-replica",
+   "imgCut": "cut/us-rv-agolde-henson-jeans-in-replica.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0025f512e00a4a459e31f7e06e3c9532.jpg?v=1762993644"
   },
   {
    "id": "us-rv-citizens-o-annina-wide-leg-jeans-in-alm",
@@ -9618,7 +8969,7 @@
     "us": {
      "precio": "$165",
      "antes": "$330",
-     "eur": 141,
+     "eur": 142,
      "link": "https://www.mytheresa.com/us/en/women/velvet-romilly-cotton-blend-midi-dress-blue-p01202469"
     }
    },
@@ -9637,11 +8988,11 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$165",
    "precioAntes": "$330",
-   "precioEUR": 141,
+   "precioEUR": 142,
    "link": "https://www.mytheresa.com/us/en/women/velvet-romilly-cotton-blend-midi-dress-blue-p01202469",
    "region": "us",
    "imgCut": "cut/us-rv-velvet-by--romilly-cotton-blend-maxi-dr.webp",
@@ -9791,7 +9142,7 @@
     "XL",
     "XXL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$65",
    "precioAntes": "$239",
@@ -9867,7 +9218,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$56",
    "precioAntes": "$190",
@@ -9886,7 +9237,7 @@
     "us": {
      "precio": "$365",
      "antes": "$810",
-     "eur": 313,
+     "eur": 314,
      "link": "https://www.ssense.com/en-us/women/product/apc/beige-amy-mac-trench-coat/18983981"
     },
     "int": {
@@ -9908,11 +9259,11 @@
     "XS",
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$365",
    "precioAntes": "$810",
-   "precioEUR": 313,
+   "precioEUR": 314,
    "link": "https://www.ssense.com/en-us/women/product/apc/beige-amy-mac-trench-coat/18983981",
    "region": "g"
   },
@@ -9926,8 +9277,8 @@
    "precios": {
     "us": {
      "precio": "$716",
-     "antes": "$1,590",
-     "eur": 614,
+     "antes": "$1590",
+     "eur": 616,
      "link": "https://theoutnet.com/en-us/products/max-mara-arona-wool-felt-wrap-coat"
     },
     "int": {
@@ -9951,11 +9302,11 @@
     "US 10",
     "US 12"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$716",
-   "precioAntes": "$1,590",
-   "precioEUR": 614,
+   "precioAntes": "$1590",
+   "precioEUR": 616,
    "link": "https://theoutnet.com/en-us/products/max-mara-arona-wool-felt-wrap-coat",
    "region": "g",
    "imgCut": "cut/us-out-max-mara-max-mara-arona-wool-felt-wra.webp",
@@ -9970,9 +9321,9 @@
    "color": "marrón",
    "precios": {
     "us": {
-     "precio": "$199",
+     "precio": "$139",
      "antes": "$398",
-     "eur": 171,
+     "eur": 120,
      "link": "https://theoutnet.com/en-us/products/vince-crinkled-satin-maxi-slip-dress-1"
     },
     "int": {
@@ -9982,7 +9333,7 @@
      "link": "https://theoutnet.com/en-mx/products/vince-crinkled-satin-maxi-slip-dress-1"
     }
    },
-   "descuento": "-50%",
+   "descuento": "-65%",
    "tienda": "The Outnet",
    "boutique": false,
    "linkVerificado": true,
@@ -9996,52 +9347,15 @@
     "US 4",
     "US 8"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
-   "precio": "$199",
+   "precio": "$139",
    "precioAntes": "$398",
-   "precioEUR": 171,
+   "precioEUR": 120,
    "link": "https://theoutnet.com/en-us/products/vince-crinkled-satin-maxi-slip-dress-1",
    "region": "g",
    "imgCut": "cut/us-out-vince-vince-crinkled-satin-maxi-sl.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/47cb5524-6102-4c86-81ea-aca1a13318d4.jpg"
-  },
-  {
-   "id": "us-out-theory-theory-treeca-2-cropped-slim",
-   "marca": "Theory",
-   "nombre": "Pantalón pitillo tobillero de lana elástica Treeca 2",
-   "nombreEn": "Theory Treeca 2 Cropped Slim-Leg Pants in Stretch Wool",
-   "categoria": "bottom",
-   "color": "azul",
-   "precios": {
-    "us": {
-     "precio": "$111",
-     "antes": "$245",
-     "eur": 95,
-     "link": "https://theoutnet.com/EN-US/products/theory-treeca-2-cropped-slim-leg-pants-in-stretch-wool"
-    }
-   },
-   "descuento": "-55%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/493b1b08-4a9b-4cd6-a300-5bf4f67e42c8.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Theory Theory Treeca 2 Cropped Slim-Leg Pants in Stretch Wool The Outnet",
-   "tallas": [
-    "US 2",
-    "US 4"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$111",
-   "precioAntes": "$245",
-   "precioEUR": 95,
-   "link": "https://theoutnet.com/EN-US/products/theory-treeca-2-cropped-slim-leg-pants-in-stretch-wool",
-   "region": "us",
-   "imgCut": "cut/us-out-theory-theory-treeca-2-cropped-slim.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/493b1b08-4a9b-4cd6-a300-5bf4f67e42c8.jpg"
   },
   {
    "id": "us-out-frame-frame-the-vertical-high-rise",
@@ -10051,12 +9365,6 @@
    "categoria": "bottom",
    "color": "azul",
    "precios": {
-    "us": {
-     "precio": "$101",
-     "antes": "$288",
-     "eur": 87,
-     "link": "https://theoutnet.com/en-us/products/frame-the-vertical-high-rise-straight-leg-jeans-1"
-    },
     "int": {
      "precio": "$126",
      "antes": "$288",
@@ -10064,7 +9372,7 @@
      "link": "https://theoutnet.com/en-mx/products/frame-the-vertical-high-rise-straight-leg-jeans-1"
     }
    },
-   "descuento": "-65%",
+   "descuento": "-56%",
    "tienda": "The Outnet",
    "boutique": false,
    "linkVerificado": true,
@@ -10087,11 +9395,11 @@
    "visto": "2026-12-09",
    "alta": "2026-12-08",
    "tipoTalla": "vaquero",
-   "precio": "$101",
+   "precio": "$126",
    "precioAntes": "$288",
-   "precioEUR": 87,
-   "link": "https://theoutnet.com/en-us/products/frame-the-vertical-high-rise-straight-leg-jeans-1",
-   "region": "g",
+   "precioEUR": 108,
+   "link": "https://theoutnet.com/en-mx/products/frame-the-vertical-high-rise-straight-leg-jeans-1",
+   "region": "int",
    "imgCut": "cut/us-out-frame-frame-the-vertical-high-rise.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d16c12af-903f-4426-a280-f867caf137c4_b5dc0778-64af-4a7b-b3ed-2870f2eae7d6.jpg"
   },
@@ -10130,7 +9438,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$122",
    "precioAntes": "$350",
@@ -10174,7 +9482,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$87",
    "precioAntes": "$580",
@@ -10218,7 +9526,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$199",
    "precioAntes": "$498",
@@ -10237,9 +9545,9 @@
    "color": "azafrán",
    "precios": {
     "us": {
-     "precio": "$171",
+     "precio": "$98",
      "antes": "$488",
-     "eur": 147,
+     "eur": 84,
      "link": "https://theoutnet.com/en-us/products/vince-crinkled-satin-midi-dress"
     },
     "int": {
@@ -10249,7 +9557,7 @@
      "link": "https://theoutnet.com/en-mx/products/vince-crinkled-satin-midi-dress"
     }
    },
-   "descuento": "-65%",
+   "descuento": "-80%",
    "tienda": "The Outnet",
    "boutique": false,
    "linkVerificado": true,
@@ -10263,11 +9571,11 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
-   "precio": "$171",
+   "precio": "$98",
    "precioAntes": "$488",
-   "precioEUR": 147,
+   "precioEUR": 84,
    "link": "https://theoutnet.com/en-us/products/vince-crinkled-satin-midi-dress",
    "region": "g",
    "imgCut": "cut/us-out-vince-vince-crinkled-satin-midi-dr.webp",
@@ -10284,7 +9592,7 @@
     "us": {
      "precio": "$326",
      "antes": "$815",
-     "eur": 279,
+     "eur": 280,
      "link": "https://theoutnet.com/en-us/products/mikael-aghal-floral-print-cotton-poplin-midi-dress-1"
     },
     "int": {
@@ -10310,53 +9618,15 @@
     "US 10",
     "US 12"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$326",
    "precioAntes": "$815",
-   "precioEUR": 279,
+   "precioEUR": 280,
    "link": "https://theoutnet.com/en-us/products/mikael-aghal-floral-print-cotton-poplin-midi-dress-1",
    "region": "g",
    "imgCut": "cut/us-out-mikael-agh-mikael-aghal-floral-print-co.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/136df555-d483-410b-b800-699ef8e91a14.jpg"
-  },
-  {
-   "id": "us-out-alex-mill-alex-mill-striped-cotton-pop",
-   "marca": "Alex Mill",
-   "nombre": "Camisa de popelín de rayas",
-   "nombreEn": "Alex Mill Striped Cotton-Poplin Shirt",
-   "categoria": "top",
-   "color": "azul",
-   "precios": {
-    "us": {
-     "precio": "$36",
-     "antes": "$145",
-     "eur": 31,
-     "link": "https://theoutnet.com/en-us/products/alex-mill-striped-cotton-poplin-shirt-3"
-    }
-   },
-   "descuento": "-75%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/c903dfcf-f352-41e1-af00-a3b06ab1cae5.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Alex Mill Alex Mill Striped Cotton-Poplin Shirt The Outnet",
-   "tallas": [
-    "S",
-    "M",
-    "L"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$36",
-   "precioAntes": "$145",
-   "precioEUR": 31,
-   "link": "https://theoutnet.com/en-us/products/alex-mill-striped-cotton-poplin-shirt-3",
-   "region": "us",
-   "imgCut": "cut/us-out-alex-mill-alex-mill-striped-cotton-pop.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/c903dfcf-f352-41e1-af00-a3b06ab1cae5.jpg"
   },
   {
    "id": "us-out-vince-vince-silk-satin-shirt",
@@ -10367,9 +9637,9 @@
    "color": "rosa",
    "precios": {
     "us": {
-     "precio": "$174",
+     "precio": "$122",
      "antes": "$348",
-     "eur": 149,
+     "eur": 105,
      "link": "https://theoutnet.com/en-us/products/vince-silk-satin-shirt"
     },
     "int": {
@@ -10379,7 +9649,7 @@
      "link": "https://theoutnet.com/en-mx/products/vince-silk-satin-shirt"
     }
    },
-   "descuento": "-50%",
+   "descuento": "-65%",
    "tienda": "The Outnet",
    "boutique": false,
    "linkVerificado": true,
@@ -10393,11 +9663,11 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
-   "precio": "$174",
+   "precio": "$122",
    "precioAntes": "$348",
-   "precioEUR": 149,
+   "precioEUR": 105,
    "link": "https://theoutnet.com/en-us/products/vince-silk-satin-shirt",
    "region": "g",
    "imgCut": "cut/us-out-vince-vince-silk-satin-shirt.webp",
@@ -10414,7 +9684,7 @@
     "us": {
      "precio": "$223",
      "antes": "$495",
-     "eur": 191,
+     "eur": 192,
      "link": "https://theoutnet.com/en-us/products/theory-double-breasted-wool-blend-tailored-blazer-1"
     },
     "int": {
@@ -10441,88 +9711,15 @@
     "US 8",
     "US 10"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$223",
    "precioAntes": "$495",
-   "precioEUR": 191,
+   "precioEUR": 192,
    "link": "https://theoutnet.com/en-us/products/theory-double-breasted-wool-blend-tailored-blazer-1",
    "region": "g",
    "imgCut": "cut/us-out-theory-theory-double-breasted-wool.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d46c2044-ddb3-4e62-9256-b25bdbf47e9a_0d0fed77-eb0f-4763-ac3f-196281b3563a.jpg"
-  },
-  {
-   "id": "us-out-rails-rails-getty-high-rise-wide-l",
-   "marca": "Rails",
-   "nombre": "Vaqueros anchos de tiro alto Getty",
-   "nombreEn": "RAILS Getty High-Rise Wide-Leg Jeans",
-   "categoria": "bottom",
-   "color": "azul",
-   "precios": {
-    "us": {
-     "precio": "$116",
-     "antes": "$257",
-     "eur": 99,
-     "link": "https://theoutnet.com/en-us/products/rails-getty-high-rise-wide-leg-jeans"
-    }
-   },
-   "descuento": "-55%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/46376663163169163_F.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Rails RAILS Getty High-Rise Wide-Leg Jeans The Outnet",
-   "tallas": [
-    "US 6"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$116",
-   "precioAntes": "$257",
-   "precioEUR": 99,
-   "link": "https://theoutnet.com/en-us/products/rails-getty-high-rise-wide-leg-jeans",
-   "region": "us",
-   "imgCut": "cut/us-out-rails-rails-getty-high-rise-wide-l.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/46376663163169163_F.jpg"
-  },
-  {
-   "id": "us-out-weekend-ma-weekend-max-mara-luglio-brod",
-   "marca": "Weekend Max Mara",
-   "nombre": "Vestido midi de lino con bordado inglés Luglio",
-   "nombreEn": "Weekend Max Mara Luglio Broderie Anglaise-Trimmed Linen Midi Dress",
-   "categoria": "vestido",
-   "color": "blanco",
-   "precios": {
-    "us": {
-     "precio": "$304",
-     "antes": "$675",
-     "eur": 261,
-     "link": "https://theoutnet.com/en-us/products/weekend-max-mara-luglio-broderie-anglaise-trimmed-linen-midi-dress"
-    }
-   },
-   "descuento": "-55%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/f4ac5e3b-59c5-47d7-aed9-f8c697639e4e.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Weekend Max Mara Weekend Max Mara Luglio Broderie Anglaise-Trimmed Linen Midi Dress The Outnet",
-   "tallas": [
-    "US 8",
-    "US 12"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$304",
-   "precioAntes": "$675",
-   "precioEUR": 261,
-   "link": "https://theoutnet.com/en-us/products/weekend-max-mara-luglio-broderie-anglaise-trimmed-linen-midi-dress",
-   "region": "us",
-   "imgCut": "cut/us-out-weekend-ma-weekend-max-mara-luglio-brod.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/f4ac5e3b-59c5-47d7-aed9-f8c697639e4e.jpg"
   },
   {
    "id": "us-out-toteme-toteme-floral-print-stretch",
@@ -10560,7 +9757,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$111",
    "precioAntes": "$740",
@@ -10580,8 +9777,8 @@
    "precios": {
     "us": {
      "precio": "$480",
-     "antes": "$1,198",
-     "eur": 411,
+     "antes": "$1198",
+     "eur": 413,
      "link": "https://theoutnet.com/EN-US/products/floral-print-cotton-blend-faille-midi-skirt-1"
     },
     "int": {
@@ -10605,90 +9802,15 @@
     "US 8",
     "US 14"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$480",
-   "precioAntes": "$1,198",
-   "precioEUR": 411,
+   "precioAntes": "$1198",
+   "precioEUR": 413,
    "link": "https://theoutnet.com/EN-US/products/floral-print-cotton-blend-faille-midi-skirt-1",
    "region": "g",
    "imgCut": "cut/us-out-erdem-erdem-floral-print-cotton-bl.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/f284cc31-6394-4974-b59b-d486cb99d1bb.jpg"
-  },
-  {
-   "id": "us-out-nanushka-nanushka-double-breasted-woo",
-   "marca": "Nanushka",
-   "nombre": "Blazer cruzado de paño de lana",
-   "nombreEn": "Nanushka Double-Breasted Wool-Blend Felt Blazer",
-   "categoria": "chaqueta",
-   "color": "marrón claro",
-   "precios": {
-    "us": {
-     "precio": "$299",
-     "antes": "$995",
-     "eur": 256,
-     "link": "https://theoutnet.com/en-us/products/double-breasted-wool-blend-felt-blazer"
-    }
-   },
-   "descuento": "-70%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1d536ad2-69c3-4423-9e8c-2873049e84e1.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Nanushka Nanushka Double-Breasted Wool-Blend Felt Blazer The Outnet",
-   "tallas": [
-    "XL"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$299",
-   "precioAntes": "$995",
-   "precioEUR": 256,
-   "link": "https://theoutnet.com/en-us/products/double-breasted-wool-blend-felt-blazer",
-   "region": "us",
-   "imgCut": "cut/us-out-nanushka-nanushka-double-breasted-woo.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1d536ad2-69c3-4423-9e8c-2873049e84e1.jpg"
-  },
-  {
-   "id": "us-out-frame-frame-striped-cashmere-and-c",
-   "marca": "FRAME",
-   "nombre": "Jersey polo de rayas de cachemir y algodón",
-   "nombreEn": "FRAME Striped Cashmere and Cotton-Blend Polo Sweater",
-   "categoria": "top",
-   "color": "marrón",
-   "precios": {
-    "us": {
-     "precio": "$122",
-     "antes": "$488",
-     "eur": 105,
-     "link": "https://theoutnet.com/en-us/products/frame-striped-cashmere-and-cotton-blend-polo-sweater"
-    }
-   },
-   "descuento": "-75%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4685b4ba-55de-4d20-94f7-2c51eb92c9a0_f16e1d6e-e031-4a70-9139-51f87fbd79e8.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "FRAME FRAME Striped Cashmere and Cotton-Blend Polo Sweater The Outnet",
-   "tallas": [
-    "XS",
-    "S",
-    "L",
-    "XL"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$122",
-   "precioAntes": "$488",
-   "precioEUR": 105,
-   "link": "https://theoutnet.com/en-us/products/frame-striped-cashmere-and-cotton-blend-polo-sweater",
-   "region": "us",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4685b4ba-55de-4d20-94f7-2c51eb92c9a0_f16e1d6e-e031-4a70-9139-51f87fbd79e8.jpg",
-   "imgCut": "cut/us-out-frame-frame-striped-cashmere-and-c.webp"
   },
   {
    "id": "us-out-lemlem-lemlem-printed-crepe-de-chin",
@@ -10725,7 +9847,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$170",
    "precioAntes": "$425",
@@ -10744,9 +9866,9 @@
    "color": "gris",
    "precios": {
     "us": {
-     "precio": "$246",
+     "precio": "$164",
      "antes": "$545",
-     "eur": 211,
+     "eur": 141,
      "link": "https://theoutnet.com/en-us/products/theory-wool-flannel-blazer-1"
     },
     "int": {
@@ -10756,7 +9878,7 @@
      "link": "https://theoutnet.com/en-mx/products/theory-wool-flannel-blazer-1"
     }
    },
-   "descuento": "-55%",
+   "descuento": "-70%",
    "tienda": "The Outnet",
    "boutique": false,
    "linkVerificado": true,
@@ -10775,11 +9897,11 @@
     "12",
     "14"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
-   "precio": "$246",
+   "precio": "$164",
    "precioAntes": "$545",
-   "precioEUR": 211,
+   "precioEUR": 141,
    "link": "https://theoutnet.com/en-us/products/theory-wool-flannel-blazer-1",
    "region": "g",
    "imgCut": "cut/us-out2-theory-wool-flannel-blazer.webp",
@@ -10796,7 +9918,7 @@
     "us": {
      "precio": "$468",
      "antes": "$935",
-     "eur": 401,
+     "eur": 402,
      "link": "https://theoutnet.com/en-us/products/double-breasted-wool-blend-felt-coat-3607172130138"
     },
     "int": {
@@ -10821,52 +9943,15 @@
     "8",
     "10"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$468",
    "precioAntes": "$935",
-   "precioEUR": 401,
+   "precioEUR": 402,
    "link": "https://theoutnet.com/en-us/products/double-breasted-wool-blend-felt-coat-3607172130138",
    "region": "g",
    "imgCut": "cut/us-out2-sandro-double-breasted-wool-blend-f.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/TON_SFPOU00800Black_1.jpg"
-  },
-  {
-   "id": "us-out2-bally-women-s-wool-felt-long-coat",
-   "marca": "Bally",
-   "nombre": "Abrigo largo de fieltro de lana",
-   "nombreEn": "Women's Wool-Felt Long Coat",
-   "categoria": "abrigo",
-   "color": "negro",
-   "precios": {
-    "us": {
-     "precio": "$600",
-     "antes": "$1,500",
-     "eur": 514,
-     "link": "https://theoutnet.com/en-us/products/bally-womens-wool-felt-long-coat"
-    }
-   },
-   "descuento": "-60%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/27e47171-baaf-4bf6-93ea-1c97db6f7146.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Bally Women's Wool-Felt Long Coat The Outnet",
-   "tallas": [
-    "2",
-    "4"
-   ],
-   "visto": "2026-12-08",
-   "alta": "2026-12-08",
-   "precio": "$600",
-   "precioAntes": "$1,500",
-   "precioEUR": 514,
-   "link": "https://theoutnet.com/en-us/products/bally-womens-wool-felt-long-coat",
-   "region": "us",
-   "imgCut": "cut/us-out2-bally-women-s-wool-felt-long-coat.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/27e47171-baaf-4bf6-93ea-1c97db6f7146.jpg"
   },
   {
    "id": "us-b2-velvet-by--women-s-laney-pant",
@@ -10892,11 +9977,9 @@
    "estampado": false,
    "q": "Velvet by Graham & Spencer Women's Laney Pant Saint Bernard",
    "tallas": [
-    "M",
-    "L",
-    "XL"
+    "L"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$49.90",
    "precioAntes": "$198",
@@ -10933,7 +10016,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-08",
+   "visto": "2026-12-15",
    "alta": "2026-12-08",
    "precio": "$35.90",
    "precioAntes": "$179",
@@ -14100,6 +13183,2632 @@
    "link": "https://www.otrium.es/product/roan-jeans-mid-blue-3",
    "region": "eu",
    "descuento": "-84%"
+  },
+  {
+   "id": "us-sim-rag-bone-epic-andi-high-rise-ankle",
+   "marca": "rag & bone",
+   "nombre": "Vaqueros acampanados tobilleros Andi",
+   "nombreEn": "Andi high-rise ankle wide-leg jeans",
+   "categoria": "bottom",
+   "color": "azul claro",
+   "precioAntes": "$268",
+   "precio": "$50.98",
+   "precioEUR": 44,
+   "precios": {
+    "us": {
+     "precio": "$50.98",
+     "antes": "$268",
+     "eur": 44,
+     "link": "https://shop.simon.com/products/rag-bone-epic-andi-high-rise-ankle-scout-wide-leg-jean"
+    }
+   },
+   "descuento": "-81%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-epic-andi-high-rise-ankle-scout-wide-leg-jean",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/1310dbb285774e4fa7953980aa974f5c.jpg?v=1745337538",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "rag & bone Andi high-rise ankle wide-leg jeans Shop Simon",
+   "tallas": [
+    "23",
+    "24"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-sim-paige-colette-novelist-w-vesper-he",
+   "marca": "PAIGE",
+   "nombre": "Vaqueros cropped acampanados Colette",
+   "nombreEn": "Colette high-rise crop flare jeans",
+   "categoria": "bottom",
+   "color": "azul medio",
+   "precioAntes": "$239",
+   "precio": "$59.98",
+   "precioEUR": 52,
+   "precios": {
+    "us": {
+     "precio": "$59.98",
+     "antes": "$239",
+     "eur": 52,
+     "link": "https://shop.simon.com/products/paige-colette-novelist-w-vesper-hem-high-rise-crop-flare-jean"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/paige-colette-novelist-w-vesper-hem-high-rise-crop-flare-jean",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0321e6192adf441e8441558c01faa8f3.jpg?v=1763842130",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "PAIGE Colette high-rise crop flare jeans Shop Simon",
+   "tallas": [
+    "24",
+    "25",
+    "26",
+    "28",
+    "27",
+    "29",
+    "30",
+    "31",
+    "23"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-sim-frame-denim-le-slim-palazzo-tribut",
+   "marca": "FRAME",
+   "nombre": "Vaqueros palazzo Le Slim",
+   "nombreEn": "Le Slim Palazzo jeans",
+   "categoria": "bottom",
+   "color": "azul claro",
+   "precioAntes": "$278",
+   "precio": "$56.99",
+   "precioEUR": 49,
+   "precios": {
+    "us": {
+     "precio": "$56.99",
+     "antes": "$278",
+     "eur": 49,
+     "link": "https://shop.simon.com/products/frame-denim-le-slim-palazzo-tribute-jean"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/frame-denim-le-slim-palazzo-tribute-jean",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/e0083d6c655246e1acc8e6bad3e81855.jpg?v=1781590598",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "FRAME Le Slim Palazzo jeans Shop Simon",
+   "tallas": [
+    "32",
+    "24",
+    "31",
+    "33"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-sim-reiss-willow-casual-trouser",
+   "marca": "Reiss",
+   "nombre": "Pantalón de lino Willow",
+   "nombreEn": "Willow casual trousers",
+   "categoria": "bottom",
+   "color": "beige",
+   "precioAntes": "$235",
+   "precio": "$39.99",
+   "precioEUR": 34,
+   "precios": {
+    "us": {
+     "precio": "$39.99",
+     "antes": "$235",
+     "eur": 34,
+     "link": "https://shop.simon.com/products/reiss-willow-casual-trouser"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/reiss-willow-casual-trouser",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bc42865f3f504232bc98add1568ad38f.jpg?v=1774994456",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Reiss Willow casual trousers Shop Simon",
+   "tallas": [
+    "US 18 (XL)",
+    "US 8 (M)",
+    "US 10 (M)",
+    "US 4 (S)",
+    "US 16 (XL)",
+    "US 14 (L)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-ba-sh-pantalon-nali-trouser",
+   "marca": "ba&sh",
+   "nombre": "Pantalón de pana Nali",
+   "nombreEn": "Nali trousers",
+   "categoria": "bottom",
+   "color": "azul",
+   "precioAntes": "$320",
+   "precio": "$53.98",
+   "precioEUR": 46,
+   "precios": {
+    "us": {
+     "precio": "$53.98",
+     "antes": "$320",
+     "eur": 46,
+     "link": "https://shop.simon.com/products/ba-sh-pantalon-nali-trouser"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/ba-sh-pantalon-nali-trouser",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/503fa9af83d54df385f775c121af4a03.jpg?v=1769457598",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "ba&sh Nali trousers Shop Simon",
+   "tallas": [
+    "EU 40 (M)",
+    "EU 36 (S)",
+    "EU 34 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rebecca-taylor-wide-leg-trouser",
+   "marca": "Rebecca Taylor",
+   "nombre": "Pantalón ancho con vuelta",
+   "nombreEn": "Wide-leg trousers",
+   "categoria": "bottom",
+   "color": "negro",
+   "precioAntes": "$450",
+   "precio": "$59.98",
+   "precioEUR": 52,
+   "precios": {
+    "us": {
+     "precio": "$59.98",
+     "antes": "$450",
+     "eur": 52,
+     "link": "https://shop.simon.com/products/rebecca-taylor-wide-leg-trouser"
+    }
+   },
+   "descuento": "-87%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rebecca-taylor-wide-leg-trouser",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/de91ded215ab402fb8e00390bc703671.jpg?v=1756934906",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Rebecca Taylor Wide-leg trousers Shop Simon",
+   "tallas": [
+    "US 4 (S)",
+    "US 2 (XS)",
+    "US 0 (XS)",
+    "US 6 (S)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-lagence-pilar-wide-leg-pant",
+   "marca": "L'AGENCE",
+   "nombre": "Pantalón ancho Pilar",
+   "nombreEn": "Pilar wide-leg pants",
+   "categoria": "bottom",
+   "color": "rosa fucsia",
+   "precioAntes": "$525",
+   "precio": "$86.98",
+   "precioEUR": 75,
+   "precios": {
+    "us": {
+     "precio": "$86.98",
+     "antes": "$525",
+     "eur": 75,
+     "link": "https://shop.simon.com/products/lagence-pilar-wide-leg-pant"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/lagence-pilar-wide-leg-pant",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a41cdf046c7547ed9744f43d4495ddf6.jpg?v=1750979004",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "L'AGENCE Pilar wide-leg pants Shop Simon",
+   "tallas": [
+    "US 00 (XXS)",
+    "US 2 (XS)",
+    "US 0 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-favorite-daughter-the-bea-linen-bl",
+   "marca": "Favorite Daughter",
+   "nombre": "Pantalón de mezcla de lino Bea",
+   "nombreEn": "The Bea linen-blend pants",
+   "categoria": "bottom",
+   "color": "negro",
+   "precioAntes": "$228",
+   "precio": "$43.98",
+   "precioEUR": 38,
+   "precios": {
+    "us": {
+     "precio": "$43.98",
+     "antes": "$228",
+     "eur": 38,
+     "link": "https://shop.simon.com/products/favorite-daughter-the-bea-linen-blend-pant"
+    }
+   },
+   "descuento": "-81%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/favorite-daughter-the-bea-linen-blend-pant",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fe7ce4856b57410caaa6fe9460cf0d10.jpg?v=1744931316",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Favorite Daughter The Bea linen-blend pants Shop Simon",
+   "tallas": [
+    "US 2 (XS)",
+    "US 0 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rag-bone-cameron-wool-blend-pant",
+   "marca": "rag & bone",
+   "nombre": "Pantalón de lana Cameron",
+   "nombreEn": "Cameron wool-blend pants",
+   "categoria": "bottom",
+   "color": "gris",
+   "precioAntes": "$395",
+   "precio": "$55.98",
+   "precioEUR": 48,
+   "precios": {
+    "us": {
+     "precio": "$55.98",
+     "antes": "$395",
+     "eur": 48,
+     "link": "https://shop.simon.com/products/rag-bone-cameron-wool-blend-pant"
+    }
+   },
+   "descuento": "-86%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-cameron-wool-blend-pant",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2d01261644f5439cb558d0d4d6a5e29d.jpg?v=1727821356",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "rag & bone Cameron wool-blend pants Shop Simon",
+   "tallas": [
+    "US 00 (XXS)",
+    "US 0 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-marimekko-natural-wide-leg-loose-j",
+   "marca": "Marimekko",
+   "nombre": "Vaqueros anchos crudos",
+   "nombreEn": "Natural wide-leg loose jeans",
+   "categoria": "bottom",
+   "color": "crudo",
+   "precioAntes": "$310",
+   "precio": "$81.98",
+   "precioEUR": 71,
+   "precios": {
+    "us": {
+     "precio": "$81.98",
+     "antes": "$310",
+     "eur": 71,
+     "link": "https://shop.simon.com/products/marimekko-natural-wide-leg-loose-jean"
+    }
+   },
+   "descuento": "-74%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/marimekko-natural-wide-leg-loose-jean",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/480380e78f2746d3920d8d9a1024d88e.jpg?v=1762898791",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Marimekko Natural wide-leg loose jeans Shop Simon",
+   "tallas": [
+    "EU 34 (XS)",
+    "32",
+    "31"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-frame-the-refined-vector-wide-leg",
+   "marca": "FRAME",
+   "nombre": "Vaqueros anchos Refined Vector",
+   "nombreEn": "The Refined Vector wide-leg jeans",
+   "categoria": "bottom",
+   "color": "negro",
+   "precioAntes": "$328",
+   "precio": "$60.99",
+   "precioEUR": 52,
+   "precios": {
+    "us": {
+     "precio": "$60.99",
+     "antes": "$328",
+     "eur": 52,
+     "link": "https://shop.simon.com/products/frame-the-refined-vector-wide-leg-jean"
+    }
+   },
+   "descuento": "-81%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/frame-the-refined-vector-wide-leg-jean",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/bebcbf50dfd447b88f7918eec335214d.jpg?v=1784674270",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "FRAME The Refined Vector wide-leg jeans Shop Simon",
+   "tallas": [
+    "29",
+    "25",
+    "27"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-sim-mother-the-kick-it-go-long-straigh",
+   "marca": "MOTHER",
+   "nombre": "Vaqueros rectos The Kick It",
+   "nombreEn": "The Kick It straight-leg jeans",
+   "categoria": "bottom",
+   "color": "azul claro",
+   "precioAntes": "$258",
+   "precio": "$89.98",
+   "precioEUR": 77,
+   "precios": {
+    "us": {
+     "precio": "$89.98",
+     "antes": "$258",
+     "eur": 77,
+     "link": "https://shop.simon.com/products/mother-the-kick-it-go-long-straight-leg-jean"
+    }
+   },
+   "descuento": "-65%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/mother-the-kick-it-go-long-straight-leg-jean",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8a3d575edfbe4360b83b7ac192abf5df.jpg?v=1763595992",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "MOTHER The Kick It straight-leg jeans Shop Simon",
+   "tallas": [
+    "33",
+    "EU 34 (XS)",
+    "32"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-ulla-johnson-brea-blouse",
+   "marca": "Ulla Johnson",
+   "nombre": "Blusa estampada Brea",
+   "nombreEn": "Brea blouse",
+   "categoria": "top",
+   "color": "azul",
+   "precioAntes": "$320",
+   "precio": "$67.98",
+   "precioEUR": 58,
+   "precios": {
+    "us": {
+     "precio": "$67.98",
+     "antes": "$320",
+     "eur": 58,
+     "link": "https://shop.simon.com/products/ulla-johnson-brea-blouse"
+    }
+   },
+   "descuento": "-79%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/ulla-johnson-brea-blouse",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/af39622068b9499babc96726b78d2f55.jpg?v=1781774091",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Ulla Johnson Brea blouse Shop Simon",
+   "tallas": [
+    "US 6 (S)",
+    "US 16 (XL)",
+    "US 00 (XXS)",
+    "US 4 (S)",
+    "US 2 (XS)",
+    "US 0 (XS)",
+    "US 14 (L)",
+    "US 8 (M)",
+    "US 12 (L)",
+    "US 10 (M)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-a-l-c-birds-of-paradise-silk-top",
+   "marca": "A.L.C.",
+   "nombre": "Blusa de seda Birds of Paradise",
+   "nombreEn": "Birds of Paradise silk top",
+   "categoria": "top",
+   "color": "amarillo",
+   "precioAntes": "$350",
+   "precio": "$59.98",
+   "precioEUR": 52,
+   "precios": {
+    "us": {
+     "precio": "$59.98",
+     "antes": "$350",
+     "eur": 52,
+     "link": "https://shop.simon.com/products/a-l-c-birds-of-paradise-silk-top"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/a-l-c-birds-of-paradise-silk-top",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/products/2d64813892244a8898927cad835c0544_55de43d8-c584-4128-836a-d453f590407b.jpg?v=1707876012",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "A.L.C. Birds of Paradise silk top Shop Simon",
+   "tallas": [
+    "US 2 (XS)",
+    "US 0 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-cinq-a-sept-karyn-impressionist-fl",
+   "marca": "Cinq à Sept",
+   "nombre": "Blusa de flores Karyn",
+   "nombreEn": "Karyn impressionist floral top",
+   "categoria": "top",
+   "color": "negro multicolor",
+   "precioAntes": "$325",
+   "precio": "$65.99",
+   "precioEUR": 57,
+   "precios": {
+    "us": {
+     "precio": "$65.99",
+     "antes": "$325",
+     "eur": 57,
+     "link": "https://shop.simon.com/products/cinq-a-sept-karyn-impressionist-floral-silk-trim-top"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/cinq-a-sept-karyn-impressionist-floral-silk-trim-top",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d1bf5a9f655843c8a87dce0764cbb88c.jpg?v=1758718361",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Cinq à Sept Karyn impressionist floral top Shop Simon",
+   "tallas": [
+    "XS",
+    "XXS"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-reiss-jordan-shirt",
+   "marca": "Reiss",
+   "nombre": "Camisa de manga corta Jordan",
+   "nombreEn": "Jordan shirt",
+   "categoria": "top",
+   "color": "verde menta",
+   "precioAntes": "$160",
+   "precio": "$39.98",
+   "precioEUR": 34,
+   "precios": {
+    "us": {
+     "precio": "$39.98",
+     "antes": "$160",
+     "eur": 34,
+     "link": "https://shop.simon.com/products/reiss-jordan-shirt"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/reiss-jordan-shirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/840166baf94147529d90d983c31d540e.jpg?v=1759929795",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Reiss Jordan shirt Shop Simon",
+   "tallas": [
+    "UK 10 (S)",
+    "UK 18 (L)",
+    "UK 12 (M)",
+    "US 0 (XS)",
+    "UK 6 (XS)",
+    "UK 8 (S)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rag-bone-lea-stripe-boxy-t-shirt",
+   "marca": "rag & bone",
+   "nombre": "Camiseta de rayas Lea",
+   "nombreEn": "Lea stripe boxy T-shirt",
+   "categoria": "top",
+   "color": "crudo",
+   "precioAntes": "$168",
+   "precio": "$46.98",
+   "precioEUR": 40,
+   "precios": {
+    "us": {
+     "precio": "$46.98",
+     "antes": "$168",
+     "eur": 40,
+     "link": "https://shop.simon.com/products/rag-bone-lea-stripe-boxy-t-shirt"
+    }
+   },
+   "descuento": "-72%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-lea-stripe-boxy-t-shirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/f9a17f3cef08492a843e21aa65a863c6.jpg?v=1774994087",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "rag & bone Lea stripe boxy T-shirt Shop Simon",
+   "tallas": [
+    "XXS",
+    "L",
+    "S",
+    "XS",
+    "XL"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-diane-von-furstenberg-caleb-blouse",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Blusa estampada Caleb",
+   "nombreEn": "Caleb blouse",
+   "categoria": "top",
+   "color": "azul turquesa",
+   "precioAntes": "$378",
+   "precio": "$67.98",
+   "precioEUR": 58,
+   "precios": {
+    "us": {
+     "precio": "$67.98",
+     "antes": "$378",
+     "eur": 58,
+     "link": "https://shop.simon.com/products/diane-von-furstenberg-caleb-blouse"
+    }
+   },
+   "descuento": "-82%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/diane-von-furstenberg-caleb-blouse",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/90eafc81076b46828c5b16511b4cbebf.jpg?v=1758727360",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Diane von Furstenberg Caleb blouse Shop Simon",
+   "tallas": [
+    "S",
+    "XS",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-brodie-cashmere-leopard-cashmere-b",
+   "marca": "Brodie Cashmere",
+   "nombre": "Cárdigan de cachemir de leopardo",
+   "nombreEn": "Leopard cashmere-blend cardigan",
+   "categoria": "top",
+   "color": "marrón",
+   "precioAntes": "$229",
+   "precio": "$76",
+   "precioEUR": 65,
+   "precios": {
+    "us": {
+     "precio": "$76",
+     "antes": "$229",
+     "eur": 65,
+     "link": "https://shop.simon.com/products/brodie-cashmere-leopard-cashmere-blend-cardigan"
+    }
+   },
+   "descuento": "-67%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/brodie-cashmere-leopard-cashmere-blend-cardigan",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8ab7a9ca60a64e0da71e99b2fbe6452a.jpg?v=1787085474",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Brodie Cashmere Leopard cashmere-blend cardigan Shop Simon",
+   "tallas": [
+    "M",
+    "XS",
+    "XL"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-brodie-cashmere-fairisle-cashmere",
+   "marca": "Brodie Cashmere",
+   "nombre": "Jersey de cachemir fair isle",
+   "nombreEn": "Fair isle cashmere-blend sweater",
+   "categoria": "top",
+   "color": "gris y negro",
+   "precioAntes": "$219",
+   "precio": "$50",
+   "precioEUR": 43,
+   "precios": {
+    "us": {
+     "precio": "$50",
+     "antes": "$219",
+     "eur": 43,
+     "link": "https://shop.simon.com/products/brodie-cashmere-fairisle-cashmere-blend-sweater-1"
+    }
+   },
+   "descuento": "-77%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/brodie-cashmere-fairisle-cashmere-blend-sweater-1",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/4012dabceb614a6cbcda7bb0b95a2dff.jpg?v=1787779616",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Brodie Cashmere Fair isle cashmere-blend sweater Shop Simon",
+   "tallas": [
+    "XL",
+    "XS"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-velvet-by-graham-spencer-violette",
+   "marca": "Velvet by Graham & Spencer",
+   "nombre": "Cárdigan de cachemir Violette",
+   "nombreEn": "Violette cashmere-blend cardigan",
+   "categoria": "top",
+   "color": "azul marino",
+   "precioAntes": "$198",
+   "precio": "$59.99",
+   "precioEUR": 52,
+   "precios": {
+    "us": {
+     "precio": "$59.99",
+     "antes": "$198",
+     "eur": 52,
+     "link": "https://shop.simon.com/products/velvet-by-graham-spencer-violette-lux-cashmere-blend-cardigan-2"
+    }
+   },
+   "descuento": "-70%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/velvet-by-graham-spencer-violette-lux-cashmere-blend-cardigan-2",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9f41f09efac14548b9556b4f99899eab.jpg?v=1789420822",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Velvet by Graham & Spencer Violette cashmere-blend cardigan Shop Simon",
+   "tallas": [
+    "XS",
+    "L",
+    "S",
+    "XL",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-naadam-large-cable-100-cashmere-ca",
+   "marca": "NAADAM",
+   "nombre": "Cárdigan de ochos de cachemir",
+   "nombreEn": "Large cable cashmere cardigan",
+   "categoria": "top",
+   "color": "gris",
+   "precioAntes": "$350",
+   "precio": "$69.99",
+   "precioEUR": 60,
+   "precios": {
+    "us": {
+     "precio": "$69.99",
+     "antes": "$350",
+     "eur": 60,
+     "link": "https://shop.simon.com/products/naadam-large-cable-100-cashmere-cardigan"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/naadam-large-cable-100-cashmere-cardigan",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/a1e83f4aefd54600ad1edc35cd936623.jpg?v=1794932973",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "NAADAM Large cable cashmere cardigan Shop Simon",
+   "tallas": [
+    "XL",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-weekend-max-mara-trofeo-sweater",
+   "marca": "Weekend Max Mara",
+   "nombre": "Jersey sin mangas de rayas Trofeo",
+   "nombreEn": "Trofeo sweater",
+   "categoria": "top",
+   "color": "crudo",
+   "precioAntes": "$295",
+   "precio": "$57.99",
+   "precioEUR": 50,
+   "precios": {
+    "us": {
+     "precio": "$57.99",
+     "antes": "$295",
+     "eur": 50,
+     "link": "https://shop.simon.com/products/weekend-max-mara-trofeo-sweater"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/weekend-max-mara-trofeo-sweater",
+   "linkVerificado": true,
+   "img": "https://n.nordstrommedia.com/it/abc2d2fc-9ed3-4668-a026-f006f88e47bd.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Weekend Max Mara Trofeo sweater Shop Simon",
+   "tallas": [
+    "L",
+    "M",
+    "XS"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgFuente": "https://www.nordstrom.com/s/trofeo-placed-stripe-sleevless-cotton-sweater/8373018",
+   "imgCut": "cut/us-sim-weekend-max-mara-trofeo-sweater.webp",
+   "imgCutDe": "https://n.nordstrommedia.com/it/abc2d2fc-9ed3-4668-a026-f006f88e47bd.jpeg"
+  },
+  {
+   "id": "us-sim-diane-von-furstenberg-piper-turtle",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Top de cuello alto Piper",
+   "nombreEn": "Piper turtleneck top",
+   "categoria": "top",
+   "color": "negro",
+   "precioAntes": "$328",
+   "precio": "$64.99",
+   "precioEUR": 56,
+   "precios": {
+    "us": {
+     "precio": "$64.99",
+     "antes": "$328",
+     "eur": 56,
+     "link": "https://shop.simon.com/products/diane-von-furstenberg-piper-turtleneck-top-1"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/diane-von-furstenberg-piper-turtleneck-top-1",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/b24cf8a2a9f840b78f57a6fb9abf427f.jpg?v=1789750220",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Diane von Furstenberg Piper turtleneck top Shop Simon",
+   "tallas": [
+    "XL",
+    "XXS",
+    "XS",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rebecca-taylor-phillipa-check-butt",
+   "marca": "Rebecca Taylor",
+   "nombre": "Minifalda de cuadros vichy Phillipa",
+   "nombreEn": "Phillipa check wool-blend mini skirt",
+   "categoria": "falda",
+   "color": "blanco y negro",
+   "precioAntes": "$390",
+   "precio": "$50.98",
+   "precioEUR": 44,
+   "precios": {
+    "us": {
+     "precio": "$50.98",
+     "antes": "$390",
+     "eur": 44,
+     "link": "https://shop.simon.com/products/rebecca-taylor-phillipa-check-button-front-wool-blend-mini-skirt"
+    }
+   },
+   "descuento": "-87%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rebecca-taylor-phillipa-check-button-front-wool-blend-mini-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9e15cd29579442108f09134261dd3d58.jpg?v=1774306578",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Rebecca Taylor Phillipa check wool-blend mini skirt Shop Simon",
+   "tallas": [
+    "US 0 (XS)",
+    "US 8 (M)",
+    "US 00 (XXS)",
+    "US 10 (M)",
+    "US 6 (S)",
+    "US 4 (S)",
+    "US 2 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-reiss-elise-wool-blend-mini-skirt",
+   "marca": "Reiss",
+   "nombre": "Minifalda de lana Elise",
+   "nombreEn": "Elise wool-blend mini skirt",
+   "categoria": "falda",
+   "color": "azul marino",
+   "precioAntes": "$190",
+   "precio": "$37.99",
+   "precioEUR": 33,
+   "precios": {
+    "us": {
+     "precio": "$37.99",
+     "antes": "$190",
+     "eur": 33,
+     "link": "https://shop.simon.com/products/reiss-elise-wool-blend-mini-skirt-1"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/reiss-elise-wool-blend-mini-skirt-1",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/11b44353c88e43239b5d3f9be01ff54d.jpg?v=1778033533",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Reiss Elise wool-blend mini skirt Shop Simon",
+   "tallas": [
+    "UK 16 (L)",
+    "UK 10 (S)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-marimekko-splitti-helvi-skirt",
+   "marca": "Marimekko",
+   "nombre": "Falda de rayas Splitti Helvi",
+   "nombreEn": "Splitti Helvi skirt",
+   "categoria": "falda",
+   "color": "azul multicolor",
+   "precioAntes": "$185",
+   "precio": "$31.99",
+   "precioEUR": 28,
+   "precios": {
+    "us": {
+     "precio": "$31.99",
+     "antes": "$185",
+     "eur": 28,
+     "link": "https://shop.simon.com/products/marimekko-splitti-helvi-skirt"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/marimekko-splitti-helvi-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1309/1907/files/095054-581_X383485_160_1750305792.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Marimekko Splitti Helvi skirt Shop Simon",
+   "tallas": [
+    "XL",
+    "S",
+    "L",
+    "XS",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgFuente": "https://designhousevancouver.com/products/splitti-helvi-skirt",
+   "imgCut": "cut/us-sim-marimekko-splitti-helvi-skirt.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/1309/1907/files/095054-581_X383485_160_1750305792.jpg"
+  },
+  {
+   "id": "us-sim-weekend-max-mara-calia-jersey-wool",
+   "marca": "Weekend Max Mara",
+   "nombre": "Falda de punto de lana Calia",
+   "nombreEn": "Calia jersey wool skirt",
+   "categoria": "falda",
+   "color": "gris",
+   "precioAntes": "$265",
+   "precio": "$58.99",
+   "precioEUR": 51,
+   "precios": {
+    "us": {
+     "precio": "$58.99",
+     "antes": "$265",
+     "eur": 51,
+     "link": "https://shop.simon.com/products/weekend-max-mara-calia-jersey-wool-skirt"
+    }
+   },
+   "descuento": "-78%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/weekend-max-mara-calia-jersey-wool-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6219e731c5f64dac808c8d400bb429f8.jpg?v=1787637134",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Weekend Max Mara Calia jersey wool skirt Shop Simon",
+   "tallas": [
+    "M",
+    "L",
+    "S",
+    "XS",
+    "XL"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rag-bone-elvy-tweed-blazer-1",
+   "marca": "rag & bone",
+   "nombre": "Blazer de tweed Elvy",
+   "nombreEn": "Elvy tweed blazer",
+   "categoria": "chaqueta",
+   "color": "gris malva",
+   "precioAntes": "$598",
+   "precio": "$104.98",
+   "precioEUR": 90,
+   "precios": {
+    "us": {
+     "precio": "$104.98",
+     "antes": "$598",
+     "eur": 90,
+     "link": "https://shop.simon.com/products/rag-bone-elvy-tweed-blazer-1"
+    }
+   },
+   "descuento": "-82%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-elvy-tweed-blazer-1",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/9c983518dbfb4fe9abe853ab3fad94b8.jpg?v=1773104665",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "rag & bone Elvy tweed blazer Shop Simon",
+   "tallas": [
+    "US 14 (L)",
+    "US 0 (XS)",
+    "US 4 (S)",
+    "US 2 (XS)",
+    "US 6 (S)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-theory-cropped-gingham-jacket",
+   "marca": "Theory",
+   "nombre": "Chaqueta corta de vichy",
+   "nombreEn": "Cropped gingham jacket",
+   "categoria": "chaqueta",
+   "color": "gris",
+   "precioAntes": "$475",
+   "precio": "$93.98",
+   "precioEUR": 81,
+   "precios": {
+    "us": {
+     "precio": "$93.98",
+     "antes": "$475",
+     "eur": 81,
+     "link": "https://shop.simon.com/products/theory-cropped-gingham-jacket"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/theory-cropped-gingham-jacket",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d2816e0a8f33429e87a89a6bb3a54df0.jpg?v=1765585671",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Theory Cropped gingham jacket Shop Simon",
+   "tallas": [
+    "US 12 (L)",
+    "US 10 (M)",
+    "US 4 (S)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-lagence-marie-double-breasted-blaz",
+   "marca": "L'AGENCE",
+   "nombre": "Blazer cruzado estampado Marie",
+   "nombreEn": "Marie double-breasted blazer",
+   "categoria": "chaqueta",
+   "color": "turquesa multicolor",
+   "precioAntes": "$675",
+   "precio": "$109.98",
+   "precioEUR": 95,
+   "precios": {
+    "us": {
+     "precio": "$109.98",
+     "antes": "$675",
+     "eur": 95,
+     "link": "https://shop.simon.com/products/lagence-marie-double-breasted-blazer"
+    }
+   },
+   "descuento": "-84%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/lagence-marie-double-breasted-blazer",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/8657c0c9d9b64b62b75ef27d4f4fee62.jpg?v=1771373783",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "L'AGENCE Marie double-breasted blazer Shop Simon",
+   "tallas": [
+    "US 2 (XS)",
+    "US 0 (XS)",
+    "US 4 (S)",
+    "US 00 (XXS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-reiss-orianna-cropped-wool-blend-b",
+   "marca": "Reiss",
+   "nombre": "Blazer corto de lana Orianna",
+   "nombreEn": "Orianna cropped wool-blend blazer",
+   "categoria": "chaqueta",
+   "color": "marrón",
+   "precioAntes": "$395",
+   "precio": "$75.99",
+   "precioEUR": 65,
+   "precios": {
+    "us": {
+     "precio": "$75.99",
+     "antes": "$395",
+     "eur": 65,
+     "link": "https://shop.simon.com/products/reiss-orianna-cropped-wool-blend-blazer"
+    }
+   },
+   "descuento": "-81%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/reiss-orianna-cropped-wool-blend-blazer",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/ae98cd0860364720897d857a53e2579c.jpg?v=1786659990",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Reiss Orianna cropped wool-blend blazer Shop Simon",
+   "tallas": [
+    "UK 18 (L)",
+    "UK 16 (L)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rag-bone-sadie-jacquard-blazer",
+   "marca": "rag & bone",
+   "nombre": "Blazer de jacquard Sadie",
+   "nombreEn": "Sadie jacquard blazer",
+   "categoria": "chaqueta",
+   "color": "beige",
+   "precioAntes": "$598",
+   "precio": "$86.98",
+   "precioEUR": 75,
+   "precios": {
+    "us": {
+     "precio": "$86.98",
+     "antes": "$598",
+     "eur": 75,
+     "link": "https://shop.simon.com/products/rag-bone-sadie-jacquard-blazer"
+    }
+   },
+   "descuento": "-85%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-sadie-jacquard-blazer",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/c5980bea81c24d7fa843228dc7c2e1c3.jpg?v=1756891260",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "rag & bone Sadie jacquard blazer Shop Simon",
+   "tallas": [
+    "US 8 (M)",
+    "US 4 (S)",
+    "US 0 (XS)",
+    "US 2 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-cinq-a-sept-sketchbook-canyon-jack",
+   "marca": "Cinq à Sept",
+   "nombre": "Chaqueta estampada Sketchbook Canyon",
+   "nombreEn": "Sketchbook Canyon jacket",
+   "categoria": "chaqueta",
+   "color": "azul y blanco",
+   "precioAntes": "$495",
+   "precio": "$84.98",
+   "precioEUR": 73,
+   "precios": {
+    "us": {
+     "precio": "$84.98",
+     "antes": "$495",
+     "eur": 73,
+     "link": "https://shop.simon.com/products/cinq-a-sept-sketchbook-canyon-jacket"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/cinq-a-sept-sketchbook-canyon-jacket",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/20a3114cd6b04e9584c1f9f5beaaf77e.jpg?v=1768260868",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Cinq à Sept Sketchbook Canyon jacket Shop Simon",
+   "tallas": [
+    "US 2 (XS)",
+    "US 00 (XXS)",
+    "US 0 (XS)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rag-bone-jennie-wool-trench-coat",
+   "marca": "rag & bone",
+   "nombre": "Gabardina de lana Jennie",
+   "nombreEn": "Jennie wool trench coat",
+   "categoria": "abrigo",
+   "color": "gris",
+   "precioAntes": "$1298",
+   "precio": "$188.99",
+   "precioEUR": 163,
+   "precios": {
+    "us": {
+     "precio": "$188.99",
+     "antes": "$1298",
+     "eur": 163,
+     "link": "https://shop.simon.com/products/rag-bone-jennie-wool-trench-coat"
+    }
+   },
+   "descuento": "-85%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-jennie-wool-trench-coat",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/6883eb4d039c48d38c1c92f54ee1f2ea.jpg?v=1761610695",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "rag & bone Jennie wool trench coat Shop Simon",
+   "tallas": [
+    "S"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-triarchy-nicola-cropped-trench-coa",
+   "marca": "Triarchy",
+   "nombre": "Gabardina corta Nicola",
+   "nombreEn": "Nicola cropped trench coat",
+   "categoria": "abrigo",
+   "color": "camel",
+   "precioAntes": "$685",
+   "precio": "$116.98",
+   "precioEUR": 101,
+   "precios": {
+    "us": {
+     "precio": "$116.98",
+     "antes": "$685",
+     "eur": 101,
+     "link": "https://shop.simon.com/products/triarchy-nicola-cropped-trench-coat"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/triarchy-nicola-cropped-trench-coat",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/53bbaedb19e6410abd74492ccc4e23d2.jpg?v=1758323439",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Triarchy Nicola cropped trench coat Shop Simon",
+   "tallas": [
+    "S",
+    "L",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-kinsley-coat-in-charcoal",
+   "marca": "Rails",
+   "nombre": "Chaqueta de lana Kinsley",
+   "nombreEn": "Kinsley coat",
+   "categoria": "chaqueta",
+   "color": "gris marengo",
+   "precioAntes": "$298",
+   "precio": "$125",
+   "precioEUR": 108,
+   "precios": {
+    "us": {
+     "precio": "$125",
+     "antes": "$298",
+     "eur": 108,
+     "link": "https://shop.simon.com/products/kinsley-coat-in-charcoal"
+    }
+   },
+   "descuento": "-58%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/kinsley-coat-in-charcoal",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cab868a8e06149eb89f16547511434ce.jpg?v=1762899375",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Rails Kinsley coat Shop Simon",
+   "tallas": [
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCut": "cut/us-sim-kinsley-coat-in-charcoal.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/cab868a8e06149eb89f16547511434ce.jpg?v=1762899375"
+  },
+  {
+   "id": "us-sim-maje-tweed-trench-coat",
+   "marca": "Maje",
+   "nombre": "Gabardina de tweed",
+   "nombreEn": "Tweed trench coat",
+   "categoria": "abrigo",
+   "color": "negro",
+   "precioAntes": "$685",
+   "precio": "$227.99",
+   "precioEUR": 196,
+   "precios": {
+    "us": {
+     "precio": "$227.99",
+     "antes": "$685",
+     "eur": 196,
+     "link": "https://shop.simon.com/products/maje-tweed-trench-coat"
+    }
+   },
+   "descuento": "-67%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/maje-tweed-trench-coat",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/5370cd0a01de4af9ad8e5fae4b8d3bda.jpg?v=1761092445",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Maje Tweed trench coat Shop Simon",
+   "tallas": [
+    "EU 36 (S)"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-lafayette-148-new-york-oversized-s",
+   "marca": "Lafayette 148 New York",
+   "nombre": "Abrigo amplio de cuadros",
+   "nombreEn": "Oversized swing coat",
+   "categoria": "abrigo",
+   "color": "beige",
+   "precioAntes": "$1898",
+   "precio": "$237.98",
+   "precioEUR": 205,
+   "precios": {
+    "us": {
+     "precio": "$237.98",
+     "antes": "$1898",
+     "eur": 205,
+     "link": "https://shop.simon.com/products/lafayette-148-new-york-oversized-swing-coat"
+    }
+   },
+   "descuento": "-87%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/lafayette-148-new-york-oversized-swing-coat",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/2967e275d1624a89957e36ff41c89a45.jpg?v=1754603156",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Lafayette 148 New York Oversized swing coat Shop Simon",
+   "tallas": [
+    "XS"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-one-ulla-johnson-ines-jersey-top-in-ga",
+   "marca": "Ulla Johnson",
+   "nombre": "Top sin mangas estampado Ines",
+   "nombreEn": "Ines jersey top in Gardenia",
+   "categoria": "top",
+   "color": "azul lavanda",
+   "precioAntes": "$170",
+   "precio": "$25",
+   "precioEUR": 22,
+   "precios": {
+    "us": {
+     "precio": "$25",
+     "antes": "$170",
+     "eur": 22,
+     "link": "https://shoponeonline.com/products/ulla-johnson-ines-jersey-top-in-gardenia"
+    }
+   },
+   "descuento": "-85%",
+   "tienda": "Shop One",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shoponeonline.com/products/ulla-johnson-ines-jersey-top-in-gardenia",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/ines.gardenia.png?v=1780111065",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Ines jersey top in Gardenia Shop One",
+   "tallas": [
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCut": "cut/us-one-ulla-johnson-ines-jersey-top-in-ga.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/ines.gardenia.png?v=1780111065"
+  },
+  {
+   "id": "us-one-staud-federico-tank-in-pool-stripe",
+   "marca": "STAUD",
+   "nombre": "Top de tirantes de rayas Federico",
+   "nombreEn": "Federico tank in Pool Stripe",
+   "categoria": "top",
+   "color": "azul agua",
+   "precioAntes": "$185",
+   "precio": "$25",
+   "precioEUR": 22,
+   "precios": {
+    "us": {
+     "precio": "$25",
+     "antes": "$185",
+     "eur": 22,
+     "link": "https://shoponeonline.com/products/staud-federico-tank-in-pool-stripe"
+    }
+   },
+   "descuento": "-86%",
+   "tienda": "Shop One",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shoponeonline.com/products/staud-federico-tank-in-pool-stripe",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/Screenshot2026-03-18at10.41.46PM.png?v=1773888208",
+   "foto": "producto",
+   "estampado": true,
+   "q": "STAUD Federico tank in Pool Stripe Shop One",
+   "tallas": [
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCut": "cut/us-one-staud-federico-tank-in-pool-stripe.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/Screenshot2026-03-18at10.41.46PM.png?v=1773888208"
+  },
+  {
+   "id": "us-one-ulla-johnson-soffia-mini-dress-in",
+   "marca": "Ulla Johnson",
+   "nombre": "Vestido corto estampado Soffia",
+   "nombreEn": "Soffia mini dress in Zinnia",
+   "categoria": "vestido",
+   "color": "azul",
+   "precioAntes": "$450",
+   "precio": "$100",
+   "precioEUR": 86,
+   "precios": {
+    "us": {
+     "precio": "$100",
+     "antes": "$450",
+     "eur": 86,
+     "link": "https://shoponeonline.com/products/ulla-johnson-soffia-mini-dress-in-zinnia"
+    }
+   },
+   "descuento": "-78%",
+   "tienda": "Shop One",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shoponeonline.com/products/ulla-johnson-soffia-mini-dress-in-zinnia",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/soffia.zinnia.png?v=1780112520",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Soffia mini dress in Zinnia Shop One",
+   "tallas": [
+    "6"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero",
+   "imgCut": "cut/us-one-ulla-johnson-soffia-mini-dress-in.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/soffia.zinnia.png?v=1780112520"
+  },
+  {
+   "id": "us-one-hunter-bell-bay-skirt-in-bermuda-t",
+   "marca": "Hunter Bell",
+   "nombre": "Falda cruzada de toile Bay",
+   "nombreEn": "Bay skirt in Bermuda Toile",
+   "categoria": "falda",
+   "color": "azul marino y blanco",
+   "precioAntes": "$395",
+   "precio": "$237",
+   "precioEUR": 204,
+   "precios": {
+    "us": {
+     "precio": "$237",
+     "antes": "$395",
+     "eur": 204,
+     "link": "https://shoponeonline.com/products/hunter-bell-bay-skirt-in-bermuda-toile"
+    }
+   },
+   "descuento": "-40%",
+   "tienda": "Shop One",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shoponeonline.com/products/hunter-bell-bay-skirt-in-bermuda-toile",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/bay.bermuda.png?v=1781822065",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Hunter Bell Bay skirt in Bermuda Toile Shop One",
+   "tallas": [
+    "2",
+    "8"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero",
+   "imgCut": "cut/us-one-hunter-bell-bay-skirt-in-bermuda-t.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/bay.bermuda.png?v=1781822065"
+  },
+  {
+   "id": "us-one-xirena-lexi-shirt-in-citrine",
+   "marca": "Xirena",
+   "nombre": "Camisa de manga corta Lexi",
+   "nombreEn": "Lexi shirt in Citrine",
+   "categoria": "top",
+   "color": "amarillo limón",
+   "precioAntes": "$210",
+   "precio": "$126",
+   "precioEUR": 108,
+   "precios": {
+    "us": {
+     "precio": "$126",
+     "antes": "$210",
+     "eur": 108,
+     "link": "https://shoponeonline.com/products/xirena-lexi-shirt-in-citrine"
+    }
+   },
+   "descuento": "-40%",
+   "tienda": "Shop One",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shoponeonline.com/products/xirena-lexi-shirt-in-citrine",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/lexi.citrine.png?v=1780337298",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Xirena Lexi shirt in Citrine Shop One",
+   "tallas": [
+    "S"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCut": "cut/us-one-xirena-lexi-shirt-in-citrine.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/lexi.citrine.png?v=1780337298"
+  },
+  {
+   "id": "us-one-sea-wilhelmina-skirt-in-blue",
+   "marca": "Sea",
+   "nombre": "Falda midi bordada Wilhelmina",
+   "nombreEn": "Wilhelmina skirt in Blue",
+   "categoria": "falda",
+   "color": "azul",
+   "precioAntes": "$495",
+   "precio": "$297",
+   "precioEUR": 255,
+   "precios": {
+    "us": {
+     "precio": "$297",
+     "antes": "$495",
+     "eur": 255,
+     "link": "https://shoponeonline.com/products/sea-wilhelmina-skirt-in-blue"
+    }
+   },
+   "descuento": "-40%",
+   "tienda": "Shop One",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shoponeonline.com/products/sea-wilhelmina-skirt-in-blue",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/wilhelminaskirt.blue.png?v=1786539127",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Sea Wilhelmina skirt in Blue Shop One",
+   "tallas": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCut": "cut/us-one-sea-wilhelmina-skirt-in-blue.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0372/2946/1639/files/wilhelminaskirt.blue.png?v=1786539127"
+  },
+  {
+   "id": "us-ham-thea-top-in-black-white",
+   "marca": "Isabel Marant Étoile",
+   "nombre": "Camiseta de tirantes Thea",
+   "nombreEn": "Thea top",
+   "categoria": "top",
+   "color": "gris jaspeado",
+   "precioAntes": "$195",
+   "precio": "$98",
+   "precioEUR": 84,
+   "precios": {
+    "us": {
+     "precio": "$98",
+     "antes": "$195",
+     "eur": 84,
+     "link": "https://www.hampdenclothing.com/products/thea-top-in-black-white"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/thea-top-in-black-white",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/c8ac7d73isabel-marant-thea-top-in-black-white.jpg?v=1781710817",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Isabel Marant Étoile Thea top Hampden Clothing",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/c8ac7d73isabel-marant-thea-top-in-black-white.jpg?v=1781710817",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-ham-brady-tee-in-french-blue-off-white",
+   "marca": "Nili Lotan",
+   "nombre": "Camiseta de rayas Brady",
+   "nombreEn": "Brady tee in French Blue stripe",
+   "categoria": "top",
+   "color": "azul y crudo",
+   "precioAntes": "$250",
+   "precio": "$125",
+   "precioEUR": 108,
+   "precios": {
+    "us": {
+     "precio": "$125",
+     "antes": "$250",
+     "eur": 108,
+     "link": "https://www.hampdenclothing.com/products/brady-tee-in-french-blue-off-white-stripe"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/brady-tee-in-french-blue-off-white-stripe",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/dd98443bnili-lotan-brady-tee-in-french-blue-off-white-stripe.jpg?v=1781710822",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Nili Lotan Brady tee in French Blue stripe Hampden Clothing",
+   "tallas": [
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/dd98443bnili-lotan-brady-tee-in-french-blue-off-white-stripe.jpg?v=1781710822",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-ham-marta-mini-skirt-in-carob",
+   "marca": "Apiece Apart",
+   "nombre": "Minifalda de pana Marta",
+   "nombreEn": "Marta mini skirt in Carob",
+   "categoria": "falda",
+   "color": "marrón",
+   "precioAntes": "$325",
+   "precio": "$163",
+   "precioEUR": 140,
+   "precios": {
+    "us": {
+     "precio": "$163",
+     "antes": "$325",
+     "eur": 140,
+     "link": "https://www.hampdenclothing.com/products/marta-mini-skirt-in-carob"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/marta-mini-skirt-in-carob",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/e95cb120apiece-apart-marta-mini-skirt-in-carob.jpg?v=1780677667",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Apiece Apart Marta mini skirt in Carob Hampden Clothing",
+   "tallas": [
+    "0",
+    "2"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/e95cb120apiece-apart-marta-mini-skirt-in-carob.jpg?v=1780677667",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-ham-pantry-stripe-wrap-dress-in-proven",
+   "marca": "Toast",
+   "nombre": "Vestido cruzado de rayas Pantry",
+   "nombreEn": "Pantry stripe wrap dress",
+   "categoria": "vestido",
+   "color": "azul y burdeos",
+   "precioAntes": "$430",
+   "precio": "$215",
+   "precioEUR": 185,
+   "precios": {
+    "us": {
+     "precio": "$215",
+     "antes": "$430",
+     "eur": 185,
+     "link": "https://www.hampdenclothing.com/products/pantry-stripe-wrap-dress-in-provence-blue"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/pantry-stripe-wrap-dress-in-provence-blue",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/5c5b396btoast-pantry-stripe-wrap-dress-in-provence-blue.jpg?v=1772552654",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Toast Pantry stripe wrap dress Hampden Clothing",
+   "tallas": [
+    "8 / 4 US"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/5c5b396btoast-pantry-stripe-wrap-dress-in-provence-blue.jpg?v=1772552654",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-ham-organic-tartan-elasticated-loose-p",
+   "marca": "Forte Forte",
+   "nombre": "Pantalón amplio de cuadros",
+   "nombreEn": "Organic tartan loose pants",
+   "categoria": "bottom",
+   "color": "crudo",
+   "precioAntes": "$610",
+   "precio": "$305",
+   "precioEUR": 262,
+   "precios": {
+    "us": {
+     "precio": "$305",
+     "antes": "$610",
+     "eur": 262,
+     "link": "https://www.hampdenclothing.com/products/organic-tartan-elasticated-loose-pants-in-lattementa"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/organic-tartan-elasticated-loose-pants-in-lattementa",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/b1618153forte-organic-tartan-elasticated-loose-pants-in-lattementa.jpg?v=1777405302",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Forte Forte Organic tartan loose pants Hampden Clothing",
+   "tallas": [
+    "2 / M",
+    "3 / L",
+    "4 / XL"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/b1618153forte-organic-tartan-elasticated-loose-pants-in-lattementa.jpg?v=1777405302",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-ham-selvia-shirt-in-blue",
+   "marca": "Isabel Marant Étoile",
+   "nombre": "Camisa de rayas finas Selvia",
+   "nombreEn": "Selvia shirt",
+   "categoria": "top",
+   "color": "azul",
+   "precioAntes": "$390",
+   "precio": "$195",
+   "precioEUR": 168,
+   "precios": {
+    "us": {
+     "precio": "$195",
+     "antes": "$390",
+     "eur": 168,
+     "link": "https://www.hampdenclothing.com/products/selvia-shirt-in-blue"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/selvia-shirt-in-blue",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/6dc582c9isabel-selvia-shirt-in-blue.jpg?v=1781206847",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Isabel Marant Étoile Selvia shirt Hampden Clothing",
+   "tallas": [
+    "36 / 4 US",
+    "38 / 6 US"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/6dc582c9isabel-selvia-shirt-in-blue.jpg?v=1781206847",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-ham-vivianne-cotton-midi-dress-in-kell",
+   "marca": "SIMKHAI",
+   "nombre": "Vestido largo de algodón Vivianne",
+   "nombreEn": "Vivianne cotton midi dress",
+   "categoria": "vestido",
+   "color": "verde",
+   "precioAntes": "$575",
+   "precio": "$288",
+   "precioEUR": 248,
+   "precios": {
+    "us": {
+     "precio": "$288",
+     "antes": "$575",
+     "eur": 248,
+     "link": "https://www.hampdenclothing.com/products/vivianne-cotton-midi-dress-in-kelly-green"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Hampden Clothing",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.hampdenclothing.com/products/vivianne-cotton-midi-dress-in-kelly-green",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/ccccb73dsimkhai-vivianne-cotton-midi-dress-in-kelly-green.jpg?v=1781109627",
+   "foto": "producto",
+   "estampado": false,
+   "q": "SIMKHAI Vivianne cotton midi dress Hampden Clothing",
+   "tallas": [
+    "0",
+    "6",
+    "8"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0081/4425/7075/files/ccccb73dsimkhai-vivianne-cotton-midi-dress-in-kelly-green.jpg?v=1781109627",
+   "imgCutMal": true
+  },
+  {
+   "id": "us-spl-jacob-pant-ecru",
+   "marca": "Alexis",
+   "nombre": "Pantalón ancho Jacob",
+   "nombreEn": "Jacob pant",
+   "categoria": "bottom",
+   "color": "crudo",
+   "precioAntes": "$465",
+   "precio": "$95",
+   "precioEUR": 82,
+   "precios": {
+    "us": {
+     "precio": "$95",
+     "antes": "$465",
+     "eur": 82,
+     "link": "https://shopsplash.com/products/jacob-pant-ecru"
+    }
+   },
+   "descuento": "-80%",
+   "tienda": "Shop Splash",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shopsplash.com/products/jacob-pant-ecru",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0505/3638/2648/files/2_a0aa148c-4778-46a4-960c-a3374d50b105.jpg?v=1758807597",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Alexis Jacob pant Shop Splash",
+   "tallas": [
+    "XS",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-spl-solana-maxi-dress-lola-polka-dot-c",
+   "marca": "Faithfull the Brand",
+   "nombre": "Vestido largo de lunares Solana",
+   "nombreEn": "Solana maxi dress Lola Polka Dot",
+   "categoria": "vestido",
+   "color": "crema y negro",
+   "precioAntes": "$400",
+   "precio": "$150",
+   "precioEUR": 129,
+   "precios": {
+    "us": {
+     "precio": "$150",
+     "antes": "$400",
+     "eur": 129,
+     "link": "https://shopsplash.com/products/solana-maxi-dress-lola-polka-dot-cream-black"
+    }
+   },
+   "descuento": "-62%",
+   "tienda": "Shop Splash",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shopsplash.com/products/solana-maxi-dress-lola-polka-dot-cream-black",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0505/3638/2648/files/SolanaMaxiDressLolaPolkaDotCreamBlack3.jpg?v=1780408344",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Faithfull the Brand Solana maxi dress Lola Polka Dot Shop Splash",
+   "tallas": [
+    "S",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "imgCut": "cut/us-spl-solana-maxi-dress-lola-polka-dot-c.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0505/3638/2648/files/SolanaMaxiDressLolaPolkaDotCreamBlack3.jpg?v=1780408344"
+  },
+  {
+   "id": "us-stb-alex-mill-womens-jo-shirt",
+   "marca": "Alex Mill",
+   "nombre": "Camisa de popelín Jo",
+   "nombreEn": "Jo poplin shirt",
+   "categoria": "top",
+   "color": "azul claro",
+   "precioAntes": "$145",
+   "precio": "$35.90",
+   "precioEUR": 31,
+   "precios": {
+    "us": {
+     "precio": "$35.90",
+     "antes": "$145",
+     "eur": 31,
+     "link": "https://www.saintbernard.com/products/alex-mill-womens-jo-shirt"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/alex-mill-womens-jo-shirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/220-WS086-2156xCALMBLUExPrimary_202168232.jpg?v=1787204624",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Alex Mill Jo poplin shirt Saint Bernard",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-stb-velvet-womens-callisto-top",
+   "marca": "Velvet by Graham & Spencer",
+   "nombre": "Blusa estampada Callisto",
+   "nombreEn": "Callisto top",
+   "categoria": "top",
+   "color": "naranja y amarillo",
+   "precioAntes": "$145",
+   "precio": "$57.90",
+   "precioEUR": 50,
+   "precios": {
+    "us": {
+     "precio": "$57.90",
+     "antes": "$145",
+     "eur": 50,
+     "link": "https://www.saintbernard.com/products/velvet-womens-callisto-top"
+    }
+   },
+   "descuento": "-60%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/velvet-womens-callisto-top",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/CALLISTO07xPAPAYAxPrimary_194917117.jpg?v=1779946575",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Velvet by Graham & Spencer Callisto top Saint Bernard",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-stb-maria-de-la-orden-womens-aleria-sh",
+   "marca": "Maria de la Orden",
+   "nombre": "Camisa estampada Aleria",
+   "nombreEn": "Aleria shirt",
+   "categoria": "top",
+   "color": "marrón y crudo",
+   "precioAntes": "$235",
+   "precio": "$54.90",
+   "precioEUR": 47,
+   "precios": {
+    "us": {
+     "precio": "$54.90",
+     "antes": "$235",
+     "eur": 47,
+     "link": "https://www.saintbernard.com/products/maria-de-la-orden-womens-aleria-shirt"
+    }
+   },
+   "descuento": "-77%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/maria-de-la-orden-womens-aleria-shirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/Aleria_ShirtxBROWNSTRIPESxPrimary_191347300.jpg?v=1776406474",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Maria de la Orden Aleria shirt Saint Bernard",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-stb-betro-simone-womens-anouk-utility",
+   "marca": "Betro Simone",
+   "nombre": "Pantalón utility Anouk",
+   "nombreEn": "Anouk utility pants",
+   "categoria": "bottom",
+   "color": "azul marino",
+   "precioAntes": "$248",
+   "precio": "$61.90",
+   "precioEUR": 53,
+   "precios": {
+    "us": {
+     "precio": "$61.90",
+     "antes": "$248",
+     "eur": 53,
+     "link": "https://www.saintbernard.com/products/betro-simone-womens-anouk-utility-pant"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/betro-simone-womens-anouk-utility-pant",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/BP6TW001xNAVYxPrimary_202068569.jpg?v=1787117917",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Betro Simone Anouk utility pants Saint Bernard",
+   "tallas": [
+    "25",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-stb-nicholas-womens-erica-wide-leg-pan",
+   "marca": "Nicholas",
+   "nombre": "Pantalón ancho Erica",
+   "nombreEn": "Erica wide-leg pants",
+   "categoria": "bottom",
+   "color": "azul cielo",
+   "precioAntes": "$378",
+   "precio": "$93.90",
+   "precioEUR": 81,
+   "precios": {
+    "us": {
+     "precio": "$93.90",
+     "antes": "$378",
+     "eur": 81,
+     "link": "https://www.saintbernard.com/products/nicholas-womens-erica-wide-leg-pant"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/nicholas-womens-erica-wide-leg-pant",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/S26P0797LxSKYxPrimary_193256329.jpg?v=1778305303",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Nicholas Erica wide-leg pants Saint Bernard",
+   "tallas": [
+    "0",
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-stb-essentiel-antwerp-womens-jaelyn-mi",
+   "marca": "Essentiel Antwerp",
+   "nombre": "Falda midi Jaelyn",
+   "nombreEn": "Jaelyn midi skirt",
+   "categoria": "falda",
+   "color": "lila",
+   "precioAntes": "$330",
+   "precio": "$81.90",
+   "precioEUR": 70,
+   "precios": {
+    "us": {
+     "precio": "$81.90",
+     "antes": "$330",
+     "eur": 70,
+     "link": "https://www.saintbernard.com/products/essentiel-antwerp-womens-jaelyn-midi-skirt"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/essentiel-antwerp-womens-jaelyn-midi-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/JAELYNxBABYGRAPExPrimary_192402092.jpg?v=1777441124",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Essentiel Antwerp Jaelyn midi skirt Saint Bernard",
+   "tallas": [
+    "32",
+    "40"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-stb-guest-in-residence-womens-gingham",
+   "marca": "Guest in Residence",
+   "nombre": "Falda plisada de vichy",
+   "nombreEn": "Gingham pleated skirt",
+   "categoria": "falda",
+   "color": "azul y blanco",
+   "precioAntes": "$295",
+   "precio": "$72.90",
+   "precioEUR": 63,
+   "precios": {
+    "us": {
+     "precio": "$72.90",
+     "antes": "$295",
+     "eur": 63,
+     "link": "https://www.saintbernard.com/products/guest-in-residence-womens-gingham-pleated-skirt"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/guest-in-residence-womens-gingham-pleated-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/W42022AFxPOOLCREAMxPrimary_189452773.jpg?v=1774505862",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Guest in Residence Gingham pleated skirt Saint Bernard",
+   "tallas": [
+    "S",
+    "M"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-stb-sir-womens-marais-trouser",
+   "marca": "SIR.",
+   "nombre": "Pantalón con banda Marais",
+   "nombreEn": "Marais trousers",
+   "categoria": "bottom",
+   "color": "marrón",
+   "precioAntes": "$460",
+   "precio": "$114.90",
+   "precioEUR": 99,
+   "precios": {
+    "us": {
+     "precio": "$114.90",
+     "antes": "$460",
+     "eur": 99,
+     "link": "https://www.saintbernard.com/products/sir-womens-marais-trouser"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/sir-womens-marais-trouser",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/SIR126-5005xMETROxPrimary_192437923.jpg?v=1777441140",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "SIR. Marais trousers Saint Bernard",
+   "tallas": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-stb-velvet-womens-vivian-dress",
+   "marca": "Velvet by Graham & Spencer",
+   "nombre": "Vestido corto de lino Vivian",
+   "nombreEn": "Vivian dress",
+   "categoria": "vestido",
+   "color": "amarillo",
+   "precioAntes": "$260",
+   "precio": "$64.90",
+   "precioEUR": 56,
+   "precios": {
+    "us": {
+     "precio": "$64.90",
+     "antes": "$260",
+     "eur": 56,
+     "link": "https://www.saintbernard.com/products/velvet-womens-vivian-dress"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/velvet-womens-vivian-dress",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/VIVIAN07xLEMONDROPxPrimary_189042291.jpg?v=1774073527",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Velvet by Graham & Spencer Vivian dress Saint Bernard",
+   "tallas": [
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-ss-white-marietta-coat",
+   "marca": "Gimaguas",
+   "nombre": "Abrigo Marietta",
+   "nombreEn": "Marietta coat",
+   "categoria": "abrigo",
+   "color": "blanco",
+   "precioAntes": "$455",
+   "precio": "$228",
+   "precioEUR": 196,
+   "precios": {
+    "us": {
+     "precio": "$228",
+     "antes": "$455",
+     "eur": 196,
+     "link": "https://www.ssense.com/en-us/women/product/gimaguas/white-marietta-coat/19513941"
+    }
+   },
+   "descuento": "-50%",
+   "tienda": "Ssense",
+   "region": "us",
+   "boutique": false,
+   "link": "https://www.ssense.com/en-us/women/product/gimaguas/white-marietta-coat/19513941",
+   "linkVerificado": true,
+   "img": "https://img.ssensemedia.com/images/b_white,g_center,f_auto,q_auto:best/262776F059000_1/gimaguas-white-marietta-coat.jpg",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Gimaguas Marietta coat Ssense",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-ss-beige-belted-jacket",
+   "marca": "A.P.C.",
+   "nombre": "Chaqueta con cinturón",
+   "nombreEn": "Belted jacket",
+   "categoria": "chaqueta",
+   "color": "beige",
+   "precioAntes": "$510",
+   "precio": "$158",
+   "precioEUR": 136,
+   "precios": {
+    "us": {
+     "precio": "$158",
+     "antes": "$510",
+     "eur": 136,
+     "link": "https://www.ssense.com/en-us/women/product/apc/beige-belted-jacket/18655481"
+    }
+   },
+   "descuento": "-69%",
+   "tienda": "Ssense",
+   "region": "us",
+   "boutique": false,
+   "link": "https://www.ssense.com/en-us/women/product/apc/beige-belted-jacket/18655481",
+   "linkVerificado": true,
+   "img": "https://img.ssensemedia.com/images/b_white,g_center,f_auto,q_auto:best/261252F063002_1/apc-beige-belted-jacket.jpg",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "A.P.C. Belted jacket Ssense",
+   "tallas": [
+    "FR 36",
+    "FR 38",
+    "FR 42"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-re-done-crop-boatneck-wool-pullove",
+   "marca": "RE/DONE",
+   "nombre": "Jersey corto de lana de rayas",
+   "nombreEn": "Crop boatneck wool pullover",
+   "categoria": "top",
+   "color": "rojo y negro",
+   "precioAntes": "$395",
+   "precio": "$52.98",
+   "precioEUR": 46,
+   "precios": {
+    "us": {
+     "precio": "$52.98",
+     "antes": "$395",
+     "eur": 46,
+     "link": "https://shop.simon.com/products/re-done-crop-boatneck-wool-pullover"
+    }
+   },
+   "descuento": "-87%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/re-done-crop-boatneck-wool-pullover",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/fcd436c93d044dfb8c5bc92043d2fac3.jpg?v=1776739813",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "RE/DONE Crop boatneck wool pullover Shop Simon",
+   "tallas": [
+    "XS",
+    "L",
+    "M",
+    "S"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-rag-bone-luca-stripe-rib-baby-t-sh",
+   "marca": "rag & bone",
+   "nombre": "Camiseta de canalé de rayas Luca",
+   "nombreEn": "Luca stripe rib baby T-shirt",
+   "categoria": "top",
+   "color": "negro y blanco",
+   "precioAntes": "$178",
+   "precio": "$31.98",
+   "precioEUR": 28,
+   "precios": {
+    "us": {
+     "precio": "$31.98",
+     "antes": "$178",
+     "eur": 28,
+     "link": "https://shop.simon.com/products/rag-bone-luca-stripe-rib-baby-t-shirt"
+    }
+   },
+   "descuento": "-82%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/rag-bone-luca-stripe-rib-baby-t-shirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/97ff621bb740471a9407f222ca6a78c1.jpg?v=1774990667",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "rag & bone Luca stripe rib baby T-shirt Shop Simon",
+   "tallas": [
+    "S",
+    "XXS"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-sim-lagence-solene-mini-skirt",
+   "marca": "L'AGENCE",
+   "nombre": "Minifalda vaquera Solene",
+   "nombreEn": "Solene mini skirt",
+   "categoria": "falda",
+   "color": "verde oliva",
+   "precioAntes": "$245",
+   "precio": "$38.98",
+   "precioEUR": 34,
+   "precios": {
+    "us": {
+     "precio": "$38.98",
+     "antes": "$245",
+     "eur": 34,
+     "link": "https://shop.simon.com/products/lagence-solene-mini-skirt"
+    }
+   },
+   "descuento": "-84%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/lagence-solene-mini-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/0607748d6857413087f6ddf5a2191e0c.jpg?v=1775662495",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "L'AGENCE Solene mini skirt Shop Simon",
+   "tallas": [
+    "33",
+    "31",
+    "30",
+    "29",
+    "32",
+    "28"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-sim-mother-denim-the-candy-stick-maxi",
+   "marca": "MOTHER",
+   "nombre": "Falda vaquera larga The Candy Stick",
+   "nombreEn": "The Candy Stick maxi skirt",
+   "categoria": "falda",
+   "color": "negro",
+   "precioAntes": "$208",
+   "precio": "$37.98",
+   "precioEUR": 33,
+   "precios": {
+    "us": {
+     "precio": "$37.98",
+     "antes": "$208",
+     "eur": 33,
+     "link": "https://shop.simon.com/products/mother-denim-the-candy-stick-maxi-skirt-1"
+    }
+   },
+   "descuento": "-82%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/mother-denim-the-candy-stick-maxi-skirt-1",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/3c119ba693f94450a4843baf6ad6d877_1e051bcd-b8cf-47ec-a894-a3e51fe3fe44.jpg?v=1712116708",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "MOTHER The Candy Stick maxi skirt Shop Simon",
+   "tallas": [
+    "23",
+    "25",
+    "27",
+    "26",
+    "24"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15",
+   "tipoTalla": "vaquero"
+  },
+  {
+   "id": "us-sim-marimekko-pelata-piccolo-skirt",
+   "marca": "Marimekko",
+   "nombre": "Falda de rayas Pelata Piccolo",
+   "nombreEn": "Pelata Piccolo skirt",
+   "categoria": "falda",
+   "color": "burdeos y azul",
+   "precioAntes": "$235",
+   "precio": "$39.99",
+   "precioEUR": 34,
+   "precios": {
+    "us": {
+     "precio": "$39.99",
+     "antes": "$235",
+     "eur": 34,
+     "link": "https://shop.simon.com/products/marimekko-pelata-piccolo-skirt"
+    }
+   },
+   "descuento": "-83%",
+   "tienda": "Shop Simon",
+   "region": "us",
+   "boutique": true,
+   "link": "https://shop.simon.com/products/marimekko-pelata-piccolo-skirt",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0291/4536/6588/files/d4dd5d1a6c7f483aa134aa9bb7a36658.jpg?v=1781583231",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Marimekko Pelata Piccolo skirt Shop Simon",
+   "tallas": [
+    "M",
+    "S"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
+  },
+  {
+   "id": "us-stb-velvet-womens-analyn-top",
+   "marca": "Velvet by Graham & Spencer",
+   "nombre": "Blusa de rayas Analyn",
+   "nombreEn": "Analyn top",
+   "categoria": "top",
+   "color": "amarillo",
+   "precioAntes": "$198",
+   "precio": "$48.90",
+   "precioEUR": 42,
+   "precios": {
+    "us": {
+     "precio": "$48.90",
+     "antes": "$198",
+     "eur": 42,
+     "link": "https://www.saintbernard.com/products/velvet-womens-analyn-top"
+    }
+   },
+   "descuento": "-75%",
+   "tienda": "Saint Bernard",
+   "region": "us",
+   "boutique": true,
+   "link": "https://www.saintbernard.com/products/velvet-womens-analyn-top",
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/1038/6190/files/ANALYN07xYELLOWxPrimary_190142159.jpg?v=1775197279",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Velvet by Graham & Spencer Analyn top Saint Bernard",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "visto": "2026-12-15",
+   "alta": "2026-12-15"
   }
  ]
 }
