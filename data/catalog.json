@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "prendas": [
   {
    "id": "e-nap-staud-bea-patent",
@@ -249,9 +249,9 @@
      "link": "https://www.ssense.com/en-us/women/product/staud/black-silvia-top/16997661"
     },
     "int": {
-     "precio": "$288",
+     "precio": "$275",
      "antes": "$430",
-     "eur": 248,
+     "eur": 236,
      "link": "https://www.ssense.com/en-mx/women/product/staud/black-silvia-top/16997661"
     }
    },
@@ -270,7 +270,7 @@
     "US 10",
     "US 12"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -295,6 +295,12 @@
      "antes": "490 €",
      "eur": 118.0,
      "link": "https://www.ssense.com/en-es/women/product/staud/white-eleanora-blouse/12952921"
+    },
+    "int": {
+     "precio": "$143",
+     "antes": "$510",
+     "eur": 123,
+     "link": "https://www.ssense.com/en-mx/women/product/staud/white-eleanora-blouse/12952921"
     }
    },
    "descuento": "-76%",
@@ -310,7 +316,7 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -331,9 +337,9 @@
      "link": "https://www.ssense.com/en-us/women/product/staud/black-kyra-tank-top/11923191"
     },
     "int": {
-     "precio": "$134",
+     "precio": "$131",
      "antes": "$305",
-     "eur": 115,
+     "eur": 113,
      "link": "https://www.ssense.com/en-mx/women/product/staud/black-kyra-tank-top/11923191"
     }
    },
@@ -350,7 +356,7 @@
    "tallas": [
     "US 10"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -465,7 +471,7 @@
    "tallas": [
     "35"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e1e47dc1-43ba-4133-a99d-faa761bf2b1e_89f0315c-bf33-43a7-8f9d-753902d2cfc8.jpg?v=1783186809",
    "imgCut": "cut/out-ganni-chelsea-red.webp"
@@ -517,7 +523,7 @@
     "41",
     "40"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-buckled-boots.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/57b94497-612f-4b1f-a452-c46879354bac.jpg?v=1783390065"
@@ -538,11 +544,17 @@
      "antes": "595 €",
      "eur": 378.0,
      "link": "https://theoutnet.com/es-es/products/ganni-laces-leather-shoulder-bag-in-black"
+    },
+    "int": {
+     "precio": "$428",
+     "antes": "$759",
+     "eur": 368,
+     "link": "https://theoutnet.com/en-mx/products/ganni-laces-leather-shoulder-bag-in-black"
     }
    },
    "descuento": "-36%",
    "tienda": "The Outnet",
-   "region": "eu",
+   "region": "g",
    "boutique": false,
    "link": "https://theoutnet.com/es-es/products/ganni-laces-leather-shoulder-bag-in-black",
    "linkVerificado": true,
@@ -550,7 +562,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Ganni Laces leather shoulder bag The Outnet",
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-laces-bag.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d3a65a0a-5a41-469e-87bc-a2fa5d297b2b.jpg?v=1783395180"
@@ -571,11 +583,17 @@
      "antes": "795 €",
      "eur": 404.0,
      "link": "https://theoutnet.com/es-es/products/ganni-recycled-leather-shoulder-bag-in-anthracite"
+    },
+    "int": {
+     "precio": "$444",
+     "antes": "$1,014",
+     "eur": 382,
+     "link": "https://theoutnet.com/en-mx/products/ganni-recycled-leather-shoulder-bag-in-anthracite"
     }
    },
    "descuento": "-49%",
    "tienda": "The Outnet",
-   "region": "eu",
+   "region": "g",
    "boutique": false,
    "link": "https://theoutnet.com/es-es/products/ganni-recycled-leather-shoulder-bag-in-anthracite",
    "linkVerificado": true,
@@ -583,7 +601,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Ganni Leather shoulder bag The Outnet",
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-leather-anthracite.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/3d98445b-3d3a-4d61-a994-cabe8198081b.jpg?v=1783391304"
@@ -625,7 +643,7 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -666,7 +684,7 @@
     "XS",
     "XL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -699,16 +717,19 @@
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/ganni/blue-and-beige-snake-printed-midi-dress/14621351",
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/241144F054001_1/ganni-blue-and-beige-snake-printed-midi-dress.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/8cbce592-e05b-494d-a545-aad5f3f08cc8.jpg",
+   "foto": "producto",
    "estampado": true,
    "q": "Ganni Blue and beige snake printed midi dress Ssense",
    "tallas": [
     "XS",
     "S"
    ],
-   "visto": "2026-12-15",
-   "alta": "2026-12-07"
+   "visto": "2026-12-16",
+   "alta": "2026-12-07",
+   "imgFuente": "https://theoutnet.com/en-us/products/ganni-ruched-snake-print-satin-midi-dress-size-34",
+   "imgCut": "cut/ss-ganni-blue-and-beige-snake-printed-midi-dress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/8cbce592-e05b-494d-a545-aad5f3f08cc8.jpg"
   },
   {
    "id": "ss-ganni-beige-cropped-trousers",
@@ -747,7 +768,7 @@
    "tallas": [
     "XXL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -768,9 +789,9 @@
      "link": "https://www.ssense.com/en-us/women/product/ganni/black-printed-turtleneck/10775161"
     },
     "int": {
-     "precio": "$81",
+     "precio": "$86",
      "antes": "$165",
-     "eur": 70,
+     "eur": 74,
      "link": "https://www.ssense.com/en-mx/women/product/ganni/black-printed-turtleneck/10775161"
     }
    },
@@ -787,7 +808,7 @@
    "tallas": [
     "XXS"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -808,9 +829,9 @@
      "link": "https://www.ssense.com/en-us/women/product/ganni/blue-floral-minidress/15920231"
     },
     "int": {
-     "precio": "$94",
+     "precio": "$98",
      "antes": "$390",
-     "eur": 81,
+     "eur": 84,
      "link": "https://www.ssense.com/en-mx/women/product/ganni/blue-floral-minidress/15920231"
     }
    },
@@ -820,15 +841,18 @@
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/ganni/blue-floral-minidress/15920231",
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/242144F052006_1/ganni-blue-floral-minidress.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/ec2def78-dc77-426b-9801-75fc19c7b912.jpg",
+   "foto": "producto",
    "estampado": true,
    "q": "Ganni Blue floral minidress Ssense",
    "tallas": [
     "XXL"
    ],
-   "visto": "2026-12-15",
-   "alta": "2026-12-07"
+   "visto": "2026-12-16",
+   "alta": "2026-12-07",
+   "imgFuente": "https://theoutnet.com/en-us/products/tiered-printed-crepe-de-chine-mini-dress-1",
+   "imgCut": "cut/ss-ganni-blue-floral-minidress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/ec2def78-dc77-426b-9801-75fc19c7b912.jpg"
   },
   {
    "id": "ss-ganni-beige-small-easy-shopper-tote",
@@ -838,17 +862,17 @@
    "categoria": "bolso",
    "color": "crudo",
    "precioAntes": "$270",
-   "precio": "$130",
-   "precioEUR": 112,
+   "precio": "$127",
+   "precioEUR": 109,
    "precios": {
     "int": {
-     "precio": "$130",
+     "precio": "$127",
      "antes": "$270",
-     "eur": 112,
+     "eur": 109,
      "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-small-easy-shopper-tote/19390931"
     }
    },
-   "descuento": "-52%",
+   "descuento": "-53%",
    "tienda": "Ssense",
    "region": "int",
    "boutique": false,
@@ -861,7 +885,7 @@
    "tallas": [
     "One Size"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "imgCut": "cut/ss-ganni-beige-small-easy-shopper-tote.webp",
    "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/262144F049005_1/ganni-beige-small-easy-shopper-tote.jpg"
@@ -884,9 +908,9 @@
      "link": "https://www.ssense.com/en-us/women/product/ganni/black-floral-minidress/15924871"
     },
     "int": {
-     "precio": "$113",
+     "precio": "$118",
      "antes": "$490",
-     "eur": 97,
+     "eur": 101,
      "link": "https://www.ssense.com/en-mx/women/product/ganni/black-floral-minidress/15924871"
     }
    },
@@ -896,16 +920,19 @@
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/ganni/black-floral-minidress/15924871",
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/242144F052017_1/ganni-black-floral-minidress.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/48b6089b-a801-4c57-8d7c-be18eac5d14c.jpg",
+   "foto": "producto",
    "estampado": true,
    "q": "Ganni Black floral minidress Ssense",
    "tallas": [
     "XS",
     "XXL"
    ],
-   "visto": "2026-12-15",
-   "alta": "2026-12-07"
+   "visto": "2026-12-16",
+   "alta": "2026-12-07",
+   "imgFuente": "https://theoutnet.com/en-mx/products/floral-jacquard-mini-dress",
+   "imgCut": "cut/ss-ganni-black-floral-minidress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/48b6089b-a801-4c57-8d7c-be18eac5d14c.jpg"
   },
   {
    "id": "ss-ganni-beige-pony-printed-large-tote",
@@ -915,17 +942,17 @@
    "categoria": "bolso",
    "color": "crudo",
    "precioAntes": "$310",
-   "precio": "$146",
-   "precioEUR": 126,
+   "precio": "$127",
+   "precioEUR": 109,
    "precios": {
     "int": {
-     "precio": "$146",
+     "precio": "$127",
      "antes": "$310",
-     "eur": 126,
+     "eur": 109,
      "link": "https://www.ssense.com/en-mx/women/product/ganni/beige-pony-printed-large-tote/19101971"
     }
    },
-   "descuento": "-53%",
+   "descuento": "-59%",
    "tienda": "Ssense",
    "region": "int",
    "boutique": false,
@@ -938,7 +965,7 @@
    "tallas": [
     "One Size"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "imgCut": "cut/ss-ganni-beige-pony-printed-large-tote.webp",
    "imgCutDe": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/261144F049013_1/ganni-beige-pony-printed-large-tote.jpg"
@@ -985,7 +1012,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -1004,11 +1031,17 @@
      "antes": "575 €",
      "eur": 399.0,
      "link": "https://theoutnet.com/es-es/products/jacquemus-le-chiquito-moyen-leather-tote-1"
+    },
+    "int": {
+     "precio": "$388",
+     "antes": "$620",
+     "eur": 334,
+     "link": "https://theoutnet.com/en-mx/products/jacquemus-le-chiquito-moyen-leather-tote-1"
     }
    },
    "descuento": "-31%",
    "tienda": "The Outnet",
-   "region": "eu",
+   "region": "g",
    "boutique": false,
    "link": "https://theoutnet.com/es-es/products/jacquemus-le-chiquito-moyen-leather-tote-1",
    "linkVerificado": true,
@@ -1016,7 +1049,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Jacquemus Le Chiquito Moyen leather tote The Outnet",
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-06",
    "imgCut": "cut/e-jacq-chiquito-moyen.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/fbf93f6b-fe5b-4280-a517-41370d2e52ea.jpg?v=1783202041"
@@ -1039,9 +1072,9 @@
      "link": "https://www.ssense.com/en-us/women/product/jacquemus/black-la-maille-nuvola-tank-top/10661491"
     },
     "int": {
-     "precio": "$107",
+     "precio": "$111",
      "antes": "$370",
-     "eur": 92,
+     "eur": 95,
      "link": "https://www.ssense.com/en-mx/women/product/jacquemus/black-la-maille-nuvola-tank-top/10661491"
     }
    },
@@ -1058,7 +1091,7 @@
    "tallas": [
     "FR 36"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -2276,9 +2309,9 @@
      "link": "https://www.ssense.com/en-us/women/product/isabel-marant-etoile/blue-jaylis-jeans/18795581"
     },
     "int": {
-     "precio": "$292",
+     "precio": "$241",
      "antes": "$730",
-     "eur": 251,
+     "eur": 207,
      "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/blue-jaylis-jeans/18795581"
     }
    },
@@ -2296,7 +2329,7 @@
     "FR 34"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -2323,9 +2356,9 @@
      "link": "https://www.ssense.com/en-es/women/product/isabel-marant-etoile/tan-opalyna-jeans/18795701"
     },
     "int": {
-     "precio": "$198",
+     "precio": "$223",
      "antes": "$620",
-     "eur": 170,
+     "eur": 192,
      "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/tan-opalyna-jeans/18795701"
     }
    },
@@ -2344,7 +2377,7 @@
     "FR 36"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -2365,9 +2398,9 @@
      "link": "https://www.ssense.com/en-us/women/product/isabel-marant-etoile/off-white-blouma-miniskirt/18794821"
     },
     "int": {
-     "precio": "$171",
+     "precio": "$177",
      "antes": "$535",
-     "eur": 147,
+     "eur": 152,
      "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/off-white-blouma-miniskirt/18794821"
     }
    },
@@ -2377,15 +2410,18 @@
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/isabel-marant-etoile/off-white-blouma-miniskirt/18794821",
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/261599F090001_1/isabel-marant-etoile-off-white-blouma-miniskirt.jpg",
-   "foto": "modelo",
+   "img": "https://italist.com/cdn/shop/files/img_0.91246bf6-82c1-490e-be34-7e47b30c2e2f.jpg",
+   "foto": "producto",
    "estampado": false,
    "q": "Isabel Marant Étoile Blouma miniskirt Ssense",
    "tallas": [
     "FR 40"
    ],
-   "visto": "2026-12-15",
-   "alta": "2026-12-07"
+   "visto": "2026-12-16",
+   "alta": "2026-12-07",
+   "imgFuente": "https://italist.com/products/isabel-marant-etoile-skirt-white-1487793291",
+   "imgCut": "cut/ss-isabel-off-white-blouma-miniskirt.webp",
+   "imgCutDe": "https://italist.com/cdn/shop/files/img_0.91246bf6-82c1-490e-be34-7e47b30c2e2f.jpg"
   },
   {
    "id": "c-isabelmarant-belni-flats",
@@ -3523,9 +3559,9 @@
      "link": "https://www.ssense.com/en-us/women/product/frame/black-cropped-cashmere-mockneck-sweater/16901781"
     },
     "int": {
-     "precio": "$133",
+     "precio": "$163",
      "antes": "$605",
-     "eur": 114,
+     "eur": 140,
      "link": "https://www.ssense.com/en-mx/women/product/frame/black-cropped-cashmere-mockneck-sweater/16901781"
     }
    },
@@ -3542,7 +3578,7 @@
    "tallas": [
     "XXS"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3585,7 +3621,7 @@
     "US 14",
     "US 16"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3618,15 +3654,18 @@
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/dion-lee/off-white-bichrome-cardigan/14252621",
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/232417F095000_1/dion-lee-off-white-bichrome-cardigan.jpg",
-   "foto": "modelo",
+   "img": "https://www.mytheresa.com/image/2000/2264/100/5d/P00856539.jpg",
+   "foto": "producto",
    "estampado": false,
    "q": "Dion Lee Off-white bichrome cardigan Ssense",
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-15",
-   "alta": "2026-12-07"
+   "visto": "2026-12-16",
+   "alta": "2026-12-07",
+   "imgFuente": "https://www.mytheresa.com/me/en/women/dion-lee-lace-up-ribbed-knit-cotton-cardigan-white-p00856539",
+   "imgCut": "cut/ss-dion-off-white-bichrome-cardigan.webp",
+   "imgCutDe": "https://www.mytheresa.com/image/2000/2264/100/5d/P00856539.jpg"
   },
   {
    "id": "ss-dion-black-slim-t-shirt",
@@ -3665,7 +3704,7 @@
    "tallas": [
     "XXS"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3705,7 +3744,7 @@
    "tallas": [
     "S"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3748,7 +3787,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3789,7 +3828,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3829,42 +3868,7 @@
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-15",
-   "alta": "2026-12-07"
-  },
-  {
-   "id": "ss-paris-brown-elemental-manahou-midi-dress",
-   "marca": "Paris Georgia",
-   "nombre": "Vestido midi Manahou marrón",
-   "nombreEn": "Brown Elemental Manahou midi dress",
-   "categoria": "vestido",
-   "color": "marrón",
-   "precioAntes": "$615",
-   "precio": "$228",
-   "precioEUR": 196,
-   "precios": {
-    "int": {
-     "precio": "$228",
-     "antes": "$615",
-     "eur": 196,
-     "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-elemental-manahou-midi-dress/18312711"
-    }
-   },
-   "descuento": "-63%",
-   "tienda": "Ssense",
-   "region": "int",
-   "boutique": false,
-   "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-elemental-manahou-midi-dress/18312711",
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/252438F054020_1/paris-georgia-brown-elemental-manahou-midi-dress.jpg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "Paris Georgia Brown Elemental Manahou midi dress Ssense",
-   "tallas": [
-    "XS",
-    "S"
-   ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3904,7 +3908,7 @@
    "tallas": [
     "S"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -3925,9 +3929,9 @@
      "link": "https://www.ssense.com/en-us/women/product/marques-almeida/brown-patch-pocket-miniskirt/14138641"
     },
     "int": {
-     "precio": "$110",
+     "precio": "$116",
      "antes": "$610",
-     "eur": 95,
+     "eur": 100,
      "link": "https://www.ssense.com/en-mx/women/product/marques-almeida/brown-patch-pocket-miniskirt/14138641"
     }
    },
@@ -3944,7 +3948,7 @@
    "tallas": [
     "UK 4"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -4020,7 +4024,7 @@
     "IT 42"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-07"
   },
   {
@@ -6338,7 +6342,7 @@
     "36",
     "38"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "precio": "150 €",
    "precioAntes": "295 €",
@@ -6417,7 +6421,7 @@
     "M",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "precio": "77 €",
    "precioAntes": "398 €",
@@ -6440,6 +6444,12 @@
      "antes": "175 €",
      "eur": 78.0,
      "link": "https://theoutnet.com/es-es/products/sandro-high-rise-straight-leg-jeans"
+    },
+    "int": {
+     "precio": "$133",
+     "antes": "$265",
+     "eur": 114,
+     "link": "https://theoutnet.com/en-mx/products/sandro-high-rise-straight-leg-jeans"
     }
    },
    "descuento": "-55%",
@@ -6453,13 +6463,13 @@
    "tallas": [
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "precio": "78 €",
    "precioAntes": "175 €",
    "precioEUR": 78.0,
    "link": "https://theoutnet.com/es-es/products/sandro-high-rise-straight-leg-jeans",
-   "region": "eu",
+   "region": "g",
    "imgCut": "cut/out-sandro-straight-jeans.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/de31073b-7941-4eda-98e1-3ea577de457a.jpg"
   },
@@ -6808,40 +6818,6 @@
    "imgCutDe": "https://www.yoox.com/images/items/13/13762772MM_14_f.jpg?impolicy=crop&width=387&height=490"
   },
   {
-   "id": "ss-marantetoile-pink-leonio-blouse",
-   "marca": "Marant Étoile",
-   "nombre": "Blusa Leonio de flores",
-   "nombreEn": "Pink Leonio blouse",
-   "categoria": "top",
-   "color": "rosa y azul noche",
-   "precios": {
-    "int": {
-     "precio": "$82",
-     "antes": "$430",
-     "eur": 71,
-     "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/pink-leonio-blouse/13554201"
-    }
-   },
-   "descuento": "-81%",
-   "tienda": "Ssense",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/232599F107003_1/isabel-marant-etoile-pink-leonio-blouse.jpg",
-   "foto": "modelo",
-   "estampado": true,
-   "q": "Isabel Marant Etoile Pink Leonio Blouse Ssense",
-   "tallas": [
-    "44"
-   ],
-   "visto": "2026-12-09",
-   "alta": "2026-12-07",
-   "precio": "$82",
-   "precioAntes": "$430",
-   "precioEUR": 71,
-   "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/pink-leonio-blouse/13554201",
-   "region": "int"
-  },
-  {
    "id": "ss-marantetoile-violaine-miniskirt",
    "marca": "Marant Étoile",
    "nombre": "Minifalda Violaine estampada",
@@ -6866,20 +6842,23 @@
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/241599F090016_1/isabel-marant-etoile-white-and-blue-violaine-miniskirt.jpg",
-   "foto": "modelo",
+   "img": "https://www.yoox.com/images/items/30/30392763CN_14_f.jpg",
+   "foto": "producto",
    "estampado": true,
    "q": "Isabel Marant Etoile White & Blue Violaine Miniskirt Ssense",
    "tallas": [
     "FR 42 = WAIST US 32"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "precio": "106 €",
    "precioAntes": "295 €",
    "precioEUR": 106.0,
    "link": "https://www.ssense.com/en-es/women/product/isabel-marant-etoile/white-and-blue-violaine-miniskirt/14780101",
-   "region": "g"
+   "region": "g",
+   "imgFuente": "https://www.yoox.com/us/30392763CN/item",
+   "imgCut": "cut/ss-marantetoile-violaine-miniskirt.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/30/30392763CN_14_f.jpg"
   },
   {
    "id": "out-paige-dawson-linen-blazer",
@@ -6894,6 +6873,12 @@
      "antes": "417 €",
      "eur": 132.0,
      "link": "https://theoutnet.com/es-es/products/paige-dawson-double-breasted-linen-blend-blazer"
+    },
+    "int": {
+     "precio": "$83",
+     "antes": "$329",
+     "eur": 71,
+     "link": "https://theoutnet.com/en-mx/products/paige-dawson-double-breasted-linen-blend-blazer"
     }
    },
    "descuento": "-68%",
@@ -6908,13 +6893,13 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-16",
    "alta": "2026-12-07",
    "precio": "132 €",
    "precioAntes": "417 €",
    "precioEUR": 132.0,
    "link": "https://theoutnet.com/es-es/products/paige-dawson-double-breasted-linen-blend-blazer",
-   "region": "eu",
+   "region": "g",
    "imgCut": "cut/out-paige-dawson-linen-blazer.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4a747eec-8862-4c1b-a8bd-2c030c228902.jpg"
   },
@@ -9241,9 +9226,9 @@
      "link": "https://www.ssense.com/en-us/women/product/apc/beige-amy-mac-trench-coat/18983981"
     },
     "int": {
-     "precio": "$531",
-     "antes": "$1180",
-     "eur": 457,
+     "precio": "$543",
+     "antes": "$1,180",
+     "eur": 467,
      "link": "https://www.ssense.com/en-mx/women/product/apc/beige-amy-mac-trench-coat/18983981"
     }
    },
@@ -9259,7 +9244,7 @@
     "XS",
     "L"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$365",
    "precioAntes": "$810",
@@ -9283,7 +9268,7 @@
     },
     "int": {
      "precio": "$895",
-     "antes": "$1590",
+     "antes": "$1,590",
      "eur": 770,
      "link": "https://theoutnet.com/en-mx/products/max-mara-arona-wool-felt-wrap-coat"
     }
@@ -9302,7 +9287,7 @@
     "US 10",
     "US 12"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$716",
    "precioAntes": "$1590",
@@ -9347,7 +9332,7 @@
     "US 4",
     "US 8"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$139",
    "precioAntes": "$398",
@@ -9356,52 +9341,6 @@
    "region": "g",
    "imgCut": "cut/us-out-vince-vince-crinkled-satin-maxi-sl.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/47cb5524-6102-4c86-81ea-aca1a13318d4.jpg"
-  },
-  {
-   "id": "us-out-frame-frame-the-vertical-high-rise",
-   "marca": "FRAME",
-   "nombre": "Vaqueros rectos de tiro alto The Vertical",
-   "nombreEn": "FRAME The Vertical High-Rise Straight-Leg Jeans",
-   "categoria": "bottom",
-   "color": "azul",
-   "precios": {
-    "int": {
-     "precio": "$126",
-     "antes": "$288",
-     "eur": 108,
-     "link": "https://theoutnet.com/en-mx/products/frame-the-vertical-high-rise-straight-leg-jeans-1"
-    }
-   },
-   "descuento": "-56%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d16c12af-903f-4426-a280-f867caf137c4_b5dc0778-64af-4a7b-b3ed-2870f2eae7d6.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "FRAME FRAME The Vertical High-Rise Straight-Leg Jeans The Outnet",
-   "tallas": [
-    "24",
-    "25",
-    "26",
-    "27",
-    "28",
-    "29",
-    "30",
-    "31",
-    "32",
-    "33"
-   ],
-   "visto": "2026-12-09",
-   "alta": "2026-12-08",
-   "tipoTalla": "vaquero",
-   "precio": "$126",
-   "precioAntes": "$288",
-   "precioEUR": 108,
-   "link": "https://theoutnet.com/en-mx/products/frame-the-vertical-high-rise-straight-leg-jeans-1",
-   "region": "int",
-   "imgCut": "cut/us-out-frame-frame-the-vertical-high-rise.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d16c12af-903f-4426-a280-f867caf137c4_b5dc0778-64af-4a7b-b3ed-2870f2eae7d6.jpg"
   },
   {
    "id": "us-out-chinti-par-chinti-parker-cashmere-polo",
@@ -9438,7 +9377,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$122",
    "precioAntes": "$350",
@@ -9482,7 +9421,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$87",
    "precioAntes": "$580",
@@ -9526,7 +9465,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$199",
    "precioAntes": "$498",
@@ -9571,7 +9510,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$98",
    "precioAntes": "$488",
@@ -9618,7 +9557,7 @@
     "US 10",
     "US 12"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$326",
    "precioAntes": "$815",
@@ -9663,7 +9602,7 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$122",
    "precioAntes": "$348",
@@ -9711,7 +9650,7 @@
     "US 8",
     "US 10"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$223",
    "precioAntes": "$495",
@@ -9757,7 +9696,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$111",
    "precioAntes": "$740",
@@ -9783,7 +9722,7 @@
     },
     "int": {
      "precio": "$600",
-     "antes": "$1198",
+     "antes": "$1,198",
      "eur": 516,
      "link": "https://theoutnet.com/en-mx/products/floral-print-cotton-blend-faille-midi-skirt-1"
     }
@@ -9802,7 +9741,7 @@
     "US 8",
     "US 14"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$480",
    "precioAntes": "$1198",
@@ -9847,7 +9786,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$170",
    "precioAntes": "$425",
@@ -9897,7 +9836,7 @@
     "12",
     "14"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$164",
    "precioAntes": "$545",
@@ -9943,7 +9882,7 @@
     "8",
     "10"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-08",
    "precio": "$468",
    "precioAntes": "$935",
@@ -10049,7 +9988,7 @@
    "tallas": [
     "IT 34"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$35",
    "precioAntes": "$90",
@@ -10083,7 +10022,7 @@
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$41",
    "precioAntes": "$145",
@@ -10101,9 +10040,9 @@
    "color": "blanco",
    "precios": {
     "int": {
-     "precio": "$46",
+     "precio": "$44",
      "antes": "$125",
-     "eur": 40,
+     "eur": 38,
      "link": "https://www.ssense.com/en-mx/women/product/re-done/white-hanes-edition-cropped-ribbed-tank-top/17926081"
     }
    },
@@ -10118,14 +10057,14 @@
     "XL",
     "XXL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$46",
+   "precio": "$44",
    "precioAntes": "$125",
-   "precioEUR": 40,
+   "precioEUR": 38,
    "link": "https://www.ssense.com/en-mx/women/product/re-done/white-hanes-edition-cropped-ribbed-tank-top/17926081",
    "region": "int",
-   "descuento": "-63%"
+   "descuento": "-65%"
   },
   {
    "id": "ss-bec-black-gab-camisole",
@@ -10152,7 +10091,7 @@
    "tallas": [
     "AU 14"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$53",
    "precioAntes": "$350",
@@ -10179,55 +10118,24 @@
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/242845F090000_1/nanushka-gray-briel-miniskirt.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/2a910ed6-e9d4-43da-a96b-be886cf999c5.jpg",
+   "foto": "producto",
    "estampado": false,
    "q": "Nanushka Gray Briel Miniskirt Ssense",
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$68",
    "precioAntes": "$325",
    "precioEUR": 58,
    "link": "https://www.ssense.com/en-mx/women/product/nanushka/gray-briel-miniskirt/16340221",
    "region": "int",
-   "descuento": "-79%"
-  },
-  {
-   "id": "ss-filippak-gray-tailored-mini",
-   "marca": "Filippa K",
-   "nombre": "Minifalda sastre gris",
-   "nombreEn": "Gray Tailored Miniskirt",
-   "categoria": "falda",
-   "color": "gris",
-   "precios": {
-    "int": {
-     "precio": "$79",
-     "antes": "$415",
-     "eur": 68,
-     "link": "https://www.ssense.com/en-mx/women/product/filippa-k/gray-tailored-miniskirt/14996681"
-    }
-   },
-   "tienda": "Ssense",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/241072F090002_1/filippa-k-gray-tailored-miniskirt.jpg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "Filippa K Gray Tailored Miniskirt Ssense",
-   "tallas": [
-    "DK 42"
-   ],
-   "visto": "2026-12-09",
-   "alta": "2026-12-09",
-   "precio": "$79",
-   "precioAntes": "$415",
-   "precioEUR": 68,
-   "link": "https://www.ssense.com/en-mx/women/product/filippa-k/gray-tailored-miniskirt/14996681",
-   "region": "int",
-   "descuento": "-81%"
+   "descuento": "-79%",
+   "imgFuente": "https://theoutnet.com/en-de/products/briel-twill-mini-skirt",
+   "imgCut": "cut/ss-nanushka-gray-briel-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/2a910ed6-e9d4-43da-a96b-be886cf999c5.jpg"
   },
   {
    "id": "ss-filippak-gray-strap-minidress",
@@ -10254,7 +10162,7 @@
    "tallas": [
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$72",
    "precioAntes": "$360",
@@ -10291,7 +10199,7 @@
     "FR 40",
     "FR 42"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$90",
    "precioAntes": "$335",
@@ -10325,7 +10233,7 @@
    "tallas": [
     "US 10"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$97",
    "precioAntes": "$460",
@@ -10343,9 +10251,9 @@
    "color": "gris",
    "precios": {
     "int": {
-     "precio": "$106",
+     "precio": "$110",
      "antes": "$460",
-     "eur": 91,
+     "eur": 95,
      "link": "https://www.ssense.com/en-mx/women/product/loulou-studio/gray-idon-minidress/15167751"
     }
    },
@@ -10359,14 +10267,14 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$106",
+   "precio": "$110",
    "precioAntes": "$460",
-   "precioEUR": 91,
+   "precioEUR": 95,
    "link": "https://www.ssense.com/en-mx/women/product/loulou-studio/gray-idon-minidress/15167751",
    "region": "int",
-   "descuento": "-77%"
+   "descuento": "-76%"
   },
   {
    "id": "ss-aninebing-arie-stripe-minidress",
@@ -10377,9 +10285,9 @@
    "color": "negro y crudo",
    "precios": {
     "int": {
-     "precio": "$154",
+     "precio": "$116",
      "antes": "$385",
-     "eur": 132,
+     "eur": 100,
      "link": "https://www.ssense.com/en-mx/women/product/anine-bing/black-and-off-white-arie-minidress/18845421"
     }
    },
@@ -10393,14 +10301,14 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$154",
+   "precio": "$116",
    "precioAntes": "$385",
-   "precioEUR": 132,
+   "precioEUR": 100,
    "link": "https://www.ssense.com/en-mx/women/product/anine-bing/black-and-off-white-arie-minidress/18845421",
    "region": "int",
-   "descuento": "-60%"
+   "descuento": "-70%"
   },
   {
    "id": "ss-ragbone-navy-avery-midi-skirt",
@@ -10427,7 +10335,7 @@
    "tallas": [
     "WAIST US 29"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "tipoTalla": "vaquero",
    "precio": "$101",
@@ -10436,40 +10344,6 @@
    "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/navy-avery-midi-skirt/14578611",
    "region": "int",
    "descuento": "-78%"
-  },
-  {
-   "id": "ss-apc-black-georgia-denim-midi",
-   "marca": "A.P.C.",
-   "nombre": "Falda midi vaquera negra Georgia",
-   "nombreEn": "Black Georgia Denim Midi Skirt",
-   "categoria": "falda",
-   "color": "negro",
-   "precios": {
-    "int": {
-     "precio": "$126",
-     "antes": "$395",
-     "eur": 108,
-     "link": "https://www.ssense.com/en-mx/women/product/apc/black-georgia-denim-midi-skirt/18255351"
-    }
-   },
-   "tienda": "Ssense",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/252252F092005_1/apc-black-georgia-denim-midi-skirt.jpg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "A.P.C. Black Georgia Denim Midi Skirt Ssense",
-   "tallas": [
-    "FR 34"
-   ],
-   "visto": "2026-12-09",
-   "alta": "2026-12-09",
-   "precio": "$126",
-   "precioAntes": "$395",
-   "precioEUR": 108,
-   "link": "https://www.ssense.com/en-mx/women/product/apc/black-georgia-denim-midi-skirt/18255351",
-   "region": "int",
-   "descuento": "-68%"
   },
   {
    "id": "ss-filippak-gray-flap-pocket-trousers",
@@ -10496,7 +10370,7 @@
    "tallas": [
     "DK 32"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$130",
    "precioAntes": "$520",
@@ -10514,9 +10388,9 @@
    "color": "blanco roto",
    "precios": {
     "int": {
-     "precio": "$134",
+     "precio": "$254",
      "antes": "$705",
-     "eur": 115,
+     "eur": 218,
      "link": "https://www.ssense.com/en-mx/women/product/max-mara/off-white-nettuno-miniskirt/14720571"
     }
    },
@@ -10533,14 +10407,14 @@
     "IT 48",
     "IT 50"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$134",
+   "precio": "$254",
    "precioAntes": "$705",
-   "precioEUR": 115,
+   "precioEUR": 218,
    "link": "https://www.ssense.com/en-mx/women/product/max-mara/off-white-nettuno-miniskirt/14720571",
    "region": "int",
-   "descuento": "-81%"
+   "descuento": "-64%"
   },
   {
    "id": "ss-ymc-rainshine-stripe-tank",
@@ -10560,22 +10434,25 @@
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/261161F111018_1/ymc-multicolor-rainshine-tank-top.jpg",
-   "foto": "modelo",
+   "img": "https://images.garmentory.com/images/14132589/original/Rainshine-Vest-20260219122314.jpg",
+   "foto": "producto",
    "estampado": true,
    "q": "YMC Multicolor Rainshine Tank Top Ssense",
    "tallas": [
     "XS",
     "S"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$67",
    "precioAntes": "$120",
    "precioEUR": 58,
    "link": "https://www.ssense.com/en-mx/women/product/ymc/multicolor-rainshine-tank-top/19102351",
    "region": "int",
-   "descuento": "-44%"
+   "descuento": "-44%",
+   "imgFuente": "https://www.garmentory.com/sale/ymc/women-vests/3102060-ymc-rainshine-vest",
+   "imgCut": "cut/ss-ymc-rainshine-stripe-tank.webp",
+   "imgCutDe": "https://images.garmentory.com/images/14132589/original/Rainshine-Vest-20260219122314.jpg"
   },
   {
    "id": "ss-ragbone-teresa-stripe-sweater",
@@ -10586,9 +10463,9 @@
    "color": "beige y azul marino",
    "precios": {
     "int": {
-     "precio": "$180",
+     "precio": "$183",
      "antes": "$300",
-     "eur": 155,
+     "eur": 157,
      "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/beige-and-navy-teresa-striped-sweater/19676701"
     }
    },
@@ -10604,14 +10481,14 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$180",
+   "precio": "$183",
    "precioAntes": "$300",
-   "precioEUR": 155,
+   "precioEUR": 157,
    "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/beige-and-navy-teresa-striped-sweater/19676701",
    "region": "int",
-   "descuento": "-40%"
+   "descuento": "-39%"
   },
   {
    "id": "ss-loulou-eldara-maxi-dress",
@@ -10638,7 +10515,7 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$163",
    "precioAntes": "$650",
@@ -10656,9 +10533,9 @@
    "color": "rojo y negro",
    "precios": {
     "int": {
-     "precio": "$162",
+     "precio": "$157",
      "antes": "$270",
-     "eur": 139,
+     "eur": 135,
      "link": "https://www.ssense.com/en-mx/women/product/gimaguas/red-and-black-magalie-minidress/19513991"
     }
    },
@@ -10676,14 +10553,14 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$162",
+   "precio": "$157",
    "precioAntes": "$270",
-   "precioEUR": 139,
+   "precioEUR": 135,
    "link": "https://www.ssense.com/en-mx/women/product/gimaguas/red-and-black-magalie-minidress/19513991",
    "region": "int",
-   "descuento": "-40%"
+   "descuento": "-42%"
   },
   {
    "id": "ss-apc-offwhite-selia-minidress",
@@ -10694,9 +10571,9 @@
    "color": "blanco roto",
    "precios": {
     "int": {
-     "precio": "$167",
+     "precio": "$270",
      "antes": "$575",
-     "eur": 144,
+     "eur": 232,
      "link": "https://www.ssense.com/en-mx/women/product/apc/off-white-selia-minidress/17231411"
     }
    },
@@ -10711,14 +10588,14 @@
     "FR 34",
     "FR 40"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$167",
+   "precio": "$270",
    "precioAntes": "$575",
-   "precioEUR": 144,
+   "precioEUR": 232,
    "link": "https://www.ssense.com/en-mx/women/product/apc/off-white-selia-minidress/17231411",
    "region": "int",
-   "descuento": "-71%"
+   "descuento": "-53%"
   },
   {
    "id": "ss-wmm-navy-valika-denim-maxi-skirt",
@@ -10738,21 +10615,24 @@
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/252183F093000_1/weekend-max-mara-navy-valika-denim-maxi-skirt.jpg",
-   "foto": "modelo",
+   "img": "https://www.yoox.com/images/items/30/30545476UU_14_f.jpg",
+   "foto": "producto",
    "estampado": false,
    "q": "Weekend Max Mara Navy Valika Denim Maxi Skirt Ssense",
    "tallas": [
     "IT 34"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$179",
    "precioAntes": "$470",
    "precioEUR": 154,
    "link": "https://www.ssense.com/en-mx/women/product/weekend-max-mara/navy-valika-denim-maxi-skirt/18385641",
    "region": "int",
-   "descuento": "-62%"
+   "descuento": "-62%",
+   "imgFuente": "https://www.yoox.com/us/30545476UU/item",
+   "imgCut": "cut/ss-wmm-navy-valika-denim-maxi-skirt.webp",
+   "imgCutDe": "https://www.yoox.com/images/items/30/30545476UU_14_f.jpg"
   },
   {
    "id": "ss-parisgeorgia-brown-fabienne-midi",
@@ -10763,9 +10643,9 @@
    "color": "marrón",
    "precios": {
     "int": {
-     "precio": "$178",
+     "precio": "$187",
      "antes": "$890",
-     "eur": 153,
+     "eur": 161,
      "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-fabienne-midi-dress/14955481"
     }
    },
@@ -10779,14 +10659,14 @@
    "tallas": [
     "S"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$178",
+   "precio": "$187",
    "precioAntes": "$890",
-   "precioEUR": 153,
+   "precioEUR": 161,
    "link": "https://www.ssense.com/en-mx/women/product/paris-georgia/brown-fabienne-midi-dress/14955481",
    "region": "int",
-   "descuento": "-80%"
+   "descuento": "-79%"
   },
   {
    "id": "ss-ragbone-pink-asher-midi-skirt",
@@ -10797,9 +10677,9 @@
    "color": "coral",
    "precios": {
     "int": {
-     "precio": "$167",
+     "precio": "$172",
      "antes": "$440",
-     "eur": 144,
+     "eur": 148,
      "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/pink-asher-button-up-midi-skirt/12866931"
     }
    },
@@ -10815,14 +10695,14 @@
     "S",
     "M"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$167",
+   "precio": "$172",
    "precioAntes": "$440",
-   "precioEUR": 144,
+   "precioEUR": 148,
    "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/pink-asher-button-up-midi-skirt/12866931",
    "region": "int",
-   "descuento": "-62%"
+   "descuento": "-61%"
   },
   {
    "id": "ss-seebychloe-beige-button-mini",
@@ -10833,9 +10713,9 @@
    "color": "beige",
    "precios": {
     "int": {
-     "precio": "$155",
+     "precio": "$160",
      "antes": "$470",
-     "eur": 133,
+     "eur": 138,
      "link": "https://www.ssense.com/en-mx/women/product/see-by-chloe/beige-button-miniskirt/11932421"
     }
    },
@@ -10849,14 +10729,14 @@
    "tallas": [
     "FR 44"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$155",
+   "precio": "$160",
    "precioAntes": "$470",
-   "precioEUR": 133,
+   "precioEUR": 138,
    "link": "https://www.ssense.com/en-mx/women/product/see-by-chloe/beige-button-miniskirt/11932421",
    "region": "int",
-   "descuento": "-67%"
+   "descuento": "-66%"
   },
   {
    "id": "ss-frame-white-le-easy-flare",
@@ -10883,7 +10763,7 @@
    "tallas": [
     "WAIST US 34"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "tipoTalla": "vaquero",
    "precio": "$151",
@@ -10918,7 +10798,7 @@
    "tallas": [
     "FR 42"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$164",
    "precioAntes": "$530",
@@ -10936,9 +10816,9 @@
    "color": "beige",
    "precios": {
     "int": {
-     "precio": "$184",
+     "precio": "$256",
      "antes": "$595",
-     "eur": 158,
+     "eur": 220,
      "link": "https://www.ssense.com/en-mx/women/product/apc/beige-cally-jacket/17796671"
     }
    },
@@ -10954,14 +10834,14 @@
     "FR 38",
     "FR 42"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$184",
+   "precio": "$256",
    "precioAntes": "$595",
-   "precioEUR": 158,
+   "precioEUR": 220,
    "link": "https://www.ssense.com/en-mx/women/product/apc/beige-cally-jacket/17796671",
    "region": "int",
-   "descuento": "-69%"
+   "descuento": "-57%"
   },
   {
    "id": "ss-aninebing-rory-denim-jacket",
@@ -10981,22 +10861,25 @@
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/261092F069011_1/anine-bing-off-white-rory-denim-jacket.jpg",
-   "foto": "modelo",
+   "img": "https://images.garmentory.com/images/13930795/original/Anine-Bing-Rory-Jacket-20260108205351.webp",
+   "foto": "producto",
    "estampado": false,
    "q": "ANINE BING Off-White Rory Denim Jacket Ssense",
    "tallas": [
     "XS",
     "M"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$168",
    "precioAntes": "$560",
    "precioEUR": 144,
    "link": "https://www.ssense.com/en-mx/women/product/anine-bing/off-white-rory-denim-jacket/18852941",
    "region": "int",
-   "descuento": "-70%"
+   "descuento": "-70%",
+   "imgFuente": "https://www.garmentory.com/sale/anine-bing/women-jackets-denim/2951110-anine-bing-rory-jacket",
+   "imgCut": "cut/ss-aninebing-rory-denim-jacket.webp",
+   "imgCutDe": "https://images.garmentory.com/images/13930795/original/Anine-Bing-Rory-Jacket-20260108205351.webp"
   },
   {
    "id": "ss-apc-beige-noah-jacket",
@@ -11007,9 +10890,9 @@
    "color": "beige",
    "precios": {
     "int": {
-     "precio": "$231",
+     "precio": "$258",
      "antes": "$680",
-     "eur": 199,
+     "eur": 222,
      "link": "https://www.ssense.com/en-mx/women/product/apc/beige-noah-jacket/18982731"
     }
    },
@@ -11026,14 +10909,14 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$231",
+   "precio": "$258",
    "precioAntes": "$680",
-   "precioEUR": 199,
+   "precioEUR": 222,
    "link": "https://www.ssense.com/en-mx/women/product/apc/beige-noah-jacket/18982731",
    "region": "int",
-   "descuento": "-66%"
+   "descuento": "-62%"
   },
   {
    "id": "ss-bec-beige-jones-minidress",
@@ -11060,7 +10943,7 @@
    "tallas": [
     "AU 16"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$146",
    "precioAntes": "$485",
@@ -11078,9 +10961,9 @@
    "color": "crudo y azul marino",
    "precios": {
     "int": {
-     "precio": "$200",
+     "precio": "$204",
      "antes": "$425",
-     "eur": 172,
+     "eur": 175,
      "link": "https://www.ssense.com/en-mx/women/product/anine-bing/off-white-and-navy-wynne-stripe-midi-dress/19611011"
     }
    },
@@ -11094,48 +10977,14 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$200",
+   "precio": "$204",
    "precioAntes": "$425",
-   "precioEUR": 172,
+   "precioEUR": 175,
    "link": "https://www.ssense.com/en-mx/women/product/anine-bing/off-white-and-navy-wynne-stripe-midi-dress/19611011",
    "region": "int",
-   "descuento": "-53%"
-  },
-  {
-   "id": "ss-joseph-beige-vneck-maxi",
-   "marca": "Joseph",
-   "nombre": "Vestido largo beige de escote en V",
-   "nombreEn": "Beige V-Neck Maxi Dress",
-   "categoria": "vestido",
-   "color": "beige",
-   "precios": {
-    "int": {
-     "precio": "$122",
-     "antes": "$810",
-     "eur": 105,
-     "link": "https://www.ssense.com/en-mx/women/product/joseph/beige-v-neck-maxi-dress/13267181"
-    }
-   },
-   "tienda": "Ssense",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/232936F055000_1/joseph-beige-v-neck-maxi-dress.jpg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "Joseph Beige V-Neck Maxi Dress Ssense",
-   "tallas": [
-    "S"
-   ],
-   "visto": "2026-12-09",
-   "alta": "2026-12-09",
-   "precio": "$122",
-   "precioAntes": "$810",
-   "precioEUR": 105,
-   "link": "https://www.ssense.com/en-mx/women/product/joseph/beige-v-neck-maxi-dress/13267181",
-   "region": "int",
-   "descuento": "-85%"
+   "descuento": "-52%"
   },
   {
    "id": "ss-standstudio-beige-paola-coat",
@@ -11146,9 +10995,9 @@
    "color": "beige",
    "precios": {
     "int": {
-     "precio": "$255",
-     "antes": "$1020",
-     "eur": 219,
+     "precio": "$418",
+     "antes": "$1,020",
+     "eur": 359,
      "link": "https://www.ssense.com/en-mx/women/product/stand-studio/beige-paola-coat/13965441"
     }
    },
@@ -11165,14 +11014,14 @@
     "FR 38",
     "FR 40"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$255",
-   "precioAntes": "$1020",
-   "precioEUR": 219,
+   "precio": "$418",
+   "precioAntes": "$1,020",
+   "precioEUR": 359,
    "link": "https://www.ssense.com/en-mx/women/product/stand-studio/beige-paola-coat/13965441",
    "region": "int",
-   "descuento": "-75%"
+   "descuento": "-59%"
   },
   {
    "id": "ss-nanushka-black-sarra-mini",
@@ -11183,9 +11032,9 @@
    "color": "negro",
    "precios": {
     "int": {
-     "precio": "$71",
+     "precio": "$75",
      "antes": "$395",
-     "eur": 61,
+     "eur": 64,
      "link": "https://www.ssense.com/en-mx/women/product/nanushka/black-sarra-vegan-leather-miniskirt/16649461"
     }
    },
@@ -11198,51 +11047,16 @@
    "q": "Nanushka Black Sarra Vegan Leather Miniskirt Ssense",
    "tallas": [
     "XXS",
-    "S",
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$71",
+   "precio": "$75",
    "precioAntes": "$395",
-   "precioEUR": 61,
+   "precioEUR": 64,
    "link": "https://www.ssense.com/en-mx/women/product/nanushka/black-sarra-vegan-leather-miniskirt/16649461",
    "region": "int",
-   "descuento": "-82%"
-  },
-  {
-   "id": "ss-filippak-gray-rolled-minidress",
-   "marca": "Filippa K",
-   "nombre": "Vestido corto de punto gris",
-   "nombreEn": "Gray Rolled Edge Minidress",
-   "categoria": "vestido",
-   "color": "gris",
-   "precios": {
-    "int": {
-     "precio": "$81",
-     "antes": "$450",
-     "eur": 70,
-     "link": "https://www.ssense.com/en-mx/women/product/filippa-k/gray-rolled-edge-minidress/14996831"
-    }
-   },
-   "tienda": "Ssense",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/241072F052002_1/filippa-k-gray-rolled-edge-minidress.jpg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "Filippa K Gray Rolled Edge Minidress Ssense",
-   "tallas": [
-    "S"
-   ],
-   "visto": "2026-12-09",
-   "alta": "2026-12-09",
-   "precio": "$81",
-   "precioAntes": "$450",
-   "precioEUR": 70,
-   "link": "https://www.ssense.com/en-mx/women/product/filippa-k/gray-rolled-edge-minidress/14996831",
-   "region": "int",
-   "descuento": "-82%"
+   "descuento": "-81%"
   },
   {
    "id": "ss-le17-beige-scoop-tank",
@@ -11253,9 +11067,9 @@
    "color": "beige",
    "precios": {
     "int": {
-     "precio": "$78",
+     "precio": "$79",
      "antes": "$165",
-     "eur": 67,
+     "eur": 68,
      "link": "https://www.ssense.com/en-mx/women/product/le17septembre/beige-ribbed-scoop-neck-tank-top/17445091"
     }
    },
@@ -11269,14 +11083,14 @@
    "tallas": [
     "IT 36"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$78",
+   "precio": "$79",
    "precioAntes": "$165",
-   "precioEUR": 67,
+   "precioEUR": 68,
    "link": "https://www.ssense.com/en-mx/women/product/le17septembre/beige-ribbed-scoop-neck-tank-top/17445091",
    "region": "int",
-   "descuento": "-53%"
+   "descuento": "-52%"
   },
   {
    "id": "ss-nanushka-offwhite-susan-mini",
@@ -11301,10 +11115,9 @@
    "estampado": false,
    "q": "Nanushka Off-White Susan Miniskirt Ssense",
    "tallas": [
-    "XXS",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$128",
    "precioAntes": "$750",
@@ -11339,7 +11152,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$107",
    "precioAntes": "$325",
@@ -11373,7 +11186,7 @@
    "tallas": [
     "FR 42"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "precio": "$107",
    "precioAntes": "$335",
@@ -11391,9 +11204,9 @@
    "color": "negro",
    "precios": {
     "int": {
-     "precio": "$138",
+     "precio": "$150",
      "antes": "$405",
-     "eur": 119,
+     "eur": 129,
      "link": "https://www.ssense.com/en-mx/women/product/loulou-studio/black-sami-halter-blouse/19181201"
     }
    },
@@ -11409,14 +11222,14 @@
     "FR 38",
     "FR 42"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$138",
+   "precio": "$150",
    "precioAntes": "$405",
-   "precioEUR": 119,
+   "precioEUR": 129,
    "link": "https://www.ssense.com/en-mx/women/product/loulou-studio/black-sami-halter-blouse/19181201",
    "region": "int",
-   "descuento": "-66%"
+   "descuento": "-63%"
   },
   {
    "id": "ss-aninebing-cole-stripe-minidress",
@@ -11427,17 +11240,17 @@
    "color": "negro y blanco",
    "precios": {
     "int": {
-     "precio": "$132",
+     "precio": "$120",
      "antes": "$300",
-     "eur": 114,
+     "eur": 103,
      "link": "https://www.ssense.com/en-mx/women/product/anine-bing/black-and-white-cole-minidress/19530111"
     }
    },
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
-   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1080/262092F054000_1/anine-bing-black-and-white-cole-minidress.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0150/1528/files/AB_COLE_DRESS-WHITE_AND_BLACK_MINI_STRIPE_A-02-12338-MTL116__PACKSHOT__01.jpg?v=1778624214",
+   "foto": "producto",
    "estampado": true,
    "q": "ANINE BING Black & White Cole Minidress Ssense",
    "tallas": [
@@ -11446,14 +11259,17 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$132",
+   "precio": "$120",
    "precioAntes": "$300",
-   "precioEUR": 114,
+   "precioEUR": 103,
    "link": "https://www.ssense.com/en-mx/women/product/anine-bing/black-and-white-cole-minidress/19530111",
    "region": "int",
-   "descuento": "-56%"
+   "descuento": "-60%",
+   "imgFuente": "https://www.aninebing.com/products/cole-dress-white-and-black-mini-stripe",
+   "imgCut": "cut/ss-aninebing-cole-stripe-minidress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0150/1528/files/AB_COLE_DRESS-WHITE_AND_BLACK_MINI_STRIPE_A-02-12338-MTL116__PACKSHOT__01.jpg?v=1778624214"
   },
   {
    "id": "ss-gimaguas-gray-ashley-minidress",
@@ -11464,9 +11280,9 @@
    "color": "gris",
    "precios": {
     "int": {
-     "precio": "$132",
+     "precio": "$130",
      "antes": "$270",
-     "eur": 114,
+     "eur": 112,
      "link": "https://www.ssense.com/en-mx/women/product/gimaguas/gray-ashley-minidress/19514081"
     }
    },
@@ -11484,14 +11300,14 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$132",
+   "precio": "$130",
    "precioAntes": "$270",
-   "precioEUR": 114,
+   "precioEUR": 112,
    "link": "https://www.ssense.com/en-mx/women/product/gimaguas/gray-ashley-minidress/19514081",
    "region": "int",
-   "descuento": "-51%"
+   "descuento": "-52%"
   },
   {
    "id": "ss-ragbone-offwhite-logan-wide",
@@ -11518,7 +11334,7 @@
    "tallas": [
     "WAIST US 33"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
    "tipoTalla": "vaquero",
    "precio": "$137",
@@ -11537,9 +11353,9 @@
    "color": "blanco roto",
    "precios": {
     "int": {
-     "precio": "$143",
+     "precio": "$146",
      "antes": "$305",
-     "eur": 123,
+     "eur": 126,
      "link": "https://www.ssense.com/en-mx/women/product/filippa-k/off-white-rib-miniskirt/12384441"
     }
    },
@@ -11555,14 +11371,14 @@
     "S",
     "XL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$143",
+   "precio": "$146",
    "precioAntes": "$305",
-   "precioEUR": 123,
+   "precioEUR": 126,
    "link": "https://www.ssense.com/en-mx/women/product/filippa-k/off-white-rib-miniskirt/12384441",
    "region": "int",
-   "descuento": "-53%"
+   "descuento": "-52%"
   },
   {
    "id": "ss-wmm-venaco-stripe-tee",
@@ -11573,9 +11389,9 @@
    "color": "azul marino y blanco",
    "precios": {
     "int": {
-     "precio": "$114",
+     "precio": "$104",
      "antes": "$200",
-     "eur": 98,
+     "eur": 89,
      "link": "https://www.ssense.com/en-mx/women/product/weekend-max-mara/navy-and-white-venaco-t-shirt/19394821"
     }
    },
@@ -11594,14 +11410,14 @@
     "XL",
     "XXL"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$114",
+   "precio": "$104",
    "precioAntes": "$200",
-   "precioEUR": 98,
+   "precioEUR": 89,
    "link": "https://www.ssense.com/en-mx/women/product/weekend-max-mara/navy-and-white-venaco-t-shirt/19394821",
    "region": "int",
-   "descuento": "-43%"
+   "descuento": "-48%"
   },
   {
    "id": "ss-ragbone-kelly-stripe-tee",
@@ -11612,9 +11428,9 @@
    "color": "blanco y azul",
    "precios": {
     "int": {
-     "precio": "$128",
+     "precio": "$100",
      "antes": "$200",
-     "eur": 110,
+     "eur": 86,
      "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/white-and-blue-kelly-boxy-striped-long-sleeve-t-shirt/18643131"
     }
    },
@@ -11629,14 +11445,14 @@
     "XXS",
     "XS"
    ],
-   "visto": "2026-12-09",
+   "visto": "2026-12-16",
    "alta": "2026-12-09",
-   "precio": "$128",
+   "precio": "$100",
    "precioAntes": "$200",
-   "precioEUR": 110,
+   "precioEUR": 86,
    "link": "https://www.ssense.com/en-mx/women/product/rag-and-bone/white-and-blue-kelly-boxy-striped-long-sleeve-t-shirt/18643131",
    "region": "int",
-   "descuento": "-36%"
+   "descuento": "-50%"
   },
   {
    "id": "otr-av-dadoulove-coral",
@@ -15530,11 +15346,17 @@
      "antes": "$455",
      "eur": 196,
      "link": "https://www.ssense.com/en-us/women/product/gimaguas/white-marietta-coat/19513941"
+    },
+    "int": {
+     "precio": "$354",
+     "antes": "$680",
+     "eur": 304,
+     "link": "https://www.ssense.com/en-mx/women/product/gimaguas/white-marietta-coat/19513941"
     }
    },
    "descuento": "-50%",
    "tienda": "Ssense",
-   "region": "us",
+   "region": "g",
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/gimaguas/white-marietta-coat/19513941",
    "linkVerificado": true,
@@ -15548,7 +15370,7 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-15"
   },
   {
@@ -15567,11 +15389,17 @@
      "antes": "$510",
      "eur": 136,
      "link": "https://www.ssense.com/en-us/women/product/apc/beige-belted-jacket/18655481"
+    },
+    "int": {
+     "precio": "$259",
+     "antes": "$740",
+     "eur": 223,
+     "link": "https://www.ssense.com/en-mx/women/product/apc/beige-belted-jacket/18655481"
     }
    },
    "descuento": "-69%",
    "tienda": "Ssense",
-   "region": "us",
+   "region": "g",
    "boutique": false,
    "link": "https://www.ssense.com/en-us/women/product/apc/beige-belted-jacket/18655481",
    "linkVerificado": true,
@@ -15584,7 +15412,7 @@
     "FR 38",
     "FR 42"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-16",
    "alta": "2026-12-15"
   },
   {
@@ -15809,6 +15637,1875 @@
    ],
    "visto": "2026-12-15",
    "alta": "2026-12-15"
+  },
+  {
+   "id": "out-seebychloe-pleated-crepe-mini",
+   "marca": "See by Chloé",
+   "nombre": "Minifalda de crepé con pliegue",
+   "nombreEn": "Pleated crepe mini skirt",
+   "categoria": "falda",
+   "color": "crudo",
+   "precios": {
+    "int": {
+     "precio": "$75",
+     "antes": "$395",
+     "eur": 64,
+     "link": "https://theoutnet.com/en-mx/products/see-by-chloe-pleated-crepe-mini-skirt-1"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b479e688-cc29-4a59-ac6a-ffd4fe55305d_a482353f-ccae-4456-b0f2-bcfa59db2a8c.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "See by Chloé Pleated crepe mini skirt The Outnet",
+   "tallas": [
+    "US 12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$75",
+   "precioAntes": "$395",
+   "precioEUR": 64,
+   "link": "https://theoutnet.com/en-mx/products/see-by-chloe-pleated-crepe-mini-skirt-1",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-seebychloe-pleated-crepe-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b479e688-cc29-4a59-ac6a-ffd4fe55305d_a482353f-ccae-4456-b0f2-bcfa59db2a8c.jpg"
+  },
+  {
+   "id": "out-rixo-tillie-floral-midi",
+   "marca": "RIXO",
+   "nombre": "Vestido midi Tillie de punto con estampado floral",
+   "nombreEn": "Tillie floral-print stretch-jersey midi dress",
+   "categoria": "vestido",
+   "color": "multicolor",
+   "precios": {
+    "int": {
+     "precio": "$76",
+     "antes": "$305",
+     "eur": 65,
+     "link": "https://theoutnet.com/en-mx/products/rixo-tillie-floral-print-stretch-jersey-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/8e2f7539-95ce-484c-a270-80d3ca572af7.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "RIXO Tillie floral-print stretch-jersey midi dress The Outnet",
+   "tallas": [
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$76",
+   "precioAntes": "$305",
+   "precioEUR": 65,
+   "link": "https://theoutnet.com/en-mx/products/rixo-tillie-floral-print-stretch-jersey-midi-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-rixo-tillie-floral-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/8e2f7539-95ce-484c-a270-80d3ca572af7.jpg"
+  },
+  {
+   "id": "out-alexmill-striped-jersey-top",
+   "marca": "Alex Mill",
+   "nombre": "Camiseta de rayas de algodón",
+   "nombreEn": "Striped cotton-jersey top",
+   "categoria": "top",
+   "color": "azul marino y blanco",
+   "precios": {
+    "int": {
+     "precio": "$79",
+     "antes": "$125",
+     "eur": 68,
+     "link": "https://theoutnet.com/en-mx/products/alex-mill-striped-cotton-jersey-top"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/543366ff-4abe-4761-ba9e-60adcf248ed9.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Alex Mill Striped cotton-jersey top The Outnet",
+   "tallas": [
+    "US 2",
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$79",
+   "precioAntes": "$125",
+   "precioEUR": 68,
+   "link": "https://theoutnet.com/en-mx/products/alex-mill-striped-cotton-jersey-top",
+   "region": "int",
+   "descuento": "-37%",
+   "imgCut": "cut/out-alexmill-striped-jersey-top.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/543366ff-4abe-4761-ba9e-60adcf248ed9.jpg"
+  },
+  {
+   "id": "out-dvf-eloise-wrap-midi",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido midi cruzado Eloise estampado",
+   "nombreEn": "Eloise printed crepe wrap-effect midi dress",
+   "categoria": "vestido",
+   "color": "verde azulado",
+   "precios": {
+    "int": {
+     "precio": "$79",
+     "antes": "$418",
+     "eur": 68,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-eloise-printed-crepe-wrap-effect-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e88d3f75-8e24-496e-871d-a508b36fd51a_9d54ff75-09ce-4fc5-ad7f-a207c3ae878f.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Eloise printed crepe wrap-effect midi dress The Outnet",
+   "tallas": [
+    "US 0",
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$79",
+   "precioAntes": "$418",
+   "precioEUR": 68,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-eloise-printed-crepe-wrap-effect-midi-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-dvf-eloise-wrap-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e88d3f75-8e24-496e-871d-a508b36fd51a_9d54ff75-09ce-4fc5-ad7f-a207c3ae878f.jpg"
+  },
+  {
+   "id": "out-ulla-esen-paisley-top",
+   "marca": "Ulla Johnson",
+   "nombre": "Top Esen de lana con estampado paisley",
+   "nombreEn": "Esen paisley-print wool-blend top",
+   "categoria": "top",
+   "color": "crudo y teja",
+   "precios": {
+    "int": {
+     "precio": "$79",
+     "antes": "$420",
+     "eur": 68,
+     "link": "https://theoutnet.com/en-mx/products/ulla-johnson-esen-paisley-print-wool-blend-top-in-brick-size-12"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bdf2f82-938f-44d5-8063-dc00416f55ed.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Esen paisley-print wool-blend top The Outnet",
+   "tallas": [
+    "US 0",
+    "US 2",
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$79",
+   "precioAntes": "$420",
+   "precioEUR": 68,
+   "link": "https://theoutnet.com/en-mx/products/ulla-johnson-esen-paisley-print-wool-blend-top-in-brick-size-12",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-ulla-esen-paisley-top.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bdf2f82-938f-44d5-8063-dc00416f55ed.jpg"
+  },
+  {
+   "id": "out-dvf-hallie-jersey-midi",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido midi Hallie de punto efecto cruzado",
+   "nombreEn": "Hallie wrap-effect stretch-jersey midi dress",
+   "categoria": "vestido",
+   "color": "negro",
+   "precios": {
+    "int": {
+     "precio": "$80",
+     "antes": "$318",
+     "eur": 69,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-hallie-wrap-effect-stretch-jersey-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9249180942562__iris__1__46376663162892567_F.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Diane von Furstenberg Hallie wrap-effect stretch-jersey midi dress The Outnet",
+   "tallas": [
+    "US 8"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$80",
+   "precioAntes": "$318",
+   "precioEUR": 69,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-hallie-wrap-effect-stretch-jersey-midi-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-dvf-hallie-jersey-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9249180942562__iris__1__46376663162892567_F.jpg"
+  },
+  {
+   "id": "out-zimmermann-stripe-knit-midi",
+   "marca": "Zimmermann",
+   "nombre": "Falda midi de punto a rayas",
+   "nombreEn": "Striped knitted midi skirt",
+   "categoria": "falda",
+   "color": "amarillo y teja",
+   "precios": {
+    "int": {
+     "precio": "$80",
+     "antes": "$425",
+     "eur": 69,
+     "link": "https://theoutnet.com/en-mx/products/zimmermann-striped-knitted-midi-skirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/7465c230-813f-4e64-9480-cfec309f6184.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Zimmermann Striped knitted midi skirt The Outnet",
+   "tallas": [
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$80",
+   "precioAntes": "$425",
+   "precioEUR": 69,
+   "link": "https://theoutnet.com/en-mx/products/zimmermann-striped-knitted-midi-skirt",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-zimmermann-stripe-knit-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/7465c230-813f-4e64-9480-cfec309f6184.jpg"
+  },
+  {
+   "id": "out-alexmill-val-poplin-shirt",
+   "marca": "Alex Mill",
+   "nombre": "Camisa Val de popelín de algodón",
+   "nombreEn": "Val cotton-poplin shirt",
+   "categoria": "top",
+   "color": "beige",
+   "precios": {
+    "int": {
+     "precio": "$84",
+     "antes": "$145",
+     "eur": 72,
+     "link": "https://theoutnet.com/en-mx/products/alex-mill-val-cotton-poplin-shirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/90946daa-39cd-437a-b181-3e3601f925bb.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Alex Mill Val cotton-poplin shirt The Outnet",
+   "tallas": [
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$84",
+   "precioAntes": "$145",
+   "precioEUR": 72,
+   "link": "https://theoutnet.com/en-mx/products/alex-mill-val-cotton-poplin-shirt",
+   "region": "int",
+   "descuento": "-42%",
+   "imgCut": "cut/out-alexmill-val-poplin-shirt.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/90946daa-39cd-437a-b181-3e3601f925bb.jpg"
+  },
+  {
+   "id": "out-bash-floral-crepe-blouse",
+   "marca": "ba&sh",
+   "nombre": "Blusa de crepé con estampado floral",
+   "nombreEn": "Floral-print crepe blouse",
+   "categoria": "top",
+   "color": "negro y crudo",
+   "precios": {
+    "int": {
+     "precio": "$86",
+     "antes": "$230",
+     "eur": 74,
+     "link": "https://theoutnet.com/en-mx/products/bash-floral-print-crepe-blouse"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0447b535-2e74-48e2-be43-3606a1cb77a5.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "ba&sh Floral-print crepe blouse The Outnet",
+   "tallas": [
+    "US 8"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$86",
+   "precioAntes": "$230",
+   "precioEUR": 74,
+   "link": "https://theoutnet.com/en-mx/products/bash-floral-print-crepe-blouse",
+   "region": "int",
+   "descuento": "-63%",
+   "imgCut": "cut/out-bash-floral-crepe-blouse.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0447b535-2e74-48e2-be43-3606a1cb77a5.jpg"
+  },
+  {
+   "id": "out-nililotan-paris-cropped-pants",
+   "marca": "Nili Lotan",
+   "nombre": "Pantalón Paris tobillero de sarga",
+   "nombreEn": "Paris cropped stretch-cotton twill tapered pants",
+   "categoria": "bottom",
+   "color": "verde caqui",
+   "precios": {
+    "int": {
+     "precio": "$86",
+     "antes": "$345",
+     "eur": 74,
+     "link": "https://theoutnet.com/en-mx/products/nili-lotan-paris-cropped-stretch-cotton-twill-tapered-pants"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b4e1d130-4dbd-47f6-ac4a-f0d3a8b82cc1.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Nili Lotan Paris cropped stretch-cotton twill tapered pants The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$86",
+   "precioAntes": "$345",
+   "precioEUR": 74,
+   "link": "https://theoutnet.com/en-mx/products/nili-lotan-paris-cropped-stretch-cotton-twill-tapered-pants",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-nililotan-paris-cropped-pants.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b4e1d130-4dbd-47f6-ac4a-f0d3a8b82cc1.jpg"
+  },
+  {
+   "id": "out-vince-kick-flare-jeans",
+   "marca": "Vince",
+   "nombre": "Vaqueros kick flare de tiro medio",
+   "nombreEn": "Mid-rise kick-flare jeans",
+   "categoria": "bottom",
+   "color": "azul claro",
+   "precios": {
+    "int": {
+     "precio": "$93",
+     "antes": "$368",
+     "eur": 80,
+     "link": "https://theoutnet.com/en-mx/products/vince-mid-rise-kick-flare-jeans"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/55c490e1-ea13-4619-88f9-acd77399e7d4.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Vince Mid-rise kick-flare jeans The Outnet",
+   "tallas": [
+    "US 2",
+    "US 8"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "tipoTalla": "vaquero",
+   "precio": "$93",
+   "precioAntes": "$368",
+   "precioEUR": 80,
+   "link": "https://theoutnet.com/en-mx/products/vince-mid-rise-kick-flare-jeans",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-vince-kick-flare-jeans.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/55c490e1-ea13-4619-88f9-acd77399e7d4.jpg"
+  },
+  {
+   "id": "out-vb-saude-shirt-dress",
+   "marca": "Veronica Beard",
+   "nombre": "Vestido camisero corto Saude",
+   "nombreEn": "Saude cotton-blend mini shirt dress",
+   "categoria": "vestido",
+   "color": "beige",
+   "precios": {
+    "int": {
+     "precio": "$94",
+     "antes": "$498",
+     "eur": 81,
+     "link": "https://theoutnet.com/en-mx/products/veronica-beard-saude-cotton-blend-mini-shirt-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b96ac013-05e4-435f-b093-92d1690b3cee.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Veronica Beard Saude cotton-blend mini shirt dress The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$94",
+   "precioAntes": "$498",
+   "precioEUR": 81,
+   "link": "https://theoutnet.com/en-mx/products/veronica-beard-saude-cotton-blend-mini-shirt-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-vb-saude-shirt-dress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b96ac013-05e4-435f-b093-92d1690b3cee.jpg"
+  },
+  {
+   "id": "out-rixo-printed-crepon-mini",
+   "marca": "RIXO",
+   "nombre": "Vestido corto de crepón estampado",
+   "nombreEn": "Printed crepon mini dress",
+   "categoria": "vestido",
+   "color": "verde menta",
+   "precios": {
+    "int": {
+     "precio": "$95",
+     "antes": "$303",
+     "eur": 82,
+     "link": "https://theoutnet.com/en-mx/products/printed-crepon-mini-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/56d0ec10-70b1-4aad-834a-32f46f9b1ae7.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "RIXO Printed crepon mini dress The Outnet",
+   "tallas": [
+    "US 12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$95",
+   "precioAntes": "$303",
+   "precioEUR": 82,
+   "link": "https://theoutnet.com/en-mx/products/printed-crepon-mini-dress",
+   "region": "int",
+   "descuento": "-69%",
+   "imgCut": "cut/out-rixo-printed-crepon-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/56d0ec10-70b1-4aad-834a-32f46f9b1ae7.jpg"
+  },
+  {
+   "id": "out-theory-twill-blazer",
+   "marca": "Theory",
+   "nombre": "Blazer de sarga de algodón",
+   "nombreEn": "Cotton-blend twill blazer",
+   "categoria": "chaqueta",
+   "color": "verde oliva",
+   "precios": {
+    "int": {
+     "precio": "$104",
+     "antes": "$415",
+     "eur": 89,
+     "link": "https://theoutnet.com/en-mx/products/theory-cotton-blend-twill-blazer"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/a06ed7a5-76c6-42e6-a56a-277a6b42f17e.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Theory Cotton-blend twill blazer The Outnet",
+   "tallas": [
+    "US 00"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$104",
+   "precioAntes": "$415",
+   "precioEUR": 89,
+   "link": "https://theoutnet.com/en-mx/products/theory-cotton-blend-twill-blazer",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-theory-twill-blazer.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/a06ed7a5-76c6-42e6-a56a-277a6b42f17e.jpg"
+  },
+  {
+   "id": "out-vince-gabardine-jacket",
+   "marca": "Vince",
+   "nombre": "Chaqueta de gabardina de algodón",
+   "nombreEn": "Cotton-blend gabardine jacket",
+   "categoria": "chaqueta",
+   "color": "blanco",
+   "precios": {
+    "int": {
+     "precio": "$125",
+     "antes": "$498",
+     "eur": 108,
+     "link": "https://theoutnet.com/en-mx/products/vince-cotton-blend-gabardine-jacket"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/04ba3cf2-8370-4b11-87c3-b7ff6e910001.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Vince Cotton-blend gabardine jacket The Outnet",
+   "tallas": [
+    "US 00",
+    "US 6"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$125",
+   "precioAntes": "$498",
+   "precioEUR": 108,
+   "link": "https://theoutnet.com/en-mx/products/vince-cotton-blend-gabardine-jacket",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/04ba3cf2-8370-4b11-87c3-b7ff6e910001.jpg",
+   "imgCutMal": true
+  },
+  {
+   "id": "out-toteme-straight-jeans",
+   "marca": "Toteme",
+   "nombre": "Vaqueros rectos de tiro alto",
+   "nombreEn": "High-rise straight-leg jeans",
+   "categoria": "bottom",
+   "color": "azul medio",
+   "precios": {
+    "int": {
+     "precio": "$113",
+     "antes": "$300",
+     "eur": 97,
+     "link": "https://theoutnet.com/en-mx/products/toteme-high-rise-straight-leg-jeans-2"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4a334466-a84a-4dfc-9b34-a8d918a016cf_3720f6aa-475b-4f88-a0b2-5d905fdd6b4b.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Toteme High-rise straight-leg jeans The Outnet",
+   "tallas": [
+    "US 0",
+    "US 8"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "tipoTalla": "vaquero",
+   "precio": "$113",
+   "precioAntes": "$300",
+   "precioEUR": 97,
+   "link": "https://theoutnet.com/en-mx/products/toteme-high-rise-straight-leg-jeans-2",
+   "region": "int",
+   "descuento": "-62%",
+   "imgCut": "cut/out-toteme-straight-jeans.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/4a334466-a84a-4dfc-9b34-a8d918a016cf_3720f6aa-475b-4f88-a0b2-5d905fdd6b4b.jpg"
+  },
+  {
+   "id": "out-zimmermann-floral-flared-pants",
+   "marca": "Zimmermann",
+   "nombre": "Pantalón acampanado de lino con estampado floral y cinturón",
+   "nombreEn": "Belted floral-print linen-gauze flared pants",
+   "categoria": "bottom",
+   "color": "naranja y crudo",
+   "precios": {
+    "int": {
+     "precio": "$124",
+     "antes": "$495",
+     "eur": 107,
+     "link": "https://theoutnet.com/en-mx/products/zimmermann-belted-floral-print-linen-gauze-flared-pants"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/68d5ecc0-d477-4ce9-807a-e8453991cf69.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Zimmermann Belted floral-print linen-gauze flared pants The Outnet",
+   "tallas": [
+    "US 2",
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$124",
+   "precioAntes": "$495",
+   "precioEUR": 107,
+   "link": "https://theoutnet.com/en-mx/products/zimmermann-belted-floral-print-linen-gauze-flared-pants",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-zimmermann-floral-flared-pants.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/68d5ecc0-d477-4ce9-807a-e8453991cf69.jpg"
+  },
+  {
+   "id": "out-ulla-greta-printed-blouse",
+   "marca": "Ulla Johnson",
+   "nombre": "Blusa Greta de crepé estampada",
+   "nombreEn": "Greta printed crepe blouse",
+   "categoria": "top",
+   "color": "multicolor",
+   "precios": {
+    "int": {
+     "precio": "$123",
+     "antes": "$390",
+     "eur": 106,
+     "link": "https://theoutnet.com/en-mx/products/ulla-johnson-greta-printed-crepe-blouse"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/50c233ec-7ab1-411c-892a-d97787df242a_d65f6ed8-0329-4887-9ebd-088e1f8b4b7d.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Greta printed crepe blouse The Outnet",
+   "tallas": [
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$123",
+   "precioAntes": "$390",
+   "precioEUR": 106,
+   "link": "https://theoutnet.com/en-mx/products/ulla-johnson-greta-printed-crepe-blouse",
+   "region": "int",
+   "descuento": "-68%",
+   "imgCut": "cut/out-ulla-greta-printed-blouse.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/50c233ec-7ab1-411c-892a-d97787df242a_d65f6ed8-0329-4887-9ebd-088e1f8b4b7d.jpg"
+  },
+  {
+   "id": "out-frame-poplin-shirt-dress",
+   "marca": "Frame",
+   "nombre": "Vestido camisero sin mangas de popelín",
+   "nombreEn": "Cotton-poplin sleeveless shirt dress",
+   "categoria": "vestido",
+   "color": "blanco",
+   "precios": {
+    "int": {
+     "precio": "$131",
+     "antes": "$348",
+     "eur": 113,
+     "link": "https://theoutnet.com/en-mx/products/frame-cotton-poplin-sleeveless-shirt-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9045e66a-1600-45be-9b8c-c18a2d4a4b97.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Frame Cotton-poplin sleeveless shirt dress The Outnet",
+   "tallas": [
+    "US 2",
+    "US 4",
+    "US 6",
+    "US 8"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$131",
+   "precioAntes": "$348",
+   "precioEUR": 113,
+   "link": "https://theoutnet.com/en-mx/products/frame-cotton-poplin-sleeveless-shirt-dress",
+   "region": "int",
+   "descuento": "-62%",
+   "imgCut": "cut/out-frame-poplin-shirt-dress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9045e66a-1600-45be-9b8c-c18a2d4a4b97.jpg"
+  },
+  {
+   "id": "out-sandro-tweed-mini",
+   "marca": "Sandro",
+   "nombre": "Minifalda de tweed de algodón",
+   "nombreEn": "Cotton-blend tweed mini skirt",
+   "categoria": "falda",
+   "color": "crudo",
+   "precios": {
+    "int": {
+     "precio": "$125",
+     "antes": "$200",
+     "eur": 108,
+     "link": "https://theoutnet.com/en-mx/products/sandro-cotton-blend-tweed-mini-skirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/26709c39-72ac-4f95-8a24-8d2b93654931.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Sandro Cotton-blend tweed mini skirt The Outnet",
+   "tallas": [
+    "US 10"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$125",
+   "precioAntes": "$200",
+   "precioEUR": 108,
+   "link": "https://theoutnet.com/en-mx/products/sandro-cotton-blend-tweed-mini-skirt",
+   "region": "int",
+   "descuento": "-38%",
+   "imgCut": "cut/out-sandro-tweed-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/26709c39-72ac-4f95-8a24-8d2b93654931.jpg"
+  },
+  {
+   "id": "out-theory-wool-wide-pants",
+   "marca": "Theory",
+   "nombre": "Pantalón ancho de lana",
+   "nombreEn": "Wool-blend wide-leg pants",
+   "categoria": "bottom",
+   "color": "negro",
+   "precios": {
+    "int": {
+     "precio": "$99",
+     "antes": "$315",
+     "eur": 85,
+     "link": "https://theoutnet.com/en-mx/products/theory-wool-blend-wide-leg-pants"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e36d7b5b-8d6c-4792-a1db-e4746bc6c63d.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Theory Wool-blend wide-leg pants The Outnet",
+   "tallas": [
+    "US 8",
+    "US 10"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$99",
+   "precioAntes": "$315",
+   "precioEUR": 85,
+   "link": "https://theoutnet.com/en-mx/products/theory-wool-blend-wide-leg-pants",
+   "region": "int",
+   "descuento": "-69%",
+   "imgCut": "cut/out-theory-wool-wide-pants.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e36d7b5b-8d6c-4792-a1db-e4746bc6c63d.jpg"
+  },
+  {
+   "id": "out-loulou-basiluzzo-tee-gris",
+   "marca": "Loulou de Saison",
+   "nombre": "Camiseta Basiluzzo de algodón",
+   "nombreEn": "Basiluzzo cotton-jersey T-shirt",
+   "categoria": "top",
+   "color": "gris",
+   "precios": {
+    "int": {
+     "precio": "$55",
+     "antes": "$80",
+     "eur": 47,
+     "link": "https://theoutnet.com/en-mx/products/loulou-studio-basiluzzo-cotton-jersey-t-shirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/8c6b4dad-5f0b-42f6-ba3a-b0013d030fce.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Loulou de Saison Basiluzzo cotton-jersey T-shirt The Outnet",
+   "tallas": [
+    "US 10"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$55",
+   "precioAntes": "$80",
+   "precioEUR": 47,
+   "link": "https://theoutnet.com/en-mx/products/loulou-studio-basiluzzo-cotton-jersey-t-shirt",
+   "region": "int",
+   "descuento": "-31%",
+   "imgCut": "cut/out-loulou-basiluzzo-tee-gris.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/8c6b4dad-5f0b-42f6-ba3a-b0013d030fce.jpg"
+  },
+  {
+   "id": "out-loulou-basiluzzo-tee-blanca",
+   "marca": "Loulou de Saison",
+   "nombre": "Camiseta Basiluzzo de algodón",
+   "nombreEn": "Basiluzzo cotton-jersey T-shirt",
+   "categoria": "top",
+   "color": "blanco",
+   "precios": {
+    "int": {
+     "precio": "$56",
+     "antes": "$100",
+     "eur": 48,
+     "link": "https://theoutnet.com/en-mx/products/loulou-studio-basiluzzo-cotton-jersey-t-shirt-1"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/2fcdca5f-fecd-4466-8a7e-c3fb6f5d9da3.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Loulou de Saison Basiluzzo cotton-jersey T-shirt The Outnet",
+   "tallas": [
+    "US 10"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$56",
+   "precioAntes": "$100",
+   "precioEUR": 48,
+   "link": "https://theoutnet.com/en-mx/products/loulou-studio-basiluzzo-cotton-jersey-t-shirt-1",
+   "region": "int",
+   "descuento": "-44%",
+   "imgCut": "cut/out-loulou-basiluzzo-tee-blanca.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/2fcdca5f-fecd-4466-8a7e-c3fb6f5d9da3.jpg"
+  },
+  {
+   "id": "out-ganni-ruched-floral-mini",
+   "marca": "Ganni",
+   "nombre": "Vestido corto fruncido de satén con estampado floral",
+   "nombreEn": "Ruched floral-print stretch-satin mini dress",
+   "categoria": "vestido",
+   "color": "fucsia",
+   "precios": {
+    "int": {
+     "precio": "$49",
+     "antes": "$255",
+     "eur": 42,
+     "link": "https://theoutnet.com/en-mx/products/ganni-ruched-floral-print-stretch-satin-mini-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/329f9e28-c5e8-4093-9665-b5bad1e12c99_b15397a9-d256-4f8d-a281-9605df922489.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ganni Ruched floral-print stretch-satin mini dress The Outnet",
+   "tallas": [
+    "US 0",
+    "US 4",
+    "US 10-12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$49",
+   "precioAntes": "$255",
+   "precioEUR": 42,
+   "link": "https://theoutnet.com/en-mx/products/ganni-ruched-floral-print-stretch-satin-mini-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-ganni-ruched-floral-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/329f9e28-c5e8-4093-9665-b5bad1e12c99_b15397a9-d256-4f8d-a281-9605df922489.jpg"
+  },
+  {
+   "id": "out-castaner-carina-wedge",
+   "marca": "Castañer",
+   "nombre": "Alpargatas de cuña Carina 80",
+   "nombreEn": "Carina 80 canvas wedge espadrilles",
+   "categoria": "calzado",
+   "color": "negro",
+   "precios": {
+    "int": {
+     "precio": "$51",
+     "antes": "$135",
+     "eur": 44,
+     "link": "https://theoutnet.com/en-mx/products/carina-80-canvas-wedge-espadrilles"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d555f02e-21a9-4a26-900c-f3d05fe4c902.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Castañer Carina 80 canvas wedge espadrilles The Outnet",
+   "tallas": [
+    "US 5",
+    "US 11"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$51",
+   "precioAntes": "$135",
+   "precioEUR": 44,
+   "link": "https://theoutnet.com/en-mx/products/carina-80-canvas-wedge-espadrilles",
+   "region": "int",
+   "descuento": "-62%",
+   "imgCut": "cut/out-castaner-carina-wedge.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d555f02e-21a9-4a26-900c-f3d05fe4c902.jpg"
+  },
+  {
+   "id": "out-dvf-freddie-printed-blouse",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Blusa Freddie de crepé estampada",
+   "nombreEn": "Freddie printed crepe blouse",
+   "categoria": "top",
+   "color": "morado",
+   "precios": {
+    "int": {
+     "precio": "$60",
+     "antes": "$318",
+     "eur": 52,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-freddie-printed-crepe-blouse"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b96f44a5-28c1-4884-ae3d-21703df0105c.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Freddie printed crepe blouse The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$60",
+   "precioAntes": "$318",
+   "precioEUR": 52,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-freddie-printed-crepe-blouse",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-dvf-freddie-printed-blouse.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/b96f44a5-28c1-4884-ae3d-21703df0105c.jpg"
+  },
+  {
+   "id": "out-theory-treeca-linen-pants",
+   "marca": "Theory",
+   "nombre": "Pantalón Treeca tobillero de lino",
+   "nombreEn": "Treeca cropped slim-leg linen-blend pants",
+   "categoria": "bottom",
+   "color": "teja",
+   "precios": {
+    "int": {
+     "precio": "$61",
+     "antes": "$325",
+     "eur": 52,
+     "link": "https://theoutnet.com/en-mx/products/theory-treeca-cropped-slim-leg-pants-in-linen-blend"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9f7af271-1b26-47c0-9377-becdd42f12aa.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Theory Treeca cropped slim-leg linen-blend pants The Outnet",
+   "tallas": [
+    "US 16"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$61",
+   "precioAntes": "$325",
+   "precioEUR": 52,
+   "link": "https://theoutnet.com/en-mx/products/theory-treeca-cropped-slim-leg-pants-in-linen-blend",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-theory-treeca-linen-pants.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9f7af271-1b26-47c0-9377-becdd42f12aa.jpg"
+  },
+  {
+   "id": "out-rixo-halter-midi",
+   "marca": "RIXO",
+   "nombre": "Vestido midi halter de punto estampado",
+   "nombreEn": "Printed jersey halterneck midi dress",
+   "categoria": "vestido",
+   "color": "rojo y rosa",
+   "precios": {
+    "int": {
+     "precio": "$64",
+     "antes": "$336",
+     "eur": 55,
+     "link": "https://theoutnet.com/en-mx/products/rixo-printed-jersey-halterneck-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/46376663163030978_F.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "RIXO Printed jersey halterneck midi dress The Outnet",
+   "tallas": [
+    "US 12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$64",
+   "precioAntes": "$336",
+   "precioEUR": 55,
+   "link": "https://theoutnet.com/en-mx/products/rixo-printed-jersey-halterneck-midi-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-rixo-halter-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/46376663163030978_F.jpg"
+  },
+  {
+   "id": "out-tibi-gingham-mini",
+   "marca": "Tibi",
+   "nombre": "Minifalda de cuadros vichy",
+   "nombreEn": "Gingham twill mini skirt",
+   "categoria": "falda",
+   "color": "azul marino y blanco",
+   "precios": {
+    "int": {
+     "precio": "$71",
+     "antes": "$375",
+     "eur": 61,
+     "link": "https://theoutnet.com/en-mx/products/tibi-gingham-twill-mini-skirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/bacdbe73-5aea-4822-a97b-0c6941af5725.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Tibi Gingham twill mini skirt The Outnet",
+   "tallas": [
+    "US 00",
+    "US 0",
+    "US 2",
+    "US 4",
+    "US 6",
+    "US 8"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$71",
+   "precioAntes": "$375",
+   "precioEUR": 61,
+   "link": "https://theoutnet.com/en-mx/products/tibi-gingham-twill-mini-skirt",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-tibi-gingham-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/bacdbe73-5aea-4822-a97b-0c6941af5725.jpg"
+  },
+  {
+   "id": "out-theory-tweed-mini",
+   "marca": "Theory",
+   "nombre": "Minifalda de tweed con cinturón",
+   "nombreEn": "Belted cotton-blend tweed mini skirt",
+   "categoria": "falda",
+   "color": "rosa multicolor",
+   "precios": {
+    "int": {
+     "precio": "$74",
+     "antes": "$295",
+     "eur": 64,
+     "link": "https://theoutnet.com/en-mx/products/theory-belted-cotton-blend-tweed-mini-skirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/735b9d5d-b66d-4324-ab5a-181f9671ef88.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Theory Belted cotton-blend tweed mini skirt The Outnet",
+   "tallas": [
+    "US 2",
+    "US 4",
+    "US 8",
+    "US 10",
+    "US 12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$74",
+   "precioAntes": "$295",
+   "precioEUR": 64,
+   "link": "https://theoutnet.com/en-mx/products/theory-belted-cotton-blend-tweed-mini-skirt",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-theory-tweed-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/735b9d5d-b66d-4324-ab5a-181f9671ef88.jpg"
+  },
+  {
+   "id": "out-paige-sharene-floral-blouse",
+   "marca": "PAIGE",
+   "nombre": "Blusa Sharene de gasa con estampado floral",
+   "nombreEn": "Sharene floral-print gauze blouse",
+   "categoria": "top",
+   "color": "azul lavanda",
+   "precios": {
+    "int": {
+     "precio": "$38",
+     "antes": "$199",
+     "eur": 33,
+     "link": "https://theoutnet.com/en-mx/products/paige-sharene-floral-print-gauze-blouse"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/73d97170-71b4-49f6-9071-7ca266e2c3f1.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "PAIGE Sharene floral-print gauze blouse The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$38",
+   "precioAntes": "$199",
+   "precioEUR": 33,
+   "link": "https://theoutnet.com/en-mx/products/paige-sharene-floral-print-gauze-blouse",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-paige-sharene-floral-blouse.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/73d97170-71b4-49f6-9071-7ca266e2c3f1.jpg"
+  },
+  {
+   "id": "out-dvf-dover-floral-top",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Top corto Dover con estampado floral",
+   "nombreEn": "Dover cropped floral-print canvas top",
+   "categoria": "top",
+   "color": "fucsia",
+   "precios": {
+    "int": {
+     "precio": "$43",
+     "antes": "$288",
+     "eur": 37,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-dover-cropped-floral-print-canvas-top"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1342fc8e-2690-4d57-a067-7304d46767d9.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Dover cropped floral-print canvas top The Outnet",
+   "tallas": [
+    "US 12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$43",
+   "precioAntes": "$288",
+   "precioEUR": 37,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-dover-cropped-floral-print-canvas-top",
+   "region": "int",
+   "descuento": "-85%",
+   "imgCut": "cut/out-dvf-dover-floral-top.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1342fc8e-2690-4d57-a067-7304d46767d9.jpg"
+  },
+  {
+   "id": "out-alexmill-everyday-rib-top",
+   "marca": "Alex Mill",
+   "nombre": "Camiseta Everyday de canalé",
+   "nombreEn": "Everyday ribbed cotton-blend top",
+   "categoria": "top",
+   "color": "lila",
+   "precios": {
+    "int": {
+     "precio": "$49",
+     "antes": "$78",
+     "eur": 42,
+     "link": "https://theoutnet.com/en-mx/products/alex-mill-everyday-ribbed-cotton-blend-top"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/47561b9d-928b-49d3-9ae9-d7b0d48ca541.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Alex Mill Everyday ribbed cotton-blend top The Outnet",
+   "tallas": [
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$49",
+   "precioAntes": "$78",
+   "precioEUR": 42,
+   "link": "https://theoutnet.com/en-mx/products/alex-mill-everyday-ribbed-cotton-blend-top",
+   "region": "int",
+   "descuento": "-37%",
+   "imgCut": "cut/out-alexmill-everyday-rib-top.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/47561b9d-928b-49d3-9ae9-d7b0d48ca541.jpg"
+  },
+  {
+   "id": "out-dvf-arlene-leopard-top",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Top Arlene con estampado de leopardo",
+   "nombreEn": "Arlene leopard-print stretch-ponte top",
+   "categoria": "top",
+   "color": "azul y rosa",
+   "precios": {
+    "int": {
+     "precio": "$56",
+     "antes": "$298",
+     "eur": 48,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-arlene-leopard-print-stretch-ponte-top"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/086dbefe-47b4-4acb-9bb7-273570645cc4_d0681543-fe1f-418d-870f-81cc0a9f8d58.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Arlene leopard-print stretch-ponte top The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$56",
+   "precioAntes": "$298",
+   "precioEUR": 48,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-arlene-leopard-print-stretch-ponte-top",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-dvf-arlene-leopard-top.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/086dbefe-47b4-4acb-9bb7-273570645cc4_d0681543-fe1f-418d-870f-81cc0a9f8d58.jpg"
+  },
+  {
+   "id": "out-dvf-dario-floral-blouse",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Blusa Dario con estampado floral",
+   "nombreEn": "Dario floral-print slub woven blouse",
+   "categoria": "top",
+   "color": "azul y verde",
+   "precios": {
+    "int": {
+     "precio": "$56",
+     "antes": "$298",
+     "eur": 48,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-dario-floral-print-slub-woven-blouse"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/3a9be2c8-691c-43dc-81ef-ec0e451e207d.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Dario floral-print slub woven blouse The Outnet",
+   "tallas": [
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$56",
+   "precioAntes": "$298",
+   "precioEUR": 48,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-dario-floral-print-slub-woven-blouse",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-dvf-dario-floral-blouse.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/3a9be2c8-691c-43dc-81ef-ec0e451e207d.jpg"
+  },
+  {
+   "id": "ss-binya-green-retorno-mini",
+   "marca": "BINYA",
+   "nombre": "Minifalda Retorno estampada",
+   "nombreEn": "Green Retorno miniskirt",
+   "categoria": "falda",
+   "color": "verde",
+   "precios": {
+    "int": {
+     "precio": "$34",
+     "antes": "$160",
+     "eur": 29,
+     "link": "https://www.ssense.com/en-mx/women/product/binya/green-retorno-miniskirt/14076601"
+    }
+   },
+   "tienda": "Ssense",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://img.ssensemedia.com/images/f_auto,c_limit,w_1920/232557F090006_1/binya-green-retorno-miniskirt.jpg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "BINYA Green Retorno miniskirt Ssense",
+   "tallas": [
+    "XL"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$34",
+   "precioAntes": "$160",
+   "precioEUR": 29,
+   "link": "https://www.ssense.com/en-mx/women/product/binya/green-retorno-miniskirt/14076601",
+   "region": "int",
+   "descuento": "-79%"
+  },
+  {
+   "id": "out-dvf-roxanna-floral-wrap",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido midi cruzado Roxanna de popelín floral",
+   "nombreEn": "Roxanna floral-print cotton-blend poplin midi wrap dress",
+   "categoria": "vestido",
+   "color": "rosa",
+   "precios": {
+    "int": {
+     "precio": "$109",
+     "antes": "$578",
+     "eur": 94,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-roxanna-floral-print-cotton-blend-poplin-midi-wrap-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/dead63b4-f2ca-4a5f-998e-7bbf4cd3a290.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Roxanna floral-print cotton-blend poplin midi wrap dress The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$109",
+   "precioAntes": "$578",
+   "precioEUR": 94,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-roxanna-floral-print-cotton-blend-poplin-midi-wrap-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-dvf-roxanna-floral-wrap.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/dead63b4-f2ca-4a5f-998e-7bbf4cd3a290.jpg"
+  },
+  {
+   "id": "out-toteme-straight-jeans-negro",
+   "marca": "Toteme",
+   "nombre": "Vaqueros rectos de tiro alto",
+   "nombreEn": "High-rise straight-leg jeans",
+   "categoria": "bottom",
+   "color": "negro",
+   "precios": {
+    "int": {
+     "precio": "$124",
+     "antes": "$330",
+     "eur": 107,
+     "link": "https://theoutnet.com/en-mx/products/toteme-high-rise-straight-leg-jeans-1"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/2688a8ea-b5de-4d95-8096-bb8b78dbc4d8_0bd64c2e-9e6c-4a46-ae33-0195090038f6.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Toteme High-rise straight-leg jeans The Outnet",
+   "tallas": [
+    "US 0",
+    "US 2",
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "tipoTalla": "vaquero",
+   "precio": "$124",
+   "precioAntes": "$330",
+   "precioEUR": 107,
+   "link": "https://theoutnet.com/en-mx/products/toteme-high-rise-straight-leg-jeans-1",
+   "region": "int",
+   "descuento": "-62%",
+   "imgCut": "cut/out-toteme-straight-jeans-negro.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/2688a8ea-b5de-4d95-8096-bb8b78dbc4d8_0bd64c2e-9e6c-4a46-ae33-0195090038f6.jpg"
+  },
+  {
+   "id": "out-ulla-fayette-check-dress",
+   "marca": "Ulla Johnson",
+   "nombre": "Vestido Fayette de cuadros de algodón",
+   "nombreEn": "Fayette gathered checked cotton-voile dress",
+   "categoria": "vestido",
+   "color": "azul y gris",
+   "precios": {
+    "int": {
+     "precio": "$116",
+     "antes": "$465",
+     "eur": 100,
+     "link": "https://theoutnet.com/en-mx/products/ulla-johnson-fayette-gathered-checked-cotton-voile-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/61da951b-fcec-4137-a875-20ec0cd106b6.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Fayette gathered checked cotton-voile dress The Outnet",
+   "tallas": [
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$116",
+   "precioAntes": "$465",
+   "precioEUR": 100,
+   "link": "https://theoutnet.com/en-mx/products/ulla-johnson-fayette-gathered-checked-cotton-voile-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-ulla-fayette-check-dress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/61da951b-fcec-4137-a875-20ec0cd106b6.jpg"
+  },
+  {
+   "id": "out-ulla-alita-floral-mini",
+   "marca": "Ulla Johnson",
+   "nombre": "Vestido corto Alita de popelín floral",
+   "nombreEn": "Alita floral-print cotton-poplin mini dress",
+   "categoria": "vestido",
+   "color": "verde",
+   "precios": {
+    "int": {
+     "precio": "$123",
+     "antes": "$488",
+     "eur": 106,
+     "link": "https://theoutnet.com/en-mx/products/alita-floral-print-cotton-poplin-mini-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d8a95ca7-642f-4bb5-b1d3-198c41a2f555.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Alita floral-print cotton-poplin mini dress The Outnet",
+   "tallas": [
+    "US 0",
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$123",
+   "precioAntes": "$488",
+   "precioEUR": 106,
+   "link": "https://theoutnet.com/en-mx/products/alita-floral-print-cotton-poplin-mini-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-ulla-alita-floral-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d8a95ca7-642f-4bb5-b1d3-198c41a2f555.jpg"
+  },
+  {
+   "id": "out-sandro-ribbed-button-sweater",
+   "marca": "Sandro",
+   "nombre": "Jersey de canalé con botones",
+   "nombreEn": "Ribbed-knit button-front sweater",
+   "categoria": "top",
+   "color": "camel",
+   "precios": {
+    "int": {
+     "precio": "$133",
+     "antes": "$265",
+     "eur": 114,
+     "link": "https://theoutnet.com/en-mx/products/sandro-ribbed-knit-button-front-sweater"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0ee096de-5c02-4f66-9f27-f1d186cba322_0760bfb1-4d1a-46bc-a835-c150662abf01.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Sandro Ribbed-knit button-front sweater The Outnet",
+   "tallas": [
+    "US 10"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$133",
+   "precioAntes": "$265",
+   "precioEUR": 114,
+   "link": "https://theoutnet.com/en-mx/products/sandro-ribbed-knit-button-front-sweater",
+   "region": "int",
+   "descuento": "-50%",
+   "imgCut": "cut/out-sandro-ribbed-button-sweater.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0ee096de-5c02-4f66-9f27-f1d186cba322_0760bfb1-4d1a-46bc-a835-c150662abf01.jpg"
+  },
+  {
+   "id": "out-dvf-anaba-floral-midi",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido midi Anaba de crepé de china floral",
+   "nombreEn": "Anaba twisted floral-print crepe de chine midi dress",
+   "categoria": "vestido",
+   "color": "azul y fucsia",
+   "precios": {
+    "int": {
+     "precio": "$100",
+     "antes": "$398",
+     "eur": 86,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-anaba-twisted-floral-print-crepe-de-chine-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bcadf13-719c-4934-aa0d-b977e64aba03_fc0b104c-d76a-4f0e-9a60-f5f209a9dbcc.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Anaba twisted floral-print crepe de chine midi dress The Outnet",
+   "tallas": [
+    "US 00"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$100",
+   "precioAntes": "$398",
+   "precioEUR": 86,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-anaba-twisted-floral-print-crepe-de-chine-midi-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-dvf-anaba-floral-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bcadf13-719c-4934-aa0d-b977e64aba03_fc0b104c-d76a-4f0e-9a60-f5f209a9dbcc.jpg"
+  },
+  {
+   "id": "out-dvf-ileana-georgette-midi",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido midi Ileana de georgette estampado",
+   "nombreEn": "Ileana printed georgette midi dress",
+   "categoria": "vestido",
+   "color": "fucsia",
+   "precios": {
+    "int": {
+     "precio": "$100",
+     "antes": "$398",
+     "eur": 86,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-ileana-printed-georgette-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1commerce-product-200554239486594-371d4deb96f74c7af6403629.avif",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Ileana printed georgette midi dress The Outnet",
+   "tallas": [
+    "US 2"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$100",
+   "precioAntes": "$398",
+   "precioEUR": 86,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-ileana-printed-georgette-midi-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-dvf-ileana-georgette-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1commerce-product-200554239486594-371d4deb96f74c7af6403629.avif"
+  },
+  {
+   "id": "out-sandro-pleated-drill-mini",
+   "marca": "Sandro",
+   "nombre": "Minifalda de dril con pliegues",
+   "nombreEn": "Pleated drill mini skirt",
+   "categoria": "falda",
+   "color": "marrón",
+   "precios": {
+    "int": {
+     "precio": "$105",
+     "antes": "$280",
+     "eur": 90,
+     "link": "https://theoutnet.com/en-mx/products/sandro-pleated-drill-mini-skirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/143718c5-0b00-46dd-86fc-0fb5724608c7.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Sandro Pleated drill mini skirt The Outnet",
+   "tallas": [
+    "US 8",
+    "US 10"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$105",
+   "precioAntes": "$280",
+   "precioEUR": 90,
+   "link": "https://theoutnet.com/en-mx/products/sandro-pleated-drill-mini-skirt",
+   "region": "int",
+   "descuento": "-62%",
+   "imgCut": "cut/out-sandro-pleated-drill-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/143718c5-0b00-46dd-86fc-0fb5724608c7.jpg"
+  },
+  {
+   "id": "out-ulla-daisy-printed-mini",
+   "marca": "Ulla Johnson",
+   "nombre": "Vestido corto Daisy de crepé estampado",
+   "nombreEn": "Daisy printed crepe mini dress",
+   "categoria": "vestido",
+   "color": "verde y negro",
+   "precios": {
+    "int": {
+     "precio": "$108",
+     "antes": "$570",
+     "eur": 93,
+     "link": "https://theoutnet.com/en-mx/products/ulla-johnson-daisy-printed-crepe-mini-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/a9bd617a-5e27-4598-8123-10fdabef078f.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Daisy printed crepe mini dress The Outnet",
+   "tallas": [
+    "US 0",
+    "US 2",
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$108",
+   "precioAntes": "$570",
+   "precioEUR": 93,
+   "link": "https://theoutnet.com/en-mx/products/ulla-johnson-daisy-printed-crepe-mini-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-ulla-daisy-printed-mini.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/a9bd617a-5e27-4598-8123-10fdabef078f.jpg"
+  },
+  {
+   "id": "out-dvf-sheska-ruched-dress",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido Sheska fruncido de punto estampado",
+   "nombreEn": "Sheska ruched printed jersey dress",
+   "categoria": "vestido",
+   "color": "verde lima",
+   "precios": {
+    "int": {
+     "precio": "$95",
+     "antes": "$378",
+     "eur": 82,
+     "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-sheska-ruched-printed-jersey-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/95764b12-9247-40dd-baba-ff26bee64684.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Sheska ruched printed jersey dress The Outnet",
+   "tallas": [
+    "US 0"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$95",
+   "precioAntes": "$378",
+   "precioEUR": 82,
+   "link": "https://theoutnet.com/en-mx/products/diane-von-furstenberg-sheska-ruched-printed-jersey-dress",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-dvf-sheska-ruched-dress.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/95764b12-9247-40dd-baba-ff26bee64684.jpg"
+  },
+  {
+   "id": "out-joseph-coleman-pants",
+   "marca": "Joseph",
+   "nombre": "Pantalón Coleman tobillero de sarga de lana",
+   "nombreEn": "Coleman cropped wool-blend twill slim-leg pants",
+   "categoria": "bottom",
+   "color": "camel",
+   "precios": {
+    "int": {
+     "precio": "$98",
+     "antes": "$515",
+     "eur": 84,
+     "link": "https://theoutnet.com/en-mx/products/joseph-coleman-cropped-wool-blend-twill-slim-leg-pants"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/210f78b3-3f8b-45e3-a235-6b97660a9058.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Joseph Coleman cropped wool-blend twill slim-leg pants The Outnet",
+   "tallas": [
+    "US 12"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$98",
+   "precioAntes": "$515",
+   "precioEUR": 84,
+   "link": "https://theoutnet.com/en-mx/products/joseph-coleman-cropped-wool-blend-twill-slim-leg-pants",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-joseph-coleman-pants.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/210f78b3-3f8b-45e3-a235-6b97660a9058.jpg"
+  },
+  {
+   "id": "out-dvf-dominique-floral-midi",
+   "marca": "Diane von Furstenberg",
+   "nombre": "Vestido midi Dominique de crepé floral con volantes",
+   "nombreEn": "Dominique tiered floral-print crepe midi dress",
+   "categoria": "vestido",
+   "color": "fucsia",
+   "precios": {
+    "int": {
+     "precio": "$98",
+     "antes": "$518",
+     "eur": 84,
+     "link": "https://theoutnet.com/en-mx/products/dominique-tiered-floral-print-crepe-midi-dress"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/dec8ae32-4365-4e13-a8bf-87d15967be0a_7494912d-571f-4d20-9384-9b237153c99e.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Diane von Furstenberg Dominique tiered floral-print crepe midi dress The Outnet",
+   "tallas": [
+    "US 0",
+    "US 2",
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$98",
+   "precioAntes": "$518",
+   "precioEUR": 84,
+   "link": "https://theoutnet.com/en-mx/products/dominique-tiered-floral-print-crepe-midi-dress",
+   "region": "int",
+   "descuento": "-81%",
+   "imgCut": "cut/out-dvf-dominique-floral-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/dec8ae32-4365-4e13-a8bf-87d15967be0a_7494912d-571f-4d20-9384-9b237153c99e.jpg"
+  },
+  {
+   "id": "out-ulla-llara-printed-top",
+   "marca": "Ulla Johnson",
+   "nombre": "Top Llara de popelín estampado",
+   "nombreEn": "Llara printed cotton-poplin top",
+   "categoria": "top",
+   "color": "marrón multicolor",
+   "precios": {
+    "int": {
+     "precio": "$91",
+     "antes": "$290",
+     "eur": 78,
+     "link": "https://theoutnet.com/en-mx/products/ulla-johnson-llara-printed-cotton-poplin-top-1"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1a183bf4-7ba4-42b1-ad7a-46e60e52a99e_cc10cbfd-4788-4945-a3c6-58f0e1cf2663.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ulla Johnson Llara printed cotton-poplin top The Outnet",
+   "tallas": [
+    "US 00"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$91",
+   "precioAntes": "$290",
+   "precioEUR": 78,
+   "link": "https://theoutnet.com/en-mx/products/ulla-johnson-llara-printed-cotton-poplin-top-1",
+   "region": "int",
+   "descuento": "-69%",
+   "imgCut": "cut/out-ulla-llara-printed-top.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/1a183bf4-7ba4-42b1-ad7a-46e60e52a99e_cc10cbfd-4788-4945-a3c6-58f0e1cf2663.jpg"
+  },
+  {
+   "id": "out-vince-satin-wrap-midi",
+   "marca": "Vince",
+   "nombre": "Falda midi de satén efecto cruzado",
+   "nombreEn": "Wrap-effect satin midi skirt",
+   "categoria": "falda",
+   "color": "rojo",
+   "precios": {
+    "int": {
+     "precio": "$99",
+     "antes": "$395",
+     "eur": 85,
+     "link": "https://theoutnet.com/en-mx/products/vince-wrap-effect-satin-midi-skirt"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9242055344354__iris__1__46376663162898318_F.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Vince Wrap-effect satin midi skirt The Outnet",
+   "tallas": [
+    "US 4"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$99",
+   "precioAntes": "$395",
+   "precioEUR": 85,
+   "link": "https://theoutnet.com/en-mx/products/vince-wrap-effect-satin-midi-skirt",
+   "region": "int",
+   "descuento": "-75%",
+   "imgCut": "cut/out-vince-satin-wrap-midi.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/9242055344354__iris__1__46376663162898318_F.jpg"
+  },
+  {
+   "id": "out-theory-crepe-tapered-pants",
+   "marca": "Theory",
+   "nombre": "Pantalón de crepé con cordón",
+   "nombreEn": "Crepe tapered pants",
+   "categoria": "bottom",
+   "color": "negro",
+   "precios": {
+    "int": {
+     "precio": "$111",
+     "antes": "$295",
+     "eur": 95,
+     "link": "https://theoutnet.com/en-mx/products/theory-crepe-tapered-pants"
+    }
+   },
+   "tienda": "The Outnet",
+   "boutique": false,
+   "linkVerificado": true,
+   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0a8e5a35-2c49-43fc-8cdc-0e0ce845cbd3.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Theory Crepe tapered pants The Outnet",
+   "tallas": [
+    "US 6"
+   ],
+   "visto": "2026-12-16",
+   "alta": "2026-12-16",
+   "precio": "$111",
+   "precioAntes": "$295",
+   "precioEUR": 95,
+   "link": "https://theoutnet.com/en-mx/products/theory-crepe-tapered-pants",
+   "region": "int",
+   "descuento": "-62%",
+   "imgCut": "cut/out-theory-crepe-tapered-pants.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0a8e5a35-2c49-43fc-8cdc-0e0ce845cbd3.jpg"
   }
  ]
 }
