@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-21",
  "prendas": [
   {
    "id": "e-nap-staud-bea-patent",
@@ -316,7 +316,7 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07"
   },
   {
@@ -471,7 +471,7 @@
    "tallas": [
     "35"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/e1e47dc1-43ba-4133-a99d-faa761bf2b1e_89f0315c-bf33-43a7-8f9d-753902d2cfc8.jpg?v=1783186809",
    "imgCut": "cut/out-ganni-chelsea-red.webp"
@@ -523,7 +523,7 @@
     "41",
     "40"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-buckled-boots.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/57b94497-612f-4b1f-a452-c46879354bac.jpg?v=1783390065"
@@ -562,7 +562,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Ganni Laces leather shoulder bag The Outnet",
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-laces-bag.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/d3a65a0a-5a41-469e-87bc-a2fa5d297b2b.jpg?v=1783395180"
@@ -601,7 +601,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Ganni Leather shoulder bag The Outnet",
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-06",
    "imgCut": "cut/e-ganni-leather-anthracite.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/3d98445b-3d3a-4d61-a994-cabe8198081b.jpg?v=1783391304"
@@ -1049,7 +1049,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Jacquemus Le Chiquito Moyen leather tote The Outnet",
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-06",
    "imgCut": "cut/e-jacq-chiquito-moyen.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/fbf93f6b-fe5b-4280-a517-41370d2e52ea.jpg?v=1783202041"
@@ -1632,12 +1632,12 @@
    "color": "multicolor",
    "precioAntes": "170 €",
    "precio": "102 €",
-   "precioEUR": 102,
+   "precioEUR": 102.0,
    "precios": {
     "eu": {
      "precio": "102 €",
      "antes": "170 €",
-     "eur": 102,
+     "eur": 102.0,
      "link": "https://farmrio.eu/products/garden-of-life-multicolor-ruffled-blouse"
     },
     "us": {
@@ -1659,11 +1659,10 @@
    "estampado": true,
    "q": "FARM Rio Garden Of Life front ties blouse FARM Rio",
    "tallas": [
-    "XXS",
-    "XS",
-    "S"
+    "S",
+    "M"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-garden-of-life-blouse.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73520.005_2/farm-rio.jpg"
@@ -1677,12 +1676,12 @@
    "color": "crudo",
    "precioAntes": "280 €",
    "precio": "196 €",
-   "precioEUR": 196,
+   "precioEUR": 196.0,
    "precios": {
     "eu": {
      "precio": "196 €",
      "antes": "280 €",
-     "eur": 196,
+     "eur": 196.0,
      "link": "https://farmrio.eu/products/emily-floral-tapestry-off-white-midi-dress"
     },
     "us": {
@@ -1704,14 +1703,13 @@
    "estampado": true,
    "q": "FARM Rio Emily Floral Tapestry rope ties midi dress FARM Rio",
    "tallas": [
-    "XXS",
     "XS",
     "S",
     "M",
     "L",
     "XL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-21",
    "alta": "2026-12-07"
   },
   {
@@ -1723,12 +1721,12 @@
    "color": "crudo",
    "precioAntes": "320 €",
    "precio": "192 €",
-   "precioEUR": 192,
+   "precioEUR": 192.0,
    "precios": {
     "eu": {
      "precio": "192 €",
      "antes": "320 €",
-     "eur": 192,
+     "eur": 192.0,
      "link": "https://farmrio.eu/products/emily-floral-tapestry-off-white-maxi-dress"
     },
     "us": {
@@ -1754,48 +1752,13 @@
     "XS",
     "S",
     "M",
+    "L",
     "XL"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-emily-drawstring-midi.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73542.001_2/farm-rio.jpg"
-  },
-  {
-   "id": "era-farmrio-jelly-flower",
-   "marca": "FARM Rio",
-   "nombre": "Sandalias planas de flores",
-   "nombreEn": "Flower jelly flat sandals",
-   "categoria": "calzado",
-   "color": "marrón",
-   "precioAntes": "100 €",
-   "precio": "50 €",
-   "precioEUR": 50.0,
-   "precios": {
-    "eu": {
-     "precio": "50 €",
-     "antes": "100 €",
-     "eur": 50.0,
-     "link": "https://www.eraldo.com/products/farm-rio-boots-328731"
-    }
-   },
-   "descuento": "-50%",
-   "tienda": "Eraldo",
-   "region": "eu",
-   "boutique": true,
-   "link": "https://www.eraldo.com/products/farm-rio-boots-328731",
-   "linkVerificado": true,
-   "img": "https://www.eraldo.com/cdn/shop/files/7444955_c65bd8a1-0a74-499b-b48d-4a58720c969c_3200x.jpg?v=1774941600",
-   "foto": "producto",
-   "estampado": true,
-   "q": "FARM Rio Flower jelly flat sandals Eraldo",
-   "tallas": [
-    "6/7 US"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-07",
-   "imgCut": "cut/era-farmrio-jelly-flower.webp",
-   "imgCutDe": "https://www.eraldo.com/cdn/shop/files/7444955_c65bd8a1-0a74-499b-b48d-4a58720c969c_3200x.jpg?v=1774941600"
   },
   {
    "id": "farm-coast-scarf-blouse",
@@ -1806,7 +1769,7 @@
    "color": "crudo",
    "precioAntes": "210 €",
    "precio": "147 €",
-   "precioEUR": 147,
+   "precioEUR": 147.0,
    "precios": {
     "us": {
      "precio": "$99",
@@ -1817,7 +1780,7 @@
     "eu": {
      "precio": "147 €",
      "antes": "210 €",
-     "eur": 147,
+     "eur": 147.0,
      "link": "https://farmrio.eu/products/coast-scarf-off-white-long-sleeve-blouse"
     }
    },
@@ -1833,11 +1796,11 @@
    "estampado": true,
    "q": "FARM Rio Coast Scarf long sleeve blouse FARM Rio",
    "tallas": [
-    "XXS",
     "XS",
-    "S"
+    "S",
+    "M"
    ],
-   "visto": "2026-12-15",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/farm-coast-scarf-blouse.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I73532.001_2/farm-rio.jpg"
@@ -2340,8 +2303,8 @@
    "categoria": "bottom",
    "color": "camel",
    "precioAntes": "495 €",
-   "precio": "282 €",
-   "precioEUR": 282.0,
+   "precio": "257 €",
+   "precioEUR": 257.0,
    "precios": {
     "us": {
      "precio": "$153",
@@ -2350,9 +2313,9 @@
      "link": "https://www.ssense.com/en-us/women/product/isabel-marant-etoile/tan-opalyna-jeans/18795701"
     },
     "eu": {
-     "precio": "282 €",
+     "precio": "257 €",
      "antes": "495 €",
-     "eur": 282.0,
+     "eur": 257.0,
      "link": "https://www.ssense.com/en-es/women/product/isabel-marant-etoile/tan-opalyna-jeans/18795701"
     },
     "int": {
@@ -2362,7 +2325,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/tan-opalyna-jeans/18795701"
     }
    },
-   "descuento": "-43%",
+   "descuento": "-48%",
    "tienda": "Ssense",
    "region": "g",
    "boutique": false,
@@ -2377,7 +2340,7 @@
     "FR 36"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07"
   },
   {
@@ -2500,17 +2463,17 @@
    "categoria": "top",
    "color": "crudo",
    "precioAntes": "145 €",
-   "precio": "41,99 €",
-   "precioEUR": 41.99,
+   "precio": "44,99 €",
+   "precioEUR": 44.99,
    "precios": {
     "eu": {
-     "precio": "41,99 €",
+     "precio": "44,99 €",
      "antes": "145 €",
-     "eur": 41.99,
+     "eur": 44.99,
      "link": "https://www.otrium.es/product/long-sleeves-knit-ecru-2"
     }
    },
-   "descuento": "-71%",
+   "descuento": "-69%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -2520,10 +2483,9 @@
    "foto": "modelo",
    "estampado": false,
    "q": "ba&sh Long-sleeve knit sweater Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "tallas": [
-    "M",
     "L"
    ]
   },
@@ -2555,7 +2517,7 @@
    "foto": "producto",
    "estampado": true,
    "q": "Rich & Royal Striped boat-neck sweater Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-rr-stripe-boatneck.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/cb0a6771-508f-41b9-b245-b1460ec26b6f.jpeg",
@@ -2563,42 +2525,6 @@
     "XS",
     "L",
     "XL"
-   ]
-  },
-  {
-   "id": "otr-reiss-woolcash-cream",
-   "marca": "Reiss",
-   "nombre": "Jersey de lana y cachemir crema",
-   "nombreEn": "Wool-cashmere crew-neck sweater",
-   "categoria": "top",
-   "color": "crema",
-   "precioAntes": "170 €",
-   "precio": "112 €",
-   "precioEUR": 112.0,
-   "precios": {
-    "eu": {
-     "precio": "112 €",
-     "antes": "170 €",
-     "eur": 112.0,
-     "link": "https://www.otrium.es/product/wool-cashmere-crew-neck-cream-2"
-    }
-   },
-   "descuento": "-34%",
-   "tienda": "Otrium",
-   "region": "eu",
-   "boutique": true,
-   "link": "https://www.otrium.es/product/wool-cashmere-crew-neck-cream-2",
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/1bb142d3-f918-45b1-b3b4-8d4ff15371ba.jpeg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Reiss Wool-cashmere crew-neck sweater Otrium",
-   "visto": "2026-12-14",
-   "alta": "2026-12-07",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/1bb142d3-f918-45b1-b3b4-8d4ff15371ba.jpeg",
-   "imgCut": "cut/otr-reiss-woolcash-cream.webp",
-   "tallas": [
-    "XS"
    ]
   },
   {
@@ -2629,12 +2555,13 @@
    "foto": "modelo",
    "estampado": false,
    "q": "French Connection Popcorn cable-knit cotton jumper Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "tallas": [
     "XS",
     "S",
-    "M"
+    "M",
+    "L"
    ]
   },
   {
@@ -2645,17 +2572,17 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "90 €",
-   "precio": "37,99 €",
-   "precioEUR": 37.99,
+   "precio": "31,99 €",
+   "precioEUR": 31.99,
    "precios": {
     "eu": {
-     "precio": "37,99 €",
+     "precio": "31,99 €",
      "antes": "90 €",
-     "eur": 37.99,
+     "eur": 31.99,
      "link": "https://www.otrium.es/product/jana-stripe-jumper-black-multi"
     }
    },
-   "descuento": "-58%",
+   "descuento": "-64%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -2665,7 +2592,7 @@
    "foto": "producto",
    "estampado": true,
    "q": "White Stuff Striped crew-neck jumper Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-ws-jana-stripe.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2026/03/5063390750097_01KMG6KX6PW4D6T4A191P6Y7DZ.jpg",
@@ -2701,7 +2628,7 @@
    "foto": "producto",
    "estampado": true,
    "q": "White Stuff Printed jersey midi dress Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-ws-megan-print.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/84887909-3d36-49f7-8c2a-43d8a8875bce.jpeg",
@@ -2741,7 +2668,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Pinko Two-tone cotton sweater Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-pinko-calasparra.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2022/10/8055209530775_01GGHSDEQ6VWB06YY5RMS0X0JC.jpg",
@@ -2832,12 +2759,12 @@
    "color": "morado",
    "precioAntes": "195 €",
    "precio": "136,51 €",
-   "precioEUR": 137,
+   "precioEUR": 136.51,
    "precios": {
     "eu": {
      "precio": "136,51 €",
      "antes": "195 €",
-     "eur": 137,
+     "eur": 136.51,
      "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-pinko-107262a3fy.html?cSel=019"
     }
    },
@@ -2854,7 +2781,7 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07"
   },
   {
@@ -2901,17 +2828,17 @@
    "categoria": "top",
    "color": "verde",
    "precioAntes": "119,95 €",
-   "precio": "46,99 €",
-   "precioEUR": 46.99,
+   "precio": "59,99 €",
+   "precioEUR": 59.99,
    "precios": {
     "eu": {
-     "precio": "46,99 €",
+     "precio": "59,99 €",
      "antes": "119,95 €",
-     "eur": 46.99,
+     "eur": 59.99,
      "link": "https://www.otrium.es/product/crew-neck-pullover-garden-green-mix"
     }
    },
-   "descuento": "-61%",
+   "descuento": "-50%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -2921,7 +2848,7 @@
    "foto": "modelo",
    "estampado": false,
    "q": "Scotch & Soda Crew-neck sweater Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "tallas": [
     "XS",
@@ -2939,17 +2866,17 @@
    "categoria": "abrigo",
    "color": "beige",
    "precioAntes": "239,95 €",
-   "precio": "95,99 €",
-   "precioEUR": 95.99,
+   "precio": "107 €",
+   "precioEUR": 107.0,
    "precios": {
     "eu": {
-     "precio": "95,99 €",
+     "precio": "107 €",
      "antes": "239,95 €",
-     "eur": 95.99,
+     "eur": 107.0,
      "link": "https://www.otrium.es/product/flowy-trenchcoat-travertine"
     }
    },
-   "descuento": "-60%",
+   "descuento": "-55%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -2959,7 +2886,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Scotch & Soda Flowy belted trench coat Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-ss-flowy-trench.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/65dcf62f-3fb1-43f0-b368-c7e18665629e.jpeg",
@@ -2979,17 +2906,17 @@
    "categoria": "top",
    "color": "negro",
    "precioAntes": "200 €",
-   "precio": "36,99 €",
-   "precioEUR": 36.99,
+   "precio": "40,99 €",
+   "precioEUR": 40.99,
    "precios": {
     "eu": {
-     "precio": "36,99 €",
+     "precio": "40,99 €",
      "antes": "200 €",
-     "eur": 36.99,
+     "eur": 40.99,
      "link": "https://www.otrium.es/product/denise-v-neck-wrap-l-floral-paisley-black-2"
     }
    },
-   "descuento": "-82%",
+   "descuento": "-80%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -2999,7 +2926,7 @@
    "foto": "producto",
    "estampado": true,
    "q": "Guess by Marciano Floral paisley wrap top Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-guess-denise-paisley.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/f6b37221-cf5a-4378-8e71-93f258128998.jpeg",
@@ -3020,17 +2947,17 @@
    "categoria": "vestido",
    "color": "marrón",
    "precioAntes": "199 €",
-   "precio": "72,99 €",
-   "precioEUR": 72.99,
+   "precio": "70,99 €",
+   "precioEUR": 70.99,
    "precios": {
     "eu": {
-     "precio": "72,99 €",
+     "precio": "70,99 €",
      "antes": "199 €",
-     "eur": 72.99,
+     "eur": 70.99,
      "link": "https://www.otrium.es/product/mina-dress-pardus-honey-brown"
     }
    },
-   "descuento": "-63%",
+   "descuento": "-64%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -3040,7 +2967,7 @@
    "foto": "producto",
    "estampado": true,
    "q": "AllSaints Leopard-print maxi dress Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-as-mina-pardus.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/82d1cf0d-af80-4d7c-aeca-b7ebfdd5df04.jpeg",
@@ -3059,17 +2986,17 @@
    "categoria": "abrigo",
    "color": "rojo",
    "precioAntes": "325 €",
-   "precio": "107 €",
-   "precioEUR": 107.0,
+   "precio": "89,99 €",
+   "precioEUR": 89.99,
    "precios": {
     "eu": {
-     "precio": "107 €",
+     "precio": "89,99 €",
      "antes": "325 €",
-     "eur": 107.0,
+     "eur": 89.99,
      "link": "https://www.otrium.es/product/red-long-coat-with-houndstooth-pattern"
     }
    },
-   "descuento": "-67%",
+   "descuento": "-72%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -3079,7 +3006,7 @@
    "foto": "producto",
    "estampado": true,
    "q": "IKKS Red houndstooth long coat Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-ikks-houndstooth-coat.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2025/07/3605433240299_01K0TZE7F83X2SAPKZZSYMSM8C.jpg",
@@ -3090,42 +3017,6 @@
    ]
   },
   {
-   "id": "otr-gant-car-coat",
-   "marca": "GANT",
-   "nombre": "Abrigo corto beige",
-   "nombreEn": "Car coat",
-   "categoria": "abrigo",
-   "color": "beige",
-   "precioAntes": "300 €",
-   "precio": "120 €",
-   "precioEUR": 120.0,
-   "precios": {
-    "eu": {
-     "precio": "120 €",
-     "antes": "300 €",
-     "eur": 120.0,
-     "link": "https://www.otrium.es/product/car-coat-oat-beige"
-    }
-   },
-   "descuento": "-60%",
-   "tienda": "Otrium",
-   "region": "eu",
-   "boutique": true,
-   "link": "https://www.otrium.es/product/car-coat-oat-beige",
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/519e4aaa-9a2b-4b7f-9721-e17560c4247a.jpeg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "GANT Car coat Otrium",
-   "visto": "2026-12-14",
-   "alta": "2026-12-07",
-   "imgCut": "cut/otr-gant-car-coat.webp",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/519e4aaa-9a2b-4b7f-9721-e17560c4247a.jpeg",
-   "tallas": [
-    "XL"
-   ]
-  },
-  {
    "id": "otr-levis-bree-trench",
    "marca": "Levi's",
    "nombre": "Abrigo largo gris",
@@ -3133,17 +3024,17 @@
    "categoria": "abrigo",
    "color": "gris",
    "precioAntes": "189,95 €",
-   "precio": "83,99 €",
-   "precioEUR": 83.99,
+   "precio": "101 €",
+   "precioEUR": 101.0,
    "precios": {
     "eu": {
-     "precio": "83,99 €",
+     "precio": "101 €",
      "antes": "189,95 €",
-     "eur": 83.99,
+     "eur": 101.0,
      "link": "https://www.otrium.es/product/bree-barn-trench-coat-grey"
     }
    },
-   "descuento": "-56%",
+   "descuento": "-47%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -3153,7 +3044,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Levi's Bree barn trench coat Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-levis-bree-trench.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/2b4e2265-57ac-4f9f-a358-16185bc2de3a.jpeg",
@@ -3162,7 +3053,8 @@
     "XS",
     "S",
     "M",
-    "L"
+    "L",
+    "XXL"
    ]
   },
   {
@@ -3173,13 +3065,13 @@
    "categoria": "bolso",
    "color": "negro",
    "precioAntes": "225 €",
-   "precio": "86,99 €",
-   "precioEUR": 86.99,
+   "precio": "87,99 €",
+   "precioEUR": 87.99,
    "precios": {
     "eu": {
-     "precio": "86,99 €",
+     "precio": "87,99 €",
      "antes": "225 €",
-     "eur": 86.99,
+     "eur": 87.99,
      "link": "https://www.otrium.es/product/sm-handle-satchel-bag-in-black"
     }
    },
@@ -3193,7 +3085,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Michael Kors Small leather handle satchel Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-mk-small-satchel.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2025/10/885e34d0-feb5-4225-9031-299d4c32f64f.jpg",
@@ -3209,17 +3101,17 @@
    "categoria": "calzado",
    "color": "negro",
    "precioAntes": "250 €",
-   "precio": "106 €",
-   "precioEUR": 106.0,
+   "precio": "103 €",
+   "precioEUR": 103.0,
    "precios": {
     "eu": {
-     "precio": "106 €",
+     "precio": "103 €",
      "antes": "250 €",
-     "eur": 106.0,
+     "eur": 103.0,
      "link": "https://www.otrium.es/product/lyle-boot-black"
     }
    },
-   "descuento": "-58%",
+   "descuento": "-59%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -3229,7 +3121,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Michael Kors Lyle leather boots Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-mk-lyle.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/75859a90-4450-442d-9000-8e80fd22b03a.jpeg",
@@ -3237,8 +3129,8 @@
     "37",
     "38",
     "38.5",
-    "39",
-    "40"
+    "40.5",
+    "41"
    ]
   },
   {
@@ -3249,17 +3141,17 @@
    "categoria": "calzado",
    "color": "marrón",
    "precioAntes": "230 €",
-   "precio": "109 €",
-   "precioEUR": 109.0,
+   "precio": "112 €",
+   "precioEUR": 112.0,
    "precios": {
     "eu": {
-     "precio": "109 €",
+     "precio": "112 €",
      "antes": "230 €",
-     "eur": 109.0,
+     "eur": 112.0,
      "link": "https://www.otrium.es/product/ruskin-boots-chestnut-suede"
     }
    },
-   "descuento": "-53%",
+   "descuento": "-51%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -3269,14 +3161,13 @@
    "foto": "producto",
    "estampado": false,
    "q": "Steve Madden Ruskin suede boots Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-sm-ruskin.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/58ae71c6-fa4f-49d6-aaa1-21a1dad03a93.jpeg",
    "tallas": [
     "36",
     "37",
-    "38",
     "39",
     "42"
    ]
@@ -3309,7 +3200,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Timberland Bellevaux suede Chelsea boots Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-tb-bellevaux.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/e8a2ccc5-e12d-47d6-b1eb-886b9a118fd0.jpeg",
@@ -3329,17 +3220,17 @@
    "categoria": "calzado",
    "color": "beige",
    "precioAntes": "232 €",
-   "precio": "92,99 €",
-   "precioEUR": 92.99,
+   "precio": "87,99 €",
+   "precioEUR": 87.99,
    "precios": {
     "eu": {
-     "precio": "92,99 €",
+     "precio": "87,99 €",
      "antes": "232 €",
-     "eur": 92.99,
+     "eur": 87.99,
      "link": "https://www.otrium.es/product/ankle-boots-barley"
     }
    },
-   "descuento": "-60%",
+   "descuento": "-62%",
    "tienda": "Otrium",
    "region": "eu",
    "boutique": true,
@@ -3349,7 +3240,7 @@
    "foto": "producto",
    "estampado": false,
    "q": "Unisa Leather ankle boots Otrium",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/otr-unisa-barley.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/11/b7072e16-866e-4038-a1fd-fd846b1bd5c6.jpeg",
@@ -3362,42 +3253,6 @@
    ]
   },
   {
-   "id": "gig-smaxmara-turtleneck-gris",
-   "marca": "'S Max Mara",
-   "nombre": "Jersey de cuello alto de lana acanalada gris",
-   "nombreEn": "Ribbed wool turtleneck sweater",
-   "categoria": "top",
-   "color": "gris",
-   "precioAntes": "245 €",
-   "precio": "159,25 €",
-   "precioEUR": 159,
-   "precios": {
-    "eu": {
-     "precio": "159,25 €",
-     "antes": "245 €",
-     "eur": 159,
-     "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-s-max-mara-2629366043600.html?cSel=020"
-    }
-   },
-   "descuento": "-35%",
-   "tienda": "Giglio",
-   "region": "eu",
-   "boutique": true,
-   "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-s-max-mara-2629366043600.html?cSel=020",
-   "linkVerificado": true,
-   "img": "https://img.giglio.com/imager/prodZoom/I86125.020_2/s-max-mara.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "'S Max Mara Ribbed wool turtleneck sweater Giglio",
-   "tallas": [
-    "S"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "imgCut": "cut/gig-smaxmara-turtleneck-gris.webp",
-   "imgCutDe": "https://img.giglio.com/imager/prodZoom/I86125.020_2/s-max-mara.jpg"
-  },
-  {
    "id": "gig-maxmara-studio-pant-camel",
    "marca": "Max Mara Studio",
    "nombre": "Pantalón de lana camel",
@@ -3406,12 +3261,12 @@
    "color": "camel",
    "precioAntes": "249 €",
    "precio": "174,30 €",
-   "precioEUR": 174,
+   "precioEUR": 174.3,
    "precios": {
     "eu": {
      "precio": "174,30 €",
      "antes": "249 €",
-     "eur": 174,
+     "eur": 174.3,
      "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-max-mara-2626136041600.html?cSel=042"
     }
    },
@@ -3421,8 +3276,8 @@
    "boutique": true,
    "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-max-mara-2626136041600.html?cSel=042",
    "linkVerificado": true,
-   "img": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I71341.042_1/max-mara-studio.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0705/3525/0059/files/img_0.69d1582d-77da-44ff-a4b9-3525ac9a91f9.jpg?v=1785249230",
+   "foto": "producto",
    "estampado": false,
    "q": "Max Mara Studio Wool trousers Giglio",
    "tallas": [
@@ -3430,8 +3285,11 @@
     "IT 44",
     "IT 46"
    ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07"
+   "visto": "2026-12-21",
+   "alta": "2026-12-07",
+   "imgFuente": "https://italist.com/products/mm-studio-trousers-beige-5535920267",
+   "imgCut": "cut/gig-maxmara-studio-pant-camel.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0705/3525/0059/files/img_0.69d1582d-77da-44ff-a4b9-3525ac9a91f9.jpg?v=1785249230"
   },
   {
    "id": "gig-polo-rl-woolcash-navy",
@@ -3441,17 +3299,17 @@
    "categoria": "top",
    "color": "azul marino",
    "precioAntes": "245 €",
-   "precio": "171,50 €",
-   "precioEUR": 172,
+   "precio": "147 €",
+   "precioEUR": 147.0,
    "precios": {
     "eu": {
-     "precio": "171,50 €",
+     "precio": "147 €",
      "antes": "245 €",
-     "eur": 172,
+     "eur": 147.0,
      "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-polo-ralph-lauren-211971865.html?cSel=009"
     }
    },
-   "descuento": "-30%",
+   "descuento": "-40%",
    "tienda": "Giglio",
    "region": "eu",
    "boutique": true,
@@ -3464,7 +3322,7 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/gig-polo-rl-woolcash-navy.webp",
    "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/I71222.009_2/polo-ralph-lauren.jpg"
@@ -3493,16 +3351,19 @@
    "boutique": true,
    "link": "https://www.eraldo.com/products/anine-bing-brie-jeans-329930",
    "linkVerificado": true,
-   "img": "https://www.eraldo.com/cdn/shop/files/7540675_3200x.jpg?v=1790463543",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0150/1528/files/AB_BRIE_JEAN_-_CREAM__A-06-12211-YLW31__PACKSHOT_01.jpg?v=1772062985",
+   "foto": "producto",
    "estampado": false,
    "q": "Anine Bing Brie wide-leg jeans Eraldo",
    "tallas": [
     "25 US"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-14",
-   "alta": "2026-12-07"
+   "visto": "2026-12-21",
+   "alta": "2026-12-07",
+   "imgFuente": "https://www.aninebing.com/collections/new-in/products/brie-jean-cream",
+   "imgCut": "cut/era-aninebing-brie.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0150/1528/files/AB_BRIE_JEAN_-_CREAM__A-06-12211-YLW31__PACKSHOT_01.jpg?v=1772062985"
   },
   {
    "id": "era-coh-raine-black",
@@ -3536,7 +3397,7 @@
     "25 US"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "imgCut": "cut/era-coh-raine-black.webp",
    "imgCutDe": "https://www.eraldo.com/cdn/shop/files/7315635_3200x.jpg"
@@ -4036,13 +3897,13 @@
    "color": "rosa",
    "precios": {
     "eu": {
-     "precio": "56,99 €",
+     "precio": "65,99 €",
      "antes": "325 €",
-     "eur": 56.99,
+     "eur": 65.99,
      "link": "https://www.otrium.es/product/long-dress-rose"
     }
    },
-   "descuento": "-82%",
+   "descuento": "-80%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4056,11 +3917,11 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "56,99 €",
+   "precio": "65,99 €",
    "precioAntes": "325 €",
-   "precioEUR": 56.99,
+   "precioEUR": 65.99,
    "link": "https://www.otrium.es/product/long-dress-rose",
    "region": "eu",
    "imgCut": "cut/otr-bash-long-dress-rose.webp",
@@ -4075,9 +3936,9 @@
    "color": "crudo",
    "precios": {
     "eu": {
-     "precio": "47,99 €",
+     "precio": "45,99 €",
      "antes": "295 €",
-     "eur": 47.99,
+     "eur": 45.99,
      "link": "https://www.otrium.es/product/robe-daya-ecru"
     }
    },
@@ -4093,11 +3954,11 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "47,99 €",
+   "precio": "45,99 €",
    "precioAntes": "295 €",
-   "precioEUR": 47.99,
+   "precioEUR": 45.99,
    "link": "https://www.otrium.es/product/robe-daya-ecru",
    "region": "eu",
    "imgCut": "cut/otr-bash-daya-ecru.webp",
@@ -4112,13 +3973,13 @@
    "color": "verde",
    "precios": {
     "eu": {
-     "precio": "80,99 €",
+     "precio": "86,99 €",
      "antes": "445 €",
-     "eur": 80.99,
+     "eur": 86.99,
      "link": "https://www.otrium.es/product/robe-nastasia-vert"
     }
    },
-   "descuento": "-82%",
+   "descuento": "-80%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4130,11 +3991,11 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "80,99 €",
+   "precio": "86,99 €",
    "precioAntes": "445 €",
-   "precioEUR": 80.99,
+   "precioEUR": 86.99,
    "link": "https://www.otrium.es/product/robe-nastasia-vert",
    "region": "eu",
    "imgCut": "cut/otr-bash-nastasia-vert.webp",
@@ -4165,10 +4026,9 @@
    "q": "Ba&sh long dress blue Otrium",
    "tallas": [
     "XS",
-    "S",
-    "XL"
+    "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "106 €",
    "precioAntes": "265 €",
@@ -4204,7 +4064,7 @@
    "tallas": [
     "34"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "40,99 €",
    "precioAntes": "165 €",
@@ -4241,7 +4101,7 @@
     "34",
     "36"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "70,99 €",
    "precioAntes": "285 €",
@@ -4260,13 +4120,13 @@
    "color": "beige estampado",
    "precios": {
     "eu": {
-     "precio": "46,99 €",
+     "precio": "53,99 €",
      "antes": "259 €",
-     "eur": 46.99,
+     "eur": 53.99,
      "link": "https://www.otrium.es/product/desiree-dress-beige-pattern"
     }
    },
-   "descuento": "-82%",
+   "descuento": "-79%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4279,11 +4139,11 @@
     "38",
     "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "46,99 €",
+   "precio": "53,99 €",
    "precioAntes": "259 €",
-   "precioEUR": 46.99,
+   "precioEUR": 53.99,
    "link": "https://www.otrium.es/product/desiree-dress-beige-pattern",
    "region": "eu",
    "imgCut": "cut/otr-stenstroms-desiree.webp",
@@ -4298,13 +4158,13 @@
    "color": "burdeos",
    "precios": {
     "eu": {
-     "precio": "58,99 €",
+     "precio": "49,99 €",
      "antes": "175 €",
-     "eur": 58.99,
+     "eur": 49.99,
      "link": "https://www.otrium.es/product/palomo-dress-burgundy"
     }
    },
-   "descuento": "-66%",
+   "descuento": "-71%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4319,11 +4179,11 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "58,99 €",
+   "precio": "49,99 €",
    "precioAntes": "175 €",
-   "precioEUR": 58.99,
+   "precioEUR": 49.99,
    "link": "https://www.otrium.es/product/palomo-dress-burgundy",
    "region": "eu",
    "imgCut": "cut/otr-iro-palomo-burgundy.webp",
@@ -4338,13 +4198,13 @@
    "color": "beige",
    "precios": {
     "eu": {
-     "precio": "35,99 €",
+     "precio": "37,99 €",
      "antes": "99 €",
-     "eur": 35.99,
+     "eur": 37.99,
      "link": "https://www.otrium.es/product/rosalyn-dress-beige"
     }
    },
-   "descuento": "-64%",
+   "descuento": "-62%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4358,13 +4218,14 @@
     "36",
     "38",
     "40",
-    "42"
+    "42",
+    "44"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "35,99 €",
+   "precio": "37,99 €",
    "precioAntes": "99 €",
-   "precioEUR": 35.99,
+   "precioEUR": 37.99,
    "link": "https://www.otrium.es/product/rosalyn-dress-beige",
    "region": "eu",
    "imgCut": "cut/otr-stories-rosalyn-beige.webp",
@@ -4379,13 +4240,13 @@
    "color": "multicolor floral",
    "precios": {
     "eu": {
-     "precio": "77,99 €",
+     "precio": "89,99 €",
      "antes": "420 €",
-     "eur": 77.99,
+     "eur": 89.99,
      "link": "https://www.otrium.es/product/nouveau-floral-maxi-noveau-fleur"
     }
    },
-   "descuento": "-81%",
+   "descuento": "-79%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4397,13 +4258,14 @@
     "36",
     "38",
     "40",
-    "42"
+    "42",
+    "44"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "77,99 €",
+   "precio": "89,99 €",
    "precioAntes": "420 €",
-   "precioEUR": 77.99,
+   "precioEUR": 89.99,
    "link": "https://www.otrium.es/product/nouveau-floral-maxi-noveau-fleur",
    "region": "eu",
    "imgCut": "cut/otr-marciano-nouveau-floral.webp",
@@ -4435,7 +4297,7 @@
    "tallas": [
     "38"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "47,99 €",
    "precioAntes": "305 €",
@@ -4472,7 +4334,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "82,99 €",
    "precioAntes": "255 €",
@@ -4491,13 +4353,13 @@
    "color": "marfil",
    "precios": {
     "eu": {
-     "precio": "57,99 €",
+     "precio": "54,99 €",
      "antes": "179 €",
-     "eur": 57.99,
+     "eur": 54.99,
      "link": "https://www.otrium.es/product/wms-leelia-printed-midi-bias-cut-skirt-ivory"
     }
    },
-   "descuento": "-68%",
+   "descuento": "-69%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4507,14 +4369,13 @@
    "q": "Ted Baker Leelia printed midi bias cut skirt ivory Otrium",
    "tallas": [
     "38",
-    "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "57,99 €",
+   "precio": "54,99 €",
    "precioAntes": "179 €",
-   "precioEUR": 57.99,
+   "precioEUR": 54.99,
    "link": "https://www.otrium.es/product/wms-leelia-printed-midi-bias-cut-skirt-ivory",
    "region": "eu",
    "imgCutMal": true,
@@ -4529,13 +4390,13 @@
    "color": "café con leche",
    "precios": {
     "eu": {
-     "precio": "38,99 €",
+     "precio": "37,99 €",
      "antes": "149,95 €",
-     "eur": 38.99,
+     "eur": 37.99,
      "link": "https://www.otrium.es/product/long-leopard-print-denim-skirt-caffee-latte"
     }
    },
-   "descuento": "-74%",
+   "descuento": "-75%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4552,11 +4413,11 @@
     "W30",
     "W31"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "38,99 €",
+   "precio": "37,99 €",
    "precioAntes": "149,95 €",
-   "precioEUR": 38.99,
+   "precioEUR": 37.99,
    "link": "https://www.otrium.es/product/long-leopard-print-denim-skirt-caffee-latte",
    "region": "eu",
    "imgCut": "cut/otr-richroyal-leopard-denim-skirt.webp",
@@ -4588,7 +4449,7 @@
    "tallas": [
     "8"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "35,99 €",
    "precioAntes": "225 €",
@@ -4622,10 +4483,9 @@
    "estampado": true,
    "q": "The Kooples daisy dot short skirt pink Otrium",
    "tallas": [
-    "38",
     "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "24,99 €",
    "precioAntes": "155 €",
@@ -4659,10 +4519,9 @@
    "estampado": false,
    "q": "Pinko Goku skirt white black Otrium",
    "tallas": [
-    "38",
-    "40"
+    "38"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "41,99 €",
    "precioAntes": "265 €",
@@ -4698,7 +4557,7 @@
    "tallas": [
     "W23"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "44,99 €",
    "precioAntes": "290 €",
@@ -4732,7 +4591,7 @@
    "tallas": [
     "W25"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "55,99 €",
    "precioAntes": "355 €",
@@ -4749,13 +4608,13 @@
    "color": "azul",
    "precios": {
     "eu": {
-     "precio": "83,99 €",
+     "precio": "86,99 €",
      "antes": "195 €",
-     "eur": 83.99,
+     "eur": 86.99,
      "link": "https://www.otrium.es/product/flare-pin-stitch-jean-blue"
     }
    },
-   "descuento": "-57%",
+   "descuento": "-55%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4765,14 +4624,15 @@
    "q": "Reiss Flare pin stitch jeans Otrium",
    "tallas": [
     "W24L",
+    "W24R",
     "W25R",
     "W26R"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "83,99 €",
+   "precio": "86,99 €",
    "precioAntes": "195 €",
-   "precioEUR": 83.99,
+   "precioEUR": 86.99,
    "link": "https://www.otrium.es/product/flare-pin-stitch-jean-blue",
    "region": "eu",
    "imgCut": "cut/otr-reiss-flare-pinstitch.webp",
@@ -4787,13 +4647,13 @@
    "color": "crudo",
    "precios": {
     "eu": {
-     "precio": "65,99 €",
+     "precio": "58,99 €",
      "antes": "195 €",
-     "eur": 65.99,
+     "eur": 58.99,
      "link": "https://www.otrium.es/product/wide-trousers-offwhite"
     }
    },
-   "descuento": "-66%",
+   "descuento": "-70%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4805,11 +4665,11 @@
     "XS",
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "65,99 €",
+   "precio": "58,99 €",
    "precioAntes": "195 €",
-   "precioEUR": 65.99,
+   "precioEUR": 58.99,
    "link": "https://www.otrium.es/product/wide-trousers-offwhite",
    "region": "eu",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/7e5e0860-71e0-4de9-913b-3af355b7a6bc.jpeg",
@@ -4824,13 +4684,13 @@
    "color": "azul medio",
    "precios": {
     "eu": {
-     "precio": "41,99 €",
+     "precio": "47,99 €",
      "antes": "265 €",
-     "eur": 41.99,
+     "eur": 47.99,
      "link": "https://www.otrium.es/product/hanifi-trouser-mid-blue"
     }
    },
-   "descuento": "-84%",
+   "descuento": "-82%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4840,17 +4700,18 @@
    "q": "IRO Paris Hanifi denim trousers Otrium",
    "tallas": [
     "W24",
+    "W25",
     "W26",
     "W28",
     "W29",
     "W30",
     "W31"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "41,99 €",
+   "precio": "47,99 €",
    "precioAntes": "265 €",
-   "precioEUR": 41.99,
+   "precioEUR": 47.99,
    "link": "https://www.otrium.es/product/hanifi-trouser-mid-blue",
    "region": "eu",
    "imgCut": "cut/otr-iro-hanifi-midblue.webp",
@@ -4865,9 +4726,9 @@
    "color": "crudo",
    "precios": {
     "eu": {
-     "precio": "35,99 €",
+     "precio": "34,99 €",
      "antes": "225 €",
-     "eur": 35.99,
+     "eur": 34.99,
      "link": "https://www.otrium.es/product/pantalon-costume-wide-ecru"
     }
    },
@@ -4880,13 +4741,14 @@
    "estampado": false,
    "q": "The Kooples Wide suit trousers Otrium",
    "tallas": [
-    "36"
+    "36",
+    "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "35,99 €",
+   "precio": "34,99 €",
    "precioAntes": "225 €",
-   "precioEUR": 35.99,
+   "precioEUR": 34.99,
    "link": "https://www.otrium.es/product/pantalon-costume-wide-ecru",
    "region": "eu",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/abe0185b-699f-4f59-ba54-0eba4299fcb1.jpeg",
@@ -4901,13 +4763,13 @@
    "color": "burdeos",
    "precios": {
     "eu": {
-     "precio": "97,99 €",
+     "precio": "94,99 €",
      "antes": "220 €",
-     "eur": 97.99,
+     "eur": 94.99,
      "link": "https://www.otrium.es/product/wide-leg-trouser-burgundy-3"
     }
    },
-   "descuento": "-55%",
+   "descuento": "-57%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4922,11 +4784,11 @@
     "16 REGULAR",
     "18 REGULAR"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "97,99 €",
+   "precio": "94,99 €",
    "precioAntes": "220 €",
-   "precioEUR": 97.99,
+   "precioEUR": 94.99,
    "link": "https://www.otrium.es/product/wide-leg-trouser-burgundy-3",
    "region": "eu",
    "imgCut": "cut/otr-reiss-wideleg-burgundy.webp",
@@ -4941,13 +4803,13 @@
    "color": "verde grisáceo",
    "precios": {
     "eu": {
-     "precio": "83,99 €",
+     "precio": "92,99 €",
      "antes": "335 €",
-     "eur": 83.99,
+     "eur": 92.99,
      "link": "https://www.otrium.es/product/trousers-lt-greyish-green"
     }
    },
-   "descuento": "-75%",
+   "descuento": "-72%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -4963,11 +4825,11 @@
     "46",
     "48"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "83,99 €",
+   "precio": "92,99 €",
    "precioAntes": "335 €",
-   "precioEUR": 83.99,
+   "precioEUR": 92.99,
    "link": "https://www.otrium.es/product/trousers-lt-greyish-green",
    "region": "eu",
    "imgCut": "cut/otr-paulsmith-trousers-green.webp",
@@ -4982,13 +4844,13 @@
    "color": "gris",
    "precios": {
     "eu": {
-     "precio": "110 €",
+     "precio": "107 €",
      "antes": "300 €",
-     "eur": 110.0,
+     "eur": 107.0,
      "link": "https://www.otrium.es/product/sb-check-blazer-grey"
     }
    },
-   "descuento": "-63%",
+   "descuento": "-64%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -5001,11 +4863,11 @@
     "10",
     "12"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "110 €",
+   "precio": "107 €",
    "precioAntes": "300 €",
-   "precioEUR": 110.0,
+   "precioEUR": 107.0,
    "link": "https://www.otrium.es/product/sb-check-blazer-grey",
    "region": "eu",
    "imgCut": "cut/otr-reiss-check-blazer.webp",
@@ -5020,9 +4882,9 @@
    "color": "crudo",
    "precios": {
     "eu": {
-     "precio": "54,99 €",
+     "precio": "53,99 €",
      "antes": "345 €",
-     "eur": 54.99,
+     "eur": 53.99,
      "link": "https://www.otrium.es/product/straight-suit-jacket-ecru"
     }
    },
@@ -5037,11 +4899,11 @@
    "tallas": [
     "36"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "54,99 €",
+   "precio": "53,99 €",
    "precioAntes": "345 €",
-   "precioEUR": 54.99,
+   "precioEUR": 53.99,
    "link": "https://www.otrium.es/product/straight-suit-jacket-ecru",
    "region": "eu",
    "imgCut": "cut/otr-kooples-suit-jacket-ecru.webp",
@@ -5056,13 +4918,13 @@
    "color": "terracota",
    "precios": {
     "eu": {
-     "precio": "61,99 €",
+     "precio": "65,99 €",
      "antes": "310 €",
-     "eur": 61.99,
+     "eur": 65.99,
      "link": "https://www.otrium.es/product/veste-venus-terracota"
     }
    },
-   "descuento": "-80%",
+   "descuento": "-79%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -5073,11 +4935,11 @@
    "tallas": [
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "61,99 €",
+   "precio": "65,99 €",
    "precioAntes": "310 €",
-   "precioEUR": 61.99,
+   "precioEUR": 65.99,
    "link": "https://www.otrium.es/product/veste-venus-terracota",
    "region": "eu",
    "imgCut": "cut/otr-bash-venus-terracota.webp",
@@ -5092,13 +4954,13 @@
    "color": "negro",
    "precios": {
     "eu": {
-     "precio": "89,99 €",
+     "precio": "92,99 €",
      "antes": "299 €",
-     "eur": 89.99,
+     "eur": 92.99,
      "link": "https://www.otrium.es/product/koma-rose-button-cropped-boucle-tail-black"
     }
    },
-   "descuento": "-70%",
+   "descuento": "-69%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -5112,11 +4974,11 @@
     "42",
     "44"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "89,99 €",
+   "precio": "92,99 €",
    "precioAntes": "299 €",
-   "precioEUR": 89.99,
+   "precioEUR": 92.99,
    "link": "https://www.otrium.es/product/koma-rose-button-cropped-boucle-tail-black",
    "region": "eu"
   },
@@ -5129,13 +4991,13 @@
    "color": "beige",
    "precios": {
     "eu": {
-     "precio": "112 €",
+     "precio": "93,99 €",
      "antes": "245 €",
-     "eur": 112.0,
+     "eur": 93.99,
      "link": "https://www.otrium.es/product/beige-houndstooth-suit-jacket"
     }
    },
-   "descuento": "-54%",
+   "descuento": "-62%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -5149,11 +5011,11 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "112 €",
+   "precio": "93,99 €",
    "precioAntes": "245 €",
-   "precioEUR": 112.0,
+   "precioEUR": 93.99,
    "link": "https://www.otrium.es/product/beige-houndstooth-suit-jacket",
    "region": "eu",
    "imgCut": "cut/otr-ikks-houndstooth-jacket.webp",
@@ -5168,13 +5030,13 @@
    "color": "rojo",
    "precios": {
     "eu": {
-     "precio": "88,99 €",
+     "precio": "91,99 €",
      "antes": "235 €",
-     "eur": 88.99,
+     "eur": 91.99,
      "link": "https://www.otrium.es/product/paisley-print-top-red"
     }
    },
-   "descuento": "-62%",
+   "descuento": "-61%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -5187,11 +5049,11 @@
     "6",
     "8"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "88,99 €",
+   "precio": "91,99 €",
    "precioAntes": "235 €",
-   "precioEUR": 88.99,
+   "precioEUR": 91.99,
    "link": "https://www.otrium.es/product/paisley-print-top-red",
    "region": "eu",
    "imgCut": "cut/otr-reiss-paisley-top.webp",
@@ -5224,7 +5086,7 @@
     "XXS",
     "XS"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "56,99 €",
    "precioAntes": "367 €",
@@ -5262,7 +5124,7 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "40,99 €",
    "precioAntes": "100 €",
@@ -5279,13 +5141,13 @@
    "color": "rosa",
    "precios": {
     "eu": {
-     "precio": "40,99 €",
+     "precio": "39,99 €",
      "antes": "159,95 €",
-     "eur": 40.99,
+     "eur": 39.99,
      "link": "https://www.otrium.es/product/printed-blouse-spring-blush"
     }
    },
-   "descuento": "-74%",
+   "descuento": "-75%",
    "tienda": "Otrium",
    "boutique": true,
    "linkVerificado": true,
@@ -5299,11 +5161,11 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "40,99 €",
+   "precio": "39,99 €",
    "precioAntes": "159,95 €",
-   "precioEUR": 40.99,
+   "precioEUR": 39.99,
    "link": "https://www.otrium.es/product/printed-blouse-spring-blush",
    "region": "eu",
    "imgCut": "cut/otr-rr-spring-blush-blouse.webp",
@@ -5339,7 +5201,7 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "51,99 €",
    "precioAntes": "129,95 €",
@@ -5350,108 +5212,6 @@
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/f3fc642f-bc7e-4275-892a-dacbde644798.jpeg"
   },
   {
-   "id": "zal-samsoe-amelie-print",
-   "marca": "Samsøe Samsøe",
-   "nombre": "Vestido camisero corto Amelie estampado",
-   "nombreEn": "Amelie printed shirt dress",
-   "categoria": "vestido",
-   "color": "azul marino multicolor",
-   "precios": {
-    "eu": {
-     "precio": "52,95 €",
-     "antes": "149,95 €",
-     "eur": 52.95,
-     "link": "https://www.zalando.es/samsoee-samsoee-amelie-dress-vestido-informal-multi-colored-sa321c0m5-t11.html"
-    }
-   },
-   "descuento": "-65%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/aab5d8b87608427a9120cf2f149f18f9/c68b5a2241004d25921af38275ce150d.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Samsøe Samsøe Amelie printed shirt dress Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "52,95 €",
-   "precioAntes": "149,95 €",
-   "precioEUR": 52.95,
-   "link": "https://www.zalando.es/samsoee-samsoee-amelie-dress-vestido-informal-multi-colored-sa321c0m5-t11.html",
-   "region": "eu",
-   "imgCut": "cut/zal-samsoe-amelie-print.webp",
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/aab5d8b87608427a9120cf2f149f18f9/c68b5a2241004d25921af38275ce150d.jpg?imwidth=800&filter=packshot"
-  },
-  {
-   "id": "zal-samsoe-amelie-greige",
-   "marca": "Samsøe Samsøe",
-   "nombre": "Vestido camisero Amelie estampado",
-   "nombreEn": "Amelie printed shirt dress",
-   "categoria": "vestido",
-   "color": "greige",
-   "precios": {
-    "eu": {
-     "precio": "55,95 €",
-     "antes": "159,95 €",
-     "eur": 55.95,
-     "link": "https://www.zalando.es/samsoee-samsoee-amelie-dress-vestido-camisero-greige-sa321c0ld-k12.html"
-    }
-   },
-   "descuento": "-65%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/910a552df0974077b907cb4ab2909e36/8c0faba1bb7d471b903f4a597e836931.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Samsøe Samsøe Amelie printed shirt dress Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "55,95 €",
-   "precioAntes": "159,95 €",
-   "precioEUR": 55.95,
-   "link": "https://www.zalando.es/samsoee-samsoee-amelie-dress-vestido-camisero-greige-sa321c0ld-k12.html",
-   "region": "eu",
-   "imgCut": "cut/zal-samsoe-amelie-greige.webp",
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/910a552df0974077b907cb4ab2909e36/8c0faba1bb7d471b903f4a597e836931.jpg?imwidth=800&filter=packshot"
-  },
-  {
-   "id": "zal-samsoe-samaj-skirt",
-   "marca": "Samsøe Samsøe",
-   "nombre": "Minifalda de raya diplomática Samaj",
-   "nombreEn": "Samaj pinstripe mini skirt",
-   "categoria": "falda",
-   "color": "negro",
-   "precios": {
-    "eu": {
-     "precio": "49,95 €",
-     "antes": "109,95 €",
-     "eur": 49.95,
-     "link": "https://www.zalando.es/samsoee-samsoee-samaj-skirt-minifalda-black-sa321b05l-q11.html"
-    }
-   },
-   "descuento": "-55%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/700398e28c4647c2908b7b134943c983/437d7cd4122b40aeb65c28fc666293cd.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Samsøe Samsøe Samaj pinstripe mini skirt Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "49,95 €",
-   "precioAntes": "109,95 €",
-   "precioEUR": 49.95,
-   "link": "https://www.zalando.es/samsoee-samsoee-samaj-skirt-minifalda-black-sa321b05l-q11.html",
-   "region": "eu",
-   "imgCut": "cut/zal-samsoe-samaj-skirt.webp",
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/700398e28c4647c2908b7b134943c983/437d7cd4122b40aeb65c28fc666293cd.jpg?imwidth=800&filter=packshot"
-  },
-  {
    "id": "zal-prl-oxford-shirtdress-white",
    "marca": "Polo Ralph Lauren",
    "nombre": "Vestido camisero Oxford con cinturón",
@@ -5460,13 +5220,13 @@
    "color": "blanco",
    "precios": {
     "eu": {
-     "precio": "158,00 €",
-     "antes": "285,00 €",
-     "eur": 158.0,
+     "precio": "186 €",
+     "antes": "285 €",
+     "eur": 186.0,
      "link": "https://www.zalando.es/polo-ralph-lauren-cory-long-sleeve-day-dress-vestido-camisero-white-po221c0f7-a11.html"
     }
    },
-   "descuento": "-45%",
+   "descuento": "-35%",
    "tienda": "Zalando",
    "boutique": false,
    "linkVerificado": true,
@@ -5475,151 +5235,15 @@
    "estampado": false,
    "q": "Polo Ralph Lauren Belted cotton Oxford shirtdress Zalando",
    "tallas": [],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "158,00 €",
-   "precioAntes": "285,00 €",
-   "precioEUR": 158.0,
+   "precio": "186 €",
+   "precioAntes": "285 €",
+   "precioEUR": 186.0,
    "link": "https://www.zalando.es/polo-ralph-lauren-cory-long-sleeve-day-dress-vestido-camisero-white-po221c0f7-a11.html",
    "region": "eu",
    "imgCutMal": true,
    "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/457adceae36b46b9aac3fcc9a6c37b03/d4680af727a64b358a02ae8ceaa0a060.jpg?imwidth=800&filter=packshot"
-  },
-  {
-   "id": "zal-prl-ricky-ecru",
-   "marca": "Polo Ralph Lauren",
-   "nombre": "Pantalón recto de satén de algodón Ricky",
-   "nombreEn": "The Ricky Pant",
-   "categoria": "bottom",
-   "color": "crudo",
-   "precios": {
-    "eu": {
-     "precio": "138,00 €",
-     "antes": "245,00 €",
-     "eur": 138.0,
-     "link": "https://www.zalando.es/polo-ralph-lauren-the-ricky-pant-pantalones-ecru-po221a07x-a11.html"
-    }
-   },
-   "descuento": "-44%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/ef7f3dfad12c491eb5986e9070b18d11/94026912c7e34d469cf3fd47ace6a4cc.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Polo Ralph Lauren The Ricky Pant Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "138,00 €",
-   "precioAntes": "245,00 €",
-   "precioEUR": 138.0,
-   "link": "https://www.zalando.es/polo-ralph-lauren-the-ricky-pant-pantalones-ecru-po221a07x-a11.html",
-   "region": "eu",
-   "imgCutMal": true,
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/ef7f3dfad12c491eb5986e9070b18d11/94026912c7e34d469cf3fd47ace6a4cc.jpg?imwidth=800&filter=packshot"
-  },
-  {
-   "id": "zal-prl-chino-wide-navy",
-   "marca": "Polo Ralph Lauren",
-   "nombre": "Pantalón chino ancho tobillero",
-   "nombreEn": "Chino wide-leg cropped pant",
-   "categoria": "bottom",
-   "color": "azul marino",
-   "precios": {
-    "eu": {
-     "precio": "108,00 €",
-     "antes": "195,00 €",
-     "eur": 108.0,
-     "link": "https://www.zalando.es/polo-ralph-lauren-cropped-flat-front-pantalones-newport-navy-po221a04s-k12.html"
-    }
-   },
-   "descuento": "-45%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/bc73df2f24194922867818721f293c99/1ce9cc8cc39d4b438766c6985f6aa541.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Polo Ralph Lauren Chino wide-leg cropped pant Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "108,00 €",
-   "precioAntes": "195,00 €",
-   "precioEUR": 108.0,
-   "link": "https://www.zalando.es/polo-ralph-lauren-cropped-flat-front-pantalones-newport-navy-po221a04s-k12.html",
-   "region": "eu",
-   "imgCut": "cut/zal-prl-chino-wide-navy.webp",
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/bc73df2f24194922867818721f293c99/1ce9cc8cc39d4b438766c6985f6aa541.jpg?imwidth=800&filter=packshot"
-  },
-  {
-   "id": "zal-bup-cata-stripe",
-   "marca": "Baum und Pferdgarten",
-   "nombre": "Vestido polo de punto de rayas Cata",
-   "nombreEn": "Cata striped knit polo dress",
-   "categoria": "vestido",
-   "color": "azul marino",
-   "precios": {
-    "eu": {
-     "precio": "108,00 €",
-     "antes": "240,00 €",
-     "eur": 108.0,
-     "link": "https://www.zalando.es/baum-und-pferdgarten-cata-vestido-camisero-blue-bp421c06b-k11.html"
-    }
-   },
-   "descuento": "-55%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/980f4564d6744d34b9bf690acbc5ccd2/2f862cc0f2d74ff6a3466d4cfa65600e.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Baum und Pferdgarten Cata striped knit polo dress Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "108,00 €",
-   "precioAntes": "240,00 €",
-   "precioEUR": 108.0,
-   "link": "https://www.zalando.es/baum-und-pferdgarten-cata-vestido-camisero-blue-bp421c06b-k11.html",
-   "region": "eu",
-   "imgCut": "cut/zal-bup-cata-stripe.webp",
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/980f4564d6744d34b9bf690acbc5ccd2/2f862cc0f2d74ff6a3466d4cfa65600e.jpg?imwidth=800&filter=packshot"
-  },
-  {
-   "id": "zal-bup-amaran-dress",
-   "marca": "Baum und Pferdgarten",
-   "nombre": "Vestido midi sin mangas evasé Amaran",
-   "nombreEn": "Amaran sleeveless flared midi dress",
-   "categoria": "vestido",
-   "color": "negro/blanco",
-   "precios": {
-    "eu": {
-     "precio": "86,00 €",
-     "antes": "190,00 €",
-     "eur": 86.0,
-     "link": "https://www.zalando.es/baum-und-pferdgarten-amaran-vestido-de-coctel-blackwhite-bp421c06e-q11.html"
-    }
-   },
-   "descuento": "-55%",
-   "tienda": "Zalando",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://img01.ztat.net/article/spp-media-p1/be1d1fe0be924ce48de849d821fba448/10b9c15f0f2046d191aa216f407b9c85.jpg?imwidth=800&filter=packshot",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Baum und Pferdgarten Amaran sleeveless flared midi dress Zalando",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "86,00 €",
-   "precioAntes": "190,00 €",
-   "precioEUR": 86.0,
-   "link": "https://www.zalando.es/baum-und-pferdgarten-amaran-vestido-de-coctel-blackwhite-bp421c06e-q11.html",
-   "region": "eu",
-   "imgCut": "cut/zal-bup-amaran-dress.webp",
-   "imgCutDe": "https://img01.ztat.net/article/spp-media-p1/be1d1fe0be924ce48de849d821fba448/10b9c15f0f2046d191aa216f407b9c85.jpg?imwidth=800&filter=packshot"
   },
   {
    "id": "zal-bup-shevin-leopard-skirt",
@@ -5630,13 +5254,13 @@
    "color": "marrón",
    "precios": {
     "eu": {
-     "precio": "86,00 €",
-     "antes": "190,00 €",
-     "eur": 86.0,
+     "precio": "105 €",
+     "antes": "190 €",
+     "eur": 105.0,
      "link": "https://www.zalando.es/baum-und-pferdgarten-shevin-falda-acampanada-brown-bp421b034-o11.html"
     }
    },
-   "descuento": "-55%",
+   "descuento": "-45%",
    "tienda": "Zalando",
    "boutique": false,
    "linkVerificado": true,
@@ -5645,11 +5269,11 @@
    "estampado": true,
    "q": "Baum und Pferdgarten Shevin leopard print midi skirt Zalando",
    "tallas": [],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "86,00 €",
-   "precioAntes": "190,00 €",
-   "precioEUR": 86.0,
+   "precio": "105 €",
+   "precioAntes": "190 €",
+   "precioEUR": 105.0,
    "link": "https://www.zalando.es/baum-und-pferdgarten-shevin-falda-acampanada-brown-bp421b034-o11.html",
    "region": "eu",
    "imgCut": "cut/zal-bup-shevin-leopard-skirt.webp",
@@ -5664,8 +5288,8 @@
    "color": "multicolor",
    "precios": {
     "eu": {
-     "precio": "196,00 €",
-     "antes": "280,00 €",
+     "precio": "196 €",
+     "antes": "280 €",
      "eur": 196.0,
      "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-twinset-262tp267c.html?cSel=005"
     }
@@ -5683,10 +5307,10 @@
     "42",
     "44"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "196,00 €",
-   "precioAntes": "280,00 €",
+   "precio": "196 €",
+   "precioAntes": "280 €",
    "precioEUR": 196.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-twinset-262tp267c.html?cSel=005",
    "region": "eu"
@@ -5700,13 +5324,13 @@
    "color": "negro",
    "precios": {
     "eu": {
-     "precio": "174,00 €",
-     "antes": "290,00 €",
-     "eur": 174.0,
+     "precio": "159,49 €",
+     "antes": "290 €",
+     "eur": 159.49,
      "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-emporio-armani-ew004144af13341.html?cSel=002"
     }
    },
-   "descuento": "-40%",
+   "descuento": "-45%",
    "tienda": "Giglio",
    "boutique": true,
    "linkVerificado": true,
@@ -5717,11 +5341,11 @@
    "tallas": [
     "44"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "174,00 €",
-   "precioAntes": "290,00 €",
-   "precioEUR": 174.0,
+   "precio": "159,49 €",
+   "precioAntes": "290 €",
+   "precioEUR": 159.49,
    "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-emporio-armani-ew004144af13341.html?cSel=002",
    "region": "eu",
    "imgCut": "cut/gig-armani-velvet-mini-negro.webp",
@@ -5736,9 +5360,9 @@
    "color": "negro",
    "precios": {
     "eu": {
-     "precio": "292,50 €",
-     "antes": "450,00 €",
-     "eur": 292.5,
+     "precio": "291,58 €",
+     "antes": "450 €",
+     "eur": 291.58,
      "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-isabel-marant-etoile-ro0349fbc3k01e.html?cSel=002"
     }
    },
@@ -5746,21 +5370,24 @@
    "tienda": "Giglio",
    "boutique": true,
    "linkVerificado": true,
-   "img": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/H21521.002_1/isabel-marant-etoile.jpg",
-   "foto": "modelo",
+   "img": "https://cdn.shopify.com/s/files/1/0705/3525/0059/files/img_0_920f8f2e-9340-4c4f-b124-d851545b1e7e.jpg?v=1781273695",
+   "foto": "producto",
    "estampado": false,
    "q": "Isabel Marant Étoile Wrap midi dress in modal jersey Giglio",
    "tallas": [
     "34",
     "36"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "292,50 €",
-   "precioAntes": "450,00 €",
-   "precioEUR": 292.5,
+   "precio": "291,58 €",
+   "precioAntes": "450 €",
+   "precioEUR": 291.58,
    "link": "https://www.giglio.com/es-es/ropa-mujer_vestido-isabel-marant-etoile-ro0349fbc3k01e.html?cSel=002",
-   "region": "eu"
+   "region": "eu",
+   "imgFuente": "https://italist.com/products/isabel-marant-etoile-dress-black-6435063947",
+   "imgCut": "cut/gig-imetoile-wrap-midi-negro.webp",
+   "imgCutDe": "https://cdn.shopify.com/s/files/1/0705/3525/0059/files/img_0_920f8f2e-9340-4c4f-b124-d851545b1e7e.jpg?v=1781273695"
   },
   {
    "id": "gig-twinset-flare-jeans-blanco",
@@ -5772,7 +5399,7 @@
    "precios": {
     "eu": {
      "precio": "130,17 €",
-     "antes": "237,00 €",
+     "antes": "237 €",
      "eur": 130.17,
      "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-twinset-261tp2680.html?cSel=001"
     }
@@ -5791,10 +5418,10 @@
     "30"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "130,17 €",
-   "precioAntes": "237,00 €",
+   "precioAntes": "237 €",
    "precioEUR": 130.17,
    "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-twinset-261tp2680.html?cSel=001",
    "region": "eu",
@@ -5810,9 +5437,9 @@
    "color": "negro",
    "precios": {
     "eu": {
-     "precio": "140,00 €",
-     "antes": "350,00 €",
-     "eur": 140.0,
+     "precio": "139,08 €",
+     "antes": "350 €",
+     "eur": 139.08,
      "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-max-mara-1136045106.html?cSel=002"
     }
    },
@@ -5828,11 +5455,11 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "140,00 €",
-   "precioAntes": "350,00 €",
-   "precioEUR": 140.0,
+   "precio": "139,08 €",
+   "precioAntes": "350 €",
+   "precioEUR": 139.08,
    "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-max-mara-1136045106.html?cSel=002",
    "region": "eu"
   },
@@ -5845,13 +5472,13 @@
    "color": "beige",
    "precios": {
     "eu": {
-     "precio": "165,75 €",
-     "antes": "255,00 €",
-     "eur": 165.75,
+     "precio": "153 €",
+     "antes": "255 €",
+     "eur": 153.0,
      "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-s-max-mara-2629136053600.html?cSel=022"
     }
    },
-   "descuento": "-35%",
+   "descuento": "-40%",
    "tienda": "Giglio",
    "boutique": true,
    "linkVerificado": true,
@@ -5864,11 +5491,11 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "165,75 €",
-   "precioAntes": "255,00 €",
-   "precioEUR": 165.75,
+   "precio": "153 €",
+   "precioAntes": "255 €",
+   "precioEUR": 153.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_pantalones-s-max-mara-2629136053600.html?cSel=022",
    "region": "eu",
    "imgCut": "cut/gig-smaxmara-wool-wide-beige.webp",
@@ -5884,7 +5511,7 @@
    "precios": {
     "eu": {
      "precio": "123,83 €",
-     "antes": "178,00 €",
+     "antes": "178 €",
      "eur": 123.83,
      "link": "https://www.giglio.com/es-es/ropa-mujer_falda-twinset-262tt3352.html?cSel=001"
     }
@@ -5900,10 +5527,10 @@
    "tallas": [
     "M"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "123,83 €",
-   "precioAntes": "178,00 €",
+   "precioAntes": "178 €",
    "precioEUR": 123.83,
    "link": "https://www.giglio.com/es-es/ropa-mujer_falda-twinset-262tt3352.html?cSel=001",
    "region": "eu",
@@ -5920,7 +5547,7 @@
    "precios": {
     "eu": {
      "precio": "185,50 €",
-     "antes": "265,00 €",
+     "antes": "265 €",
      "eur": 185.5,
      "link": "https://www.giglio.com/es-es/ropa-mujer_falda-pinko-107448a3ff.html?cSel=020"
     }
@@ -5936,10 +5563,10 @@
    "tallas": [
     "44"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "185,50 €",
-   "precioAntes": "265,00 €",
+   "precioAntes": "265 €",
    "precioEUR": 185.5,
    "link": "https://www.giglio.com/es-es/ropa-mujer_falda-pinko-107448a3ff.html?cSel=020",
    "region": "eu",
@@ -5955,8 +5582,8 @@
    "color": "azul oscuro",
    "precios": {
     "eu": {
-     "precio": "90,00 €",
-     "antes": "150,00 €",
+     "precio": "90 €",
+     "antes": "150 €",
      "eur": 90.0,
      "link": "https://www.giglio.com/es-es/ropa-mujer_falda-diesel-a0493509i27-668.html?cSel=009"
     }
@@ -5973,10 +5600,10 @@
     "27"
    ],
    "tipoTalla": "vaquero",
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "90,00 €",
-   "precioAntes": "150,00 €",
+   "precio": "90 €",
+   "precioAntes": "150 €",
    "precioEUR": 90.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_falda-diesel-a0493509i27-668.html?cSel=009",
    "region": "eu"
@@ -6018,40 +5645,6 @@
    "region": "eu"
   },
   {
-   "id": "gig-twinset-coat-fauxfur-negro",
-   "marca": "Twinset",
-   "nombre": "Abrigo hasta la rodilla con cuello de pelo sintético",
-   "nombreEn": "Single-breasted knee-length coat with faux-fur collar",
-   "categoria": "abrigo",
-   "color": "negro",
-   "precios": {
-    "eu": {
-     "precio": "120,41 €",
-     "antes": "173,00 €",
-     "eur": 120.41,
-     "link": "https://www.giglio.com/es-es/accesorios-mujer_bufanda-twinset-262to5730.html?cSel=002"
-    }
-   },
-   "descuento": "-30%",
-   "tienda": "Giglio",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/J04435.002_2/twinset.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Twinset Single-breasted knee-length coat with faux-fur collar Giglio",
-   "tallas": [],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "120,41 €",
-   "precioAntes": "173,00 €",
-   "precioEUR": 120.41,
-   "link": "https://www.giglio.com/es-es/accesorios-mujer_bufanda-twinset-262to5730.html?cSel=002",
-   "region": "eu",
-   "imgCut": "cut/gig-twinset-coat-fauxfur-negro.webp",
-   "imgCutDe": "https://media-catalog.giglio.com/images/f_auto/t_prodZoom/v1/products/J04435.002_2/twinset.jpg"
-  },
-  {
    "id": "gig-polo-rl-cable-avellana",
    "marca": "Polo Ralph Lauren",
    "nombre": "Jersey de lana de punto de ochos",
@@ -6060,13 +5653,13 @@
    "color": "avellana",
    "precios": {
     "eu": {
-     "precio": "164,49 €",
-     "antes": "235,00 €",
-     "eur": 164.49,
+     "precio": "141 €",
+     "antes": "235 €",
+     "eur": 141.0,
      "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-polo-ralph-lauren-211a91216-283.html?cSel=119"
     }
    },
-   "descuento": "-30%",
+   "descuento": "-40%",
    "tienda": "Giglio",
    "boutique": true,
    "linkVerificado": true,
@@ -6077,11 +5670,11 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "164,49 €",
-   "precioAntes": "235,00 €",
-   "precioEUR": 164.49,
+   "precio": "141 €",
+   "precioAntes": "235 €",
+   "precioEUR": 141.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_jersey-polo-ralph-lauren-211a91216-283.html?cSel=119",
    "region": "eu",
    "imgCut": "cut/gig-polo-rl-cable-avellana.webp",
@@ -6096,8 +5689,8 @@
    "color": "gris",
    "precios": {
     "eu": {
-     "precio": "117,00 €",
-     "antes": "195,00 €",
+     "precio": "117 €",
+     "antes": "195 €",
      "eur": 117.0,
      "link": "https://www.giglio.com/es-es/ropa-mujer_top-s-max-mara-2629366021600.html?cSel=020"
     }
@@ -6114,10 +5707,10 @@
     "S",
     "L"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "117,00 €",
-   "precioAntes": "195,00 €",
+   "precio": "117 €",
+   "precioAntes": "195 €",
    "precioEUR": 117.0,
    "link": "https://www.giglio.com/es-es/ropa-mujer_top-s-max-mara-2629366021600.html?cSel=020",
    "region": "eu",
@@ -6134,7 +5727,7 @@
    "precios": {
     "eu": {
      "precio": "217,25 €",
-     "antes": "395,00 €",
+     "antes": "395 €",
      "eur": 217.25,
      "link": "https://www.giglio.com/es-es/ropa-mujer_americana-pinko-100987a0im.html?cSel=001"
     }
@@ -6150,10 +5743,10 @@
    "tallas": [
     "46"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "217,25 €",
-   "precioAntes": "395,00 €",
+   "precioAntes": "395 €",
    "precioEUR": 217.25,
    "link": "https://www.giglio.com/es-es/ropa-mujer_americana-pinko-100987a0im.html?cSel=001",
    "region": "eu"
@@ -6184,7 +5777,7 @@
    "tallas": [
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "120 €",
    "precioAntes": "240 €",
@@ -6223,7 +5816,7 @@
     "6 US",
     "8 US"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "198 €",
    "precioAntes": "395 €",
@@ -6260,7 +5853,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "130 €",
    "precioAntes": "260 €",
@@ -6297,7 +5890,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "49 €",
    "precioAntes": "98 €",
@@ -6342,7 +5935,7 @@
     "36",
     "38"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "150 €",
    "precioAntes": "295 €",
@@ -6351,42 +5944,6 @@
    "region": "g",
    "imgCut": "cut/out-maje-leopard-shirtdress.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/cd1f1c53-013e-45e4-9220-8eb374611355.jpg"
-  },
-  {
-   "id": "out-aninebing-sara-houndstooth",
-   "marca": "Anine Bing",
-   "nombre": "Blazer Sara de mezcla de lana pata de gallo",
-   "nombreEn": "Sara houndstooth wool-blend blazer",
-   "categoria": "chaqueta",
-   "color": "negro",
-   "precios": {
-    "eu": {
-     "precio": "192 €",
-     "antes": "600 €",
-     "eur": 192.0,
-     "link": "https://theoutnet.com/es-es/products/anine-bing-sara-houndstooth-wool-blend-blazer"
-    }
-   },
-   "descuento": "-68%",
-   "tienda": "The Outnet",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bc24bc7-69ac-4e94-bc8f-3e89803bd4bd.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Anine Bing Sara houndstooth wool-blend blazer The Outnet",
-   "tallas": [
-    "L"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-07",
-   "precio": "192 €",
-   "precioAntes": "600 €",
-   "precioEUR": 192.0,
-   "link": "https://theoutnet.com/es-es/products/anine-bing-sara-houndstooth-wool-blend-blazer",
-   "region": "eu",
-   "imgCut": "cut/out-aninebing-sara-houndstooth.webp",
-   "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0bc24bc7-69ac-4e94-bc8f-3e89803bd4bd.jpg"
   },
   {
    "id": "out-vince-striped-crew-sweater",
@@ -6418,10 +5975,10 @@
    "estampado": true,
    "q": "Vince striped ribbed cotton-blend crew neck sweater The Outnet",
    "tallas": [
-    "M",
-    "S"
+    "L",
+    "M"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "77 €",
    "precioAntes": "398 €",
@@ -6463,7 +6020,7 @@
    "tallas": [
     "42"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "78 €",
    "precioAntes": "175 €",
@@ -6518,7 +6075,7 @@
     "eu": {
      "precio": "91 €",
      "antes": "295 €",
-     "eur": 91,
+     "eur": 91.0,
      "link": "https://www.yoox.com/es/30507603BQ/item"
     }
    },
@@ -6531,11 +6088,11 @@
    "estampado": false,
    "q": "Maje midi skirt black Yoox",
    "tallas": [],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "91 €",
    "precioAntes": "295 €",
-   "precioEUR": 91,
+   "precioEUR": 91.0,
    "link": "https://www.yoox.com/es/30507603BQ/item",
    "region": "eu",
    "imgCut": "cut/yoox-maje-falda-midi-negra.webp",
@@ -6552,7 +6109,7 @@
     "eu": {
      "precio": "36 €",
      "antes": "165 €",
-     "eur": 36,
+     "eur": 36.0,
      "link": "https://www.yoox.com/es/15481879GC/item"
     }
    },
@@ -6565,11 +6122,11 @@
    "estampado": false,
    "q": "Ba&sh short dress pearl grey Yoox",
    "tallas": [],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "36 €",
    "precioAntes": "165 €",
-   "precioEUR": 36,
+   "precioEUR": 36.0,
    "link": "https://www.yoox.com/es/15481879GC/item",
    "region": "eu",
    "imgCut": "cut/yoox-bash-minivestido-gris.webp",
@@ -6652,13 +6209,13 @@
    "color": "azul marino",
    "precios": {
     "eu": {
-     "precio": "121 €",
+     "precio": "95 €",
      "antes": "425 €",
-     "eur": 121,
+     "eur": 95.0,
      "link": "https://www.yoox.com/es/16464557CQ/item"
     }
    },
-   "descuento": "-72%",
+   "descuento": "-78%",
    "tienda": "Yoox",
    "boutique": false,
    "linkVerificado": true,
@@ -6669,11 +6226,11 @@
    "tallas": [
     "40-42"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "121 €",
+   "precio": "95 €",
    "precioAntes": "425 €",
-   "precioEUR": 121,
+   "precioEUR": 95.0,
    "link": "https://www.yoox.com/es/16464557CQ/item",
    "region": "eu",
    "imgCut": "cut/yoox-bash-abrigo-marino.webp",
@@ -6722,13 +6279,13 @@
    "color": "verde",
    "precios": {
     "eu": {
-     "precio": "112 €",
+     "precio": "101 €",
      "antes": "175 €",
-     "eur": 112,
+     "eur": 101.0,
      "link": "https://www.yoox.com/es/15465544EL/item"
     }
    },
-   "descuento": "-36%",
+   "descuento": "-42%",
    "tienda": "Yoox",
    "boutique": false,
    "linkVerificado": true,
@@ -6736,12 +6293,14 @@
    "foto": "producto",
    "estampado": false,
    "q": "Weekend Max Mara short dress green Yoox",
-   "tallas": [],
-   "visto": "2026-12-07",
+   "tallas": [
+    "XS"
+   ],
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "112 €",
+   "precio": "101 €",
    "precioAntes": "175 €",
-   "precioEUR": 112,
+   "precioEUR": 101.0,
    "link": "https://www.yoox.com/es/15465544EL/item",
    "region": "eu",
    "imgCut": "cut/yoox-wmm-minivestido-verde.webp",
@@ -6758,7 +6317,7 @@
     "eu": {
      "precio": "110 €",
      "antes": "480 €",
-     "eur": 110,
+     "eur": 110.0,
      "link": "https://www.yoox.com/es/15244419ME/item"
     }
    },
@@ -6773,11 +6332,11 @@
    "tallas": [
     "36"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "110 €",
    "precioAntes": "480 €",
-   "precioEUR": 110,
+   "precioEUR": 110.0,
    "link": "https://www.yoox.com/es/15244419ME/item",
    "region": "eu",
    "imgCut": "cut/yoox-sbc-minivestido-ladrillo.webp",
@@ -6794,7 +6353,7 @@
     "eu": {
      "precio": "88 €",
      "antes": "340 €",
-     "eur": 88,
+     "eur": 88.0,
      "link": "https://www.yoox.com/es/13762772MM/item"
     }
    },
@@ -6807,11 +6366,11 @@
    "estampado": false,
    "q": "See by Chloe flared trousers turquoise Yoox",
    "tallas": [],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "88 €",
    "precioAntes": "340 €",
-   "precioEUR": 88,
+   "precioEUR": 88.0,
    "link": "https://www.yoox.com/es/13762772MM/item",
    "region": "eu",
    "imgCut": "cut/yoox-sbc-pantalon-campana-turquesa.webp",
@@ -6826,9 +6385,9 @@
    "color": "blanco y azul",
    "precios": {
     "eu": {
-     "precio": "106 €",
+     "precio": "86 €",
      "antes": "295 €",
-     "eur": 106.0,
+     "eur": 86.0,
      "link": "https://www.ssense.com/en-es/women/product/isabel-marant-etoile/white-and-blue-violaine-miniskirt/14780101"
     },
     "int": {
@@ -6838,7 +6397,7 @@
      "link": "https://www.ssense.com/en-mx/women/product/isabel-marant-etoile/white-and-blue-violaine-miniskirt/14780101"
     }
    },
-   "descuento": "-64%",
+   "descuento": "-71%",
    "tienda": "Ssense",
    "boutique": false,
    "linkVerificado": true,
@@ -6849,11 +6408,11 @@
    "tallas": [
     "FR 42 = WAIST US 32"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
-   "precio": "106 €",
+   "precio": "86 €",
    "precioAntes": "295 €",
-   "precioEUR": 106.0,
+   "precioEUR": 86.0,
    "link": "https://www.ssense.com/en-es/women/product/isabel-marant-etoile/white-and-blue-violaine-miniskirt/14780101",
    "region": "g",
    "imgFuente": "https://www.yoox.com/us/30392763CN/item",
@@ -6890,10 +6449,9 @@
    "estampado": false,
    "q": "Paige Dawson double-breasted linen-blend blazer The Outnet",
    "tallas": [
-    "S",
     "M"
    ],
-   "visto": "2026-12-16",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "132 €",
    "precioAntes": "417 €",
@@ -6942,44 +6500,6 @@
    "region": "eu",
    "imgCut": "cut/nap-faith-hedy-red.webp",
    "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162989088/in/w2000_q60.jpg"
-  },
-  {
-   "id": "nap-rixo-cathy-blue",
-   "marca": "RIXO",
-   "nombre": "Vestido midi Cathy de crepé con estampado floral",
-   "nombreEn": "Cathy floral-print crepe midi dress",
-   "categoria": "vestido",
-   "color": "azul",
-   "precios": {
-    "eu": {
-     "precio": "195 €",
-     "antes": "325 €",
-     "eur": 195,
-     "link": "https://www.net-a-porter.com/en-es/shop/product/rixo/clothing/midi-dresses/cathy-floral-print-crepe-midi-dress/46376663163107650"
-    }
-   },
-   "descuento": "-40%",
-   "tienda": "Net-a-Porter",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://www.mytheresa.com/image/1094/1238/100/31/P01202608.jpg",
-   "imgFuente": "https://www.mytheresa.com/eu/en/women/rixo-cathy-floral-crepe-midi-dress-blue-p01202608",
-   "foto": "producto",
-   "estampado": true,
-   "q": "RIXO Cathy floral-print crepe midi dress Net-a-Porter",
-   "tallas": [
-    "UK 10",
-    "UK 18"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "195 €",
-   "precioAntes": "325 €",
-   "precioEUR": 195,
-   "link": "https://www.net-a-porter.com/en-es/shop/product/rixo/clothing/midi-dresses/cathy-floral-print-crepe-midi-dress/46376663163107650",
-   "region": "eu",
-   "imgCut": "cut/nap-rixo-cathy-blue.webp",
-   "imgCutDe": "https://www.mytheresa.com/image/1094/1238/100/31/P01202608.jpg"
   },
   {
    "id": "nap-rixo-amari-check",
@@ -7179,42 +6699,6 @@
    "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162940662/in/w2000_q60.jpg"
   },
   {
-   "id": "nap-polo-flared-tan",
-   "marca": "Polo Ralph Lauren",
-   "nombre": "Pantalón acampanado de sarga de algodón",
-   "nombreEn": "Stretch cotton-twill flared pants",
-   "categoria": "bottom",
-   "color": "tostado",
-   "precios": {
-    "eu": {
-     "precio": "147 €",
-     "antes": "245 €",
-     "eur": 147,
-     "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/wide-leg/stretch-cotton-twill-flared-pants/46376663163106721"
-    }
-   },
-   "descuento": "-40%",
-   "tienda": "Net-a-Porter",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://www.net-a-porter.com/variants/images/46376663163106721/in/w2000_q60.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Polo Ralph Lauren Stretch cotton-twill flared pants Net-a-Porter",
-   "tallas": [
-    "US 0"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "147 €",
-   "precioAntes": "245 €",
-   "precioEUR": 147,
-   "link": "https://www.net-a-porter.com/en-es/shop/product/polo-ralph-lauren/clothing/wide-leg/stretch-cotton-twill-flared-pants/46376663163106721",
-   "region": "eu",
-   "imgCut": "cut/nap-polo-flared-tan.webp",
-   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163106721/in/w2000_q60.jpg"
-  },
-  {
    "id": "nap-faith-jensen-print",
    "marca": "Faithfull the Brand",
    "nombre": "Pantalón ancho Jensen de satén estampado",
@@ -7368,44 +6852,6 @@
    "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163089301/in/w2000_q60.jpg"
   },
   {
-   "id": "nap-etoile-maria-dots",
-   "marca": "Marant Étoile",
-   "nombre": "Blusa Maria de voile de algodón con lunares",
-   "nombreEn": "Maria polka-dot organic cotton-voile blouse",
-   "categoria": "top",
-   "color": "crudo",
-   "precios": {
-    "eu": {
-     "precio": "137 €",
-     "antes": "195 €",
-     "eur": 137,
-     "link": "https://www.net-a-porter.com/en-es/shop/product/marant-etoile/clothing/blouses/maria-polka-dot-organic-cotton-voile-blouse/46376663163069061"
-    }
-   },
-   "descuento": "-30%",
-   "tienda": "Net-a-Porter",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://www.net-a-porter.com/variants/images/46376663163069061/in/w2000_q60.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Marant Étoile Maria polka-dot organic cotton-voile blouse Net-a-Porter",
-   "tallas": [
-    "FR 34",
-    "FR 36",
-    "FR 38"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "137 €",
-   "precioAntes": "195 €",
-   "precioEUR": 137,
-   "link": "https://www.net-a-porter.com/en-es/shop/product/marant-etoile/clothing/blouses/maria-polka-dot-organic-cotton-voile-blouse/46376663163069061",
-   "region": "eu",
-   "imgCutMal": true,
-   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163069061/in/w2000_q60.jpg"
-  },
-  {
    "id": "nap-faith-casia-stripe",
    "marca": "Faithfull the Brand",
    "nombre": "Falda larga Casia de punto a rayas",
@@ -7441,82 +6887,6 @@
    "region": "eu",
    "imgCut": "cut/nap-faith-casia-stripe.webp",
    "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162894475/in/w2000_q60.jpg"
-  },
-  {
-   "id": "nap-coh-emi-navy",
-   "marca": "Citizens of Humanity",
-   "nombre": "Falda midi Emi de popelín de algodón",
-   "nombreEn": "Emi cotton-poplin midi skirt",
-   "categoria": "falda",
-   "color": "azul marino",
-   "precios": {
-    "eu": {
-     "precio": "174 €",
-     "antes": "290 €",
-     "eur": 174,
-     "link": "https://www.net-a-porter.com/en-es/shop/product/citizens-of-humanity/clothing/midi/emi-cotton-poplin-midi-skirt/46376663163073885"
-    }
-   },
-   "descuento": "-40%",
-   "tienda": "Net-a-Porter",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://www.net-a-porter.com/variants/images/46376663163073885/in/w2000_q60.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Citizens of Humanity Emi cotton-poplin midi skirt Net-a-Porter",
-   "tallas": [
-    "US 4",
-    "US 6",
-    "US 12",
-    "US 14"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "174 €",
-   "precioAntes": "290 €",
-   "precioEUR": 174,
-   "link": "https://www.net-a-porter.com/en-es/shop/product/citizens-of-humanity/clothing/midi/emi-cotton-poplin-midi-skirt/46376663163073885",
-   "region": "eu",
-   "imgCut": "cut/nap-coh-emi-navy.webp",
-   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663163073885/in/w2000_q60.jpg"
-  },
-  {
-   "id": "nap-staud-zandra-black",
-   "marca": "STAUD",
-   "nombre": "Falda corta cruzada Zandra de mezcla de lino con botones",
-   "nombreEn": "Zandra button-detailed linen-blend mini wrap skirt",
-   "categoria": "falda",
-   "color": "negro",
-   "precios": {
-    "eu": {
-     "precio": "183 €",
-     "antes": "305 €",
-     "eur": 183,
-     "link": "https://www.net-a-porter.com/en-es/shop/product/staud/clothing/mini/zandra-button-detailed-linen-blend-mini-wrap-skirt/46376663162985429"
-    }
-   },
-   "descuento": "-40%",
-   "tienda": "Net-a-Porter",
-   "boutique": false,
-   "linkVerificado": true,
-   "img": "https://www.net-a-porter.com/variants/images/46376663162985429/in/w2000_q60.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "STAUD Zandra button-detailed linen-blend mini wrap skirt Net-a-Porter",
-   "tallas": [
-    "XS/S",
-    "M/L"
-   ],
-   "visto": "2026-12-07",
-   "alta": "2026-12-07",
-   "precio": "183 €",
-   "precioAntes": "305 €",
-   "precioEUR": 183,
-   "link": "https://www.net-a-porter.com/en-es/shop/product/staud/clothing/mini/zandra-button-detailed-linen-blend-mini-wrap-skirt/46376663162985429",
-   "region": "eu",
-   "imgCut": "cut/nap-staud-zandra-black.webp",
-   "imgCutDe": "https://www.net-a-porter.com/variants/images/46376663162985429/in/w2000_q60.jpg"
   },
   {
    "id": "nap-polo-blazer-brown",
@@ -7566,7 +6936,7 @@
     "eu": {
      "precio": "357 €",
      "antes": "595 €",
-     "eur": 357,
+     "eur": 357.0,
      "link": "https://www.net-a-porter.com/en-es/shop/product/anine-bing/clothing/short/sali-double-breasted-wool-felt-blazer/46376663163139882"
     }
    },
@@ -7583,11 +6953,11 @@
     "EU 40",
     "EU 42"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "357 €",
    "precioAntes": "595 €",
-   "precioEUR": 357,
+   "precioEUR": 357.0,
    "link": "https://www.net-a-porter.com/en-es/shop/product/anine-bing/clothing/short/sali-double-breasted-wool-felt-blazer/46376663163139882",
    "region": "eu",
    "imgCut": "cut/nap-anine-sali-grey.webp",
@@ -7604,7 +6974,7 @@
     "eu": {
      "precio": "213 €",
      "antes": "425 €",
-     "eur": 213,
+     "eur": 213.0,
      "link": "https://www.net-a-porter.com/en-es/shop/product/the-frankie-shop/clothing/trench-coats/pembroke-brushed-trench-coat/46376663162949557"
     }
    },
@@ -7621,11 +6991,11 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-07",
+   "visto": "2026-12-21",
    "alta": "2026-12-07",
    "precio": "213 €",
    "precioAntes": "425 €",
-   "precioEUR": 213,
+   "precioEUR": 213.0,
    "link": "https://www.net-a-porter.com/en-es/shop/product/the-frankie-shop/clothing/trench-coats/pembroke-brushed-trench-coat/46376663162949557",
    "region": "eu",
    "imgCut": "cut/nap-frankie-pembroke-camel.webp",
@@ -11463,9 +10833,9 @@
    "color": "coral",
    "precios": {
     "eu": {
-     "precio": "117 €",
+     "precio": "111 €",
      "antes": "375 €",
-     "eur": 117.0,
+     "eur": 111.0,
      "link": "https://www.otrium.es/product/dadoulove-coat-maquillage"
     }
    },
@@ -11479,14 +10849,14 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "117 €",
+   "precio": "111 €",
    "precioAntes": "375 €",
-   "precioEUR": 117.0,
+   "precioEUR": 111.0,
    "link": "https://www.otrium.es/product/dadoulove-coat-maquillage",
    "region": "eu",
-   "descuento": "-69%",
+   "descuento": "-70%",
    "imgCut": "cut/otr-av-dadoulove-coral.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/11/c4a0f425-91b9-49a1-b29d-54142513004d.jpeg"
   },
@@ -11499,9 +10869,9 @@
    "color": "camel",
    "precios": {
     "eu": {
-     "precio": "95,99 €",
+     "precio": "87,99 €",
      "antes": "300 €",
-     "eur": 95.99,
+     "eur": 87.99,
      "link": "https://www.otrium.es/product/camel-check-coat"
     }
    },
@@ -11519,14 +10889,14 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "95,99 €",
+   "precio": "87,99 €",
    "precioAntes": "300 €",
-   "precioEUR": 95.99,
+   "precioEUR": 87.99,
    "link": "https://www.otrium.es/product/camel-check-coat",
    "region": "eu",
-   "descuento": "-68%",
+   "descuento": "-71%",
    "imgCut": "cut/otr-icode-camel-check-coat.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2025/07/3606391066471_01K06Y0PXED4NSCDBXFYAZTV60.jpg"
   },
@@ -11556,7 +10926,7 @@
     "8",
     "12"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "77,99 €",
    "precioAntes": "220 €",
@@ -11564,42 +10934,6 @@
    "link": "https://www.otrium.es/product/platform-felt-crossover-coat-camel",
    "region": "eu",
    "descuento": "-65%"
-  },
-  {
-   "id": "otr-stories-liana-coat",
-   "marca": "& Other Stories",
-   "nombre": "Abrigo largo con cinturón Liana beige",
-   "nombreEn": "Liana belted long coat beige",
-   "categoria": "abrigo",
-   "color": "beige",
-   "precios": {
-    "eu": {
-     "precio": "112 €",
-     "antes": "279 €",
-     "eur": 112.0,
-     "link": "https://www.otrium.es/product/es-liana-coat-beige"
-    }
-   },
-   "tienda": "Otrium",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/1d6447b6-988a-4b69-81c9-51b1da1e3e9d.jpeg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "& Other Stories Liana belted long coat beige Otrium",
-   "tallas": [
-    "XS"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-14",
-   "precio": "112 €",
-   "precioAntes": "279 €",
-   "precioEUR": 112.0,
-   "link": "https://www.otrium.es/product/es-liana-coat-beige",
-   "region": "eu",
-   "descuento": "-60%",
-   "imgCut": "cut/otr-stories-liana-coat.webp",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/1d6447b6-988a-4b69-81c9-51b1da1e3e9d.jpeg"
   },
   {
    "id": "otr-av-fykow-coat-aqua",
@@ -11624,9 +10958,10 @@
    "estampado": false,
    "q": "American Vintage Fykow oversized wool coat Otrium",
    "tallas": [
+    "M/L",
     "XS/S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "74,99 €",
    "precioAntes": "325 €",
@@ -11662,7 +10997,7 @@
    "tallas": [
     "6"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "13,99 €",
    "precioAntes": "90 €",
@@ -11697,7 +11032,7 @@
     "6",
     "8"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "37,99 €",
    "precioAntes": "240 €",
@@ -11733,7 +11068,7 @@
    "tallas": [
     "8"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "59,99 €",
    "precioAntes": "385 €",
@@ -11769,7 +11104,7 @@
    "tallas": [
     "44"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "48,99 €",
    "precioAntes": "315 €",
@@ -11808,7 +11143,7 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "23,99 €",
    "precioAntes": "149,99 €",
@@ -11845,7 +11180,7 @@
     "34",
     "36"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "29,99 €",
    "precioAntes": "189,99 €",
@@ -11865,9 +11200,9 @@
    "color": "rosa",
    "precios": {
     "eu": {
-     "precio": "93,99 €",
+     "precio": "104 €",
      "antes": "375 €",
-     "eur": 93.99,
+     "eur": 104.0,
      "link": "https://www.otrium.es/product/double-buckle-raglan-midi-dress-brush-stroke-magnolias"
     }
    },
@@ -11885,14 +11220,14 @@
     "L",
     "XL"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "93,99 €",
+   "precio": "104 €",
    "precioAntes": "375 €",
-   "precioEUR": 93.99,
+   "precioEUR": 104.0,
    "link": "https://www.otrium.es/product/double-buckle-raglan-midi-dress-brush-stroke-magnolias",
    "region": "eu",
-   "descuento": "-75%",
+   "descuento": "-72%",
    "imgCut": "cut/otr-stinegoya-magnolia-midi.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/7826ffb7-9b8f-4099-926b-12cc32e724ca.jpeg"
   },
@@ -11905,9 +11240,9 @@
    "color": "rojo",
    "precios": {
     "eu": {
-     "precio": "67,99 €",
+     "precio": "56,99 €",
      "antes": "179,95 €",
-     "eur": 67.99,
+     "eur": 56.99,
      "link": "https://www.otrium.es/product/printed-midi-dress-holiday-red"
     }
    },
@@ -11924,52 +11259,16 @@
     "38",
     "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "67,99 €",
+   "precio": "56,99 €",
    "precioAntes": "179,95 €",
-   "precioEUR": 67.99,
+   "precioEUR": 56.99,
    "link": "https://www.otrium.es/product/printed-midi-dress-holiday-red",
    "region": "eu",
-   "descuento": "-62%",
+   "descuento": "-68%",
    "imgCut": "cut/otr-rr-holiday-red-midi.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/11/ef4a6668-5baa-46d9-a7fb-5b21c87a23a5.jpeg"
-  },
-  {
-   "id": "otr-lkb-aria-green",
-   "marca": "L.K.Bennett",
-   "nombre": "Vestido plisado Aria verde",
-   "nombreEn": "Aria pleated mini dress green",
-   "categoria": "vestido",
-   "color": "verde",
-   "precios": {
-    "eu": {
-     "precio": "69,99 €",
-     "antes": "450 €",
-     "eur": 69.99,
-     "link": "https://www.otrium.es/product/aria-mini-dress-green"
-    }
-   },
-   "tienda": "Otrium",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2023/09/23fcb2b6-5902-4da7-95eb-8bd599a4e3ec.jpg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "L.K.Bennett Aria pleated mini dress green Otrium",
-   "tallas": [
-    "42"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-14",
-   "precio": "69,99 €",
-   "precioAntes": "450 €",
-   "precioEUR": 69.99,
-   "link": "https://www.otrium.es/product/aria-mini-dress-green",
-   "region": "eu",
-   "descuento": "-84%",
-   "imgCut": "cut/otr-lkb-aria-green.webp",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2023/09/23fcb2b6-5902-4da7-95eb-8bd599a4e3ec.jpg"
   },
   {
    "id": "otr-icode-floral-shirtdress",
@@ -11980,9 +11279,9 @@
    "color": "negro y blanco",
    "precios": {
     "eu": {
-     "precio": "33,99 €",
+     "precio": "37,99 €",
      "antes": "135 €",
-     "eur": 33.99,
+     "eur": 37.99,
      "link": "https://www.otrium.es/product/black-shirt-dress-with-graphic-floral-print"
     }
    },
@@ -11998,14 +11297,14 @@
     "36",
     "38"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "33,99 €",
+   "precio": "37,99 €",
    "precioAntes": "135 €",
-   "precioEUR": 33.99,
+   "precioEUR": 37.99,
    "link": "https://www.otrium.es/product/black-shirt-dress-with-graphic-floral-print",
    "region": "eu",
-   "descuento": "-75%"
+   "descuento": "-72%"
   },
   {
    "id": "otr-lm-lucia-meadow",
@@ -12032,7 +11331,7 @@
    "tallas": [
     "34"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "34,99 €",
    "precioAntes": "140 €",
@@ -12065,9 +11364,10 @@
    "q": "Inès de la Fressange Anethe mini skirt red Otrium",
    "tallas": [
     "34",
-    "36"
+    "36",
+    "38"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "44,99 €",
    "precioAntes": "290 €",
@@ -12077,42 +11377,6 @@
    "descuento": "-84%",
    "imgCut": "cut/otr-idlf-anethe-red.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2022/05/12475918_2.jpg"
-  },
-  {
-   "id": "otr-lkb-olsen-green",
-   "marca": "L.K.Bennett",
-   "nombre": "Falda midi de jacquard Olsen verde",
-   "nombreEn": "Olsen jacquard midi skirt green",
-   "categoria": "falda",
-   "color": "verde",
-   "precios": {
-    "eu": {
-     "precio": "53,99 €",
-     "antes": "345 €",
-     "eur": 53.99,
-     "link": "https://www.otrium.es/product/olsen-jacquard-nan-green"
-    }
-   },
-   "tienda": "Otrium",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2025/04/fb7cf25d-aaed-4112-9b9d-91571e29618d.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "L.K.Bennett Olsen jacquard midi skirt green Otrium",
-   "tallas": [
-    "6"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-14",
-   "precio": "53,99 €",
-   "precioAntes": "345 €",
-   "precioEUR": 53.99,
-   "link": "https://www.otrium.es/product/olsen-jacquard-nan-green",
-   "region": "eu",
-   "descuento": "-84%",
-   "imgCut": "cut/otr-lkb-olsen-green.webp",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2025/04/fb7cf25d-aaed-4112-9b9d-91571e29618d.jpg"
   },
   {
    "id": "otr-paige-mabel-poppy",
@@ -12140,7 +11404,7 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "67,99 €",
    "precioAntes": "437 €",
@@ -12178,7 +11442,7 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "18,99 €",
    "precioAntes": "119,90 €",
@@ -12196,9 +11460,9 @@
    "color": "salmón",
    "precios": {
     "eu": {
-     "precio": "13,99 €",
+     "precio": "14,99 €",
      "antes": "59 €",
-     "eur": 13.99,
+     "eur": 14.99,
      "link": "https://www.otrium.es/product/lamia-turtleneck-orange"
     }
    },
@@ -12212,14 +11476,14 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "13,99 €",
+   "precio": "14,99 €",
    "precioAntes": "59 €",
-   "precioEUR": 13.99,
+   "precioEUR": 14.99,
    "link": "https://www.otrium.es/product/lamia-turtleneck-orange",
    "region": "eu",
-   "descuento": "-76%",
+   "descuento": "-75%",
    "imgCut": "cut/otr-stories-lamia-turtleneck.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/04/dec35a62-1282-4180-8318-c3af75c09231.jpeg"
   },
@@ -12232,9 +11496,9 @@
    "color": "rosa",
    "precios": {
     "eu": {
-     "precio": "56,99 €",
+     "precio": "47,99 €",
      "antes": "255 €",
-     "eur": 56.99,
+     "eur": 47.99,
      "link": "https://www.otrium.es/product/twisted-button-cardigan-pink"
     }
    },
@@ -12246,16 +11510,16 @@
    "estampado": false,
    "q": "The Kooples Cable knit cardigan pink Otrium",
    "tallas": [
-    "38"
+    "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "56,99 €",
+   "precio": "47,99 €",
    "precioAntes": "255 €",
-   "precioEUR": 56.99,
+   "precioEUR": 47.99,
    "link": "https://www.otrium.es/product/twisted-button-cardigan-pink",
    "region": "eu",
-   "descuento": "-78%",
+   "descuento": "-81%",
    "imgCut": "cut/otr-kooples-pink-cardigan.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/83c13de0-3191-4949-8453-40a0cfa47a95.jpeg"
   },
@@ -12268,9 +11532,9 @@
    "color": "azul y beige",
    "precios": {
     "eu": {
-     "precio": "72,99 €",
+     "precio": "71,99 €",
      "antes": "275 €",
-     "eur": 72.99,
+     "eur": 71.99,
      "link": "https://www.otrium.es/product/shea-jumper-classic-stripe"
     }
    },
@@ -12286,14 +11550,14 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "72,99 €",
+   "precio": "71,99 €",
    "precioAntes": "275 €",
-   "precioEUR": 72.99,
+   "precioEUR": 71.99,
    "link": "https://www.otrium.es/product/shea-jumper-classic-stripe",
    "region": "eu",
-   "descuento": "-73%",
+   "descuento": "-74%",
    "imgCut": "cut/otr-stinegoya-shea-stripe.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/09/65a03780-9af1-463d-a52e-095403de5e13.jpeg"
   },
@@ -12322,7 +11586,7 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "44,99 €",
    "precioAntes": "145 €",
@@ -12342,9 +11606,9 @@
    "color": "marfil",
    "precios": {
     "eu": {
-     "precio": "63,99 €",
+     "precio": "61,99 €",
      "antes": "185 €",
-     "eur": 63.99,
+     "eur": 61.99,
      "link": "https://www.otrium.es/product/striped-craft-stitch-top-ivory-black"
     }
    },
@@ -12361,14 +11625,14 @@
     "M",
     "L"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "63,99 €",
+   "precio": "61,99 €",
    "precioAntes": "185 €",
-   "precioEUR": 63.99,
+   "precioEUR": 61.99,
    "link": "https://www.otrium.es/product/striped-craft-stitch-top-ivory-black",
    "region": "eu",
-   "descuento": "-65%",
+   "descuento": "-66%",
    "imgCut": "cut/otr-reiss-stripe-cardigan.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/10/413af771-6536-4544-84a1-c9dd4c6cb2d7.jpeg"
   },
@@ -12381,9 +11645,9 @@
    "color": "beige",
    "precios": {
     "eu": {
-     "precio": "30,99 €",
+     "precio": "29,99 €",
      "antes": "69 €",
-     "eur": 30.99,
+     "eur": 29.99,
      "link": "https://www.otrium.es/product/betty-top-beige"
     }
    },
@@ -12398,14 +11662,14 @@
     "XS",
     "S"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "30,99 €",
+   "precio": "29,99 €",
    "precioAntes": "69 €",
-   "precioEUR": 30.99,
+   "precioEUR": 29.99,
    "link": "https://www.otrium.es/product/betty-top-beige",
    "region": "eu",
-   "descuento": "-55%",
+   "descuento": "-57%",
    "imgCut": "cut/otr-stories-betty-leopard.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/11/7db8d315-bffd-4520-a024-f40f6e81f628.jpeg"
   },
@@ -12418,9 +11682,9 @@
    "color": "marrón",
    "precios": {
     "eu": {
-     "precio": "63,99 €",
+     "precio": "61,99 €",
      "antes": "239 €",
-     "eur": 63.99,
+     "eur": 61.99,
      "link": "https://www.otrium.es/product/crystal-knit-jumper-light-brown-stripe"
     }
    },
@@ -12437,52 +11701,16 @@
     "XL",
     "XXL"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "63,99 €",
+   "precio": "61,99 €",
    "precioAntes": "239 €",
-   "precioEUR": 63.99,
+   "precioEUR": 61.99,
    "link": "https://www.otrium.es/product/crystal-knit-jumper-light-brown-stripe",
    "region": "eu",
-   "descuento": "-73%",
+   "descuento": "-74%",
    "imgCut": "cut/otr-stenstroms-crystal-stripe.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/08/88877362-7b6a-4070-9c73-4ec561e81eb0.jpeg"
-  },
-  {
-   "id": "otr-redone-lemon-cardigan",
-   "marca": "Re/Done",
-   "nombre": "Cárdigan oversize amarillo limón",
-   "nombreEn": "90s oversized cardigan lemon",
-   "categoria": "top",
-   "color": "amarillo",
-   "precios": {
-    "eu": {
-     "precio": "85,99 €",
-     "antes": "410 €",
-     "eur": 85.99,
-     "link": "https://www.otrium.es/product/90s-oversized-cardigan-lemon-2"
-    }
-   },
-   "tienda": "Otrium",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2023/06/25335ab2-85f0-41a1-8480-9ba72f1c202b.jpg",
-   "foto": "producto",
-   "estampado": false,
-   "q": "Re/Done 90s oversized cardigan lemon Otrium",
-   "tallas": [
-    "XS"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-14",
-   "precio": "85,99 €",
-   "precioAntes": "410 €",
-   "precioEUR": 85.99,
-   "link": "https://www.otrium.es/product/90s-oversized-cardigan-lemon-2",
-   "region": "eu",
-   "descuento": "-79%",
-   "imgCut": "cut/otr-redone-lemon-cardigan.webp",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2023/06/25335ab2-85f0-41a1-8480-9ba72f1c202b.jpg"
   },
   {
    "id": "otr-idlf-alma-shirt",
@@ -12509,7 +11737,7 @@
    "tallas": [
     "40"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "61,99 €",
    "precioAntes": "395 €",
@@ -12529,9 +11757,9 @@
    "color": "azul marino",
    "precios": {
     "eu": {
-     "precio": "13,99 €",
+     "precio": "15,99 €",
      "antes": "85 €",
-     "eur": 13.99,
+     "eur": 15.99,
      "link": "https://www.otrium.es/product/navy-top-with-xl-floral-print-and-bow-on-back-indigo"
     }
    },
@@ -12545,52 +11773,16 @@
    "tallas": [
     "XS"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "13,99 €",
+   "precio": "15,99 €",
    "precioAntes": "85 €",
-   "precioEUR": 13.99,
+   "precioEUR": 15.99,
    "link": "https://www.otrium.es/product/navy-top-with-xl-floral-print-and-bow-on-back-indigo",
    "region": "eu",
-   "descuento": "-84%",
+   "descuento": "-81%",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/02/bdd34a54-a9c1-4e3e-b872-f692f5a47815.jpeg",
    "imgCutMal": true
-  },
-  {
-   "id": "otr-anotherlabel-dreiser-animal",
-   "marca": "Another Label",
-   "nombre": "Camisa de leopardo Dreiser",
-   "nombreEn": "Dreiser animal print shirt",
-   "categoria": "top",
-   "color": "beige y negro",
-   "precios": {
-    "eu": {
-     "precio": "17,99 €",
-     "antes": "99,95 €",
-     "eur": 17.99,
-     "link": "https://www.otrium.es/product/dreiser-animal-shirt-animal-multi"
-    }
-   },
-   "tienda": "Otrium",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/74c60cbc-8d69-4600-970a-3e91464527b1.jpeg",
-   "foto": "producto",
-   "estampado": true,
-   "q": "Another Label Dreiser animal print shirt Otrium",
-   "tallas": [
-    "XS"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-14",
-   "precio": "17,99 €",
-   "precioAntes": "99,95 €",
-   "precioEUR": 17.99,
-   "link": "https://www.otrium.es/product/dreiser-animal-shirt-animal-multi",
-   "region": "eu",
-   "descuento": "-82%",
-   "imgCut": "cut/otr-anotherlabel-dreiser-animal.webp",
-   "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/03/74c60cbc-8d69-4600-970a-3e91464527b1.jpeg"
   },
   {
    "id": "otr-ps-floral-top",
@@ -12601,9 +11793,9 @@
    "color": "crudo",
    "precios": {
     "eu": {
-     "precio": "71,99 €",
+     "precio": "82,99 €",
      "antes": "285 €",
-     "eur": 71.99,
+     "eur": 82.99,
      "link": "https://www.otrium.es/product/womens-top-white-6"
     }
    },
@@ -12619,14 +11811,14 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "71,99 €",
+   "precio": "82,99 €",
    "precioAntes": "285 €",
-   "precioEUR": 71.99,
+   "precioEUR": 82.99,
    "link": "https://www.otrium.es/product/womens-top-white-6",
    "region": "eu",
-   "descuento": "-75%"
+   "descuento": "-71%"
   },
   {
    "id": "otr-stenstroms-eleonor-blouse",
@@ -12637,9 +11829,9 @@
    "color": "naranja",
    "precios": {
     "eu": {
-     "precio": "40,99 €",
+     "precio": "43,99 €",
      "antes": "229 €",
-     "eur": 40.99,
+     "eur": 43.99,
      "link": "https://www.otrium.es/product/eleonor-blouse-orange-pattern"
     }
    },
@@ -12654,14 +11846,14 @@
     "34",
     "36"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "40,99 €",
+   "precio": "43,99 €",
    "precioAntes": "229 €",
-   "precioEUR": 40.99,
+   "precioEUR": 43.99,
    "link": "https://www.otrium.es/product/eleonor-blouse-orange-pattern",
    "region": "eu",
-   "descuento": "-82%",
+   "descuento": "-81%",
    "imgCut": "cut/otr-stenstroms-eleonor-blouse.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2025/09/7619e402-6919-46f9-9d2c-4b04ce4b3326.jpg"
   },
@@ -12690,7 +11882,7 @@
    "tallas": [
     "34"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "31,99 €",
    "precioAntes": "129 €",
@@ -12710,9 +11902,9 @@
    "color": "rosa",
    "precios": {
     "eu": {
-     "precio": "66,99 €",
+     "precio": "69,99 €",
      "antes": "250 €",
-     "eur": 66.99,
+     "eur": 69.99,
      "link": "https://www.otrium.es/product/fresh-pink-coat-with-gold-lurex"
     }
    },
@@ -12729,14 +11921,14 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "66,99 €",
+   "precio": "69,99 €",
    "precioAntes": "250 €",
-   "precioEUR": 66.99,
+   "precioEUR": 69.99,
    "link": "https://www.otrium.es/product/fresh-pink-coat-with-gold-lurex",
    "region": "eu",
-   "descuento": "-73%",
+   "descuento": "-72%",
    "imgCut": "cut/otr-icode-pink-blazer.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/wp-content/uploads/2025/01/3606391045971_01JJR76D86YXV8D1WHYHANP9Y0.jpg"
   },
@@ -12767,7 +11959,7 @@
     "XS",
     "M"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "84,99 €",
    "precioAntes": "545 €",
@@ -12801,10 +11993,9 @@
    "estampado": false,
    "q": "L.K.Bennett Charlie tweed jacket cream Otrium",
    "tallas": [
-    "12",
     "14"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "142 €",
    "precioAntes": "525 €",
@@ -12844,7 +12035,7 @@
     "40",
     "42"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "31,99 €",
    "precioAntes": "199,95 €",
@@ -12864,9 +12055,9 @@
    "color": "beige",
    "precios": {
     "eu": {
-     "precio": "16,99 €",
+     "precio": "15,99 €",
      "antes": "99 €",
-     "eur": 16.99,
+     "eur": 15.99,
      "link": "https://www.otrium.es/product/la-mitch-trouser-beige"
     }
    },
@@ -12880,14 +12071,14 @@
    "tallas": [
     "32"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
-   "precio": "16,99 €",
+   "precio": "15,99 €",
    "precioAntes": "99 €",
-   "precioEUR": 16.99,
+   "precioEUR": 15.99,
    "link": "https://www.otrium.es/product/la-mitch-trouser-beige",
    "region": "eu",
-   "descuento": "-83%",
+   "descuento": "-84%",
    "imgCut": "cut/otr-stories-mitch-wide.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/06/f4ca04d8-68c2-410c-8094-b2c886ee0601.jpeg"
   },
@@ -12916,7 +12107,7 @@
    "tallas": [
     "W24"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "tipoTalla": "vaquero",
    "precio": "38,99 €",
@@ -12954,7 +12145,7 @@
     "32",
     "34"
    ],
-   "visto": "2026-12-14",
+   "visto": "2026-12-21",
    "alta": "2026-12-14",
    "precio": "15,99 €",
    "precioAntes": "99 €",
@@ -12964,41 +12155,6 @@
    "descuento": "-84%",
    "imgCut": "cut/otr-stories-paul-stripe.webp",
    "imgCutDe": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/04/289eedee-d318-42da-a3a9-29913a16e974.jpeg"
-  },
-  {
-   "id": "otr-closed-roan-midblue",
-   "marca": "Closed",
-   "nombre": "Vaquero recto Roan azul medio",
-   "nombreEn": "Roan straight jeans mid blue",
-   "categoria": "bottom",
-   "color": "azul medio",
-   "precios": {
-    "eu": {
-     "precio": "40,99 €",
-     "antes": "260 €",
-     "eur": 40.99,
-     "link": "https://www.otrium.es/product/roan-jeans-mid-blue-3"
-    }
-   },
-   "tienda": "Otrium",
-   "boutique": true,
-   "linkVerificado": true,
-   "img": "https://lookbook.otrium.com/cdn-cgi/image/quality=80,format=auto,width=1440/product-visuals/uploads/2026/07/f7125d2c-5b0d-4e30-ab82-70340f14f83d.jpeg",
-   "foto": "modelo",
-   "estampado": false,
-   "q": "Closed Roan straight jeans mid blue Otrium",
-   "tallas": [
-    "W27L30"
-   ],
-   "visto": "2026-12-14",
-   "alta": "2026-12-14",
-   "tipoTalla": "vaquero",
-   "precio": "40,99 €",
-   "precioAntes": "260 €",
-   "precioEUR": 40.99,
-   "link": "https://www.otrium.es/product/roan-jeans-mid-blue-3",
-   "region": "eu",
-   "descuento": "-84%"
   },
   {
    "id": "us-sim-rag-bone-epic-andi-high-rise-ankle",
@@ -17506,6 +16662,1755 @@
    "descuento": "-62%",
    "imgCut": "cut/out-theory-crepe-tapered-pants.webp",
    "imgCutDe": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/0a8e5a35-2c49-43fc-8cdc-0e0ce845cbd3.jpg"
+  },
+  {
+   "id": "otr-farm-leopard-midi",
+   "marca": "FARM Rio",
+   "nombre": "Vestido midi de leopardo",
+   "nombreEn": "Natural skin cream midi dress",
+   "categoria": "vestido",
+   "color": "marrón leopardo",
+   "precios": {
+    "eu": {
+     "precio": "59,99 €",
+     "antes": "260 €",
+     "eur": 59.99,
+     "link": "https://www.otrium.es/product/natural-skin-cream-midi-dress"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/01/8295702a-7a95-4e94-8472-ef33847ddd7d.jpeg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "FARM Rio Natural skin cream midi dress Otrium",
+   "tallas": [
+    "XXS",
+    "XS",
+    "S"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-77%",
+   "visto": "2026-12-21",
+   "precio": "59,99 €",
+   "precioAntes": "260 €",
+   "precioEUR": 59.99,
+   "link": "https://www.otrium.es/product/natural-skin-cream-midi-dress",
+   "region": "eu"
+  },
+  {
+   "id": "otr-apc-stella-dress",
+   "marca": "A.P.C.",
+   "nombre": "Vestido Stella estampado",
+   "nombreEn": "Stella printed dress",
+   "categoria": "vestido",
+   "color": "azul marino estampado",
+   "precios": {
+    "eu": {
+     "precio": "82,99 €",
+     "antes": "330 €",
+     "eur": 82.99,
+     "link": "https://www.otrium.es/product/dress-stella-dark-navy"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/34387fea-bc1c-404c-bf3f-950393f43014.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "A.P.C. Stella printed dress Otrium",
+   "tallas": [
+    "38"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "82,99 €",
+   "precioAntes": "330 €",
+   "precioEUR": 82.99,
+   "link": "https://www.otrium.es/product/dress-stella-dark-navy",
+   "region": "eu",
+   "imgCut": "cut/otr-apc-stella-dress.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/34387fea-bc1c-404c-bf3f-950393f43014.jpeg"
+  },
+  {
+   "id": "otr-av-josette-wrap",
+   "marca": "American Vintage",
+   "nombre": "Vestido cruzado Josette",
+   "nombreEn": "Josette wrap dress",
+   "categoria": "vestido",
+   "color": "rojo estampado",
+   "precios": {
+    "eu": {
+     "precio": "24,99 €",
+     "antes": "160 €",
+     "eur": 24.99,
+     "link": "https://www.otrium.es/product/7-8-sleeves-crossed-collar-josette"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/12/deff1baa-887b-4fc7-8ccd-0b516f375ee2.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "American Vintage Josette wrap dress Otrium",
+   "tallas": [
+    "S",
+    "M"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "24,99 €",
+   "precioAntes": "160 €",
+   "precioEUR": 24.99,
+   "link": "https://www.otrium.es/product/7-8-sleeves-crossed-collar-josette",
+   "region": "eu",
+   "imgCut": "cut/otr-av-josette-wrap.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2025/12/deff1baa-887b-4fc7-8ccd-0b516f375ee2.jpg"
+  },
+  {
+   "id": "otr-brooks-paisley-wrap",
+   "marca": "Brooks Brothers",
+   "nombre": "Vestido cruzado de punto paisley",
+   "nombreEn": "Knit wrap printed dress",
+   "categoria": "vestido",
+   "color": "rojo paisley",
+   "precios": {
+    "eu": {
+     "precio": "90,99 €",
+     "antes": "260 €",
+     "eur": 90.99,
+     "link": "https://www.otrium.es/product/knit-wrap-printed-dress-red"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/05/52ba03df-e446-4ae7-b87d-9e99be6a7771.jpeg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Brooks Brothers Knit wrap printed dress Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-65%",
+   "visto": "2026-12-21",
+   "precio": "90,99 €",
+   "precioAntes": "260 €",
+   "precioEUR": 90.99,
+   "link": "https://www.otrium.es/product/knit-wrap-printed-dress-red",
+   "region": "eu"
+  },
+  {
+   "id": "otr-fchapot-bella-lollipop",
+   "marca": "Fabienne Chapot",
+   "nombre": "Vestido Bella de flores",
+   "nombreEn": "Bella floral dress",
+   "categoria": "vestido",
+   "color": "negro y rosa",
+   "precios": {
+    "eu": {
+     "precio": "24,99 €",
+     "antes": "159,99 €",
+     "eur": 24.99,
+     "link": "https://www.otrium.es/product/bella-dress-lollipop-pink-black"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/03/8719561286212_01JNQFBPS92N3XSF00BAQRE5DH.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Fabienne Chapot Bella floral dress Otrium",
+   "tallas": [
+    "XS"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "24,99 €",
+   "precioAntes": "159,99 €",
+   "precioEUR": 24.99,
+   "link": "https://www.otrium.es/product/bella-dress-lollipop-pink-black",
+   "region": "eu",
+   "imgCut": "cut/otr-fchapot-bella-lollipop.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2025/03/8719561286212_01JNQFBPS92N3XSF00BAQRE5DH.jpg"
+  },
+  {
+   "id": "otr-icode-paisley-wrap",
+   "marca": "ICODE",
+   "nombre": "Vestido cruzado paisley",
+   "nombreEn": "Blue paisley wrap dress",
+   "categoria": "vestido",
+   "color": "azul estampado",
+   "precios": {
+    "eu": {
+     "precio": "30,99 €",
+     "antes": "125 €",
+     "eur": 30.99,
+     "link": "https://www.otrium.es/product/blue-wrap-dress-with-floral-paisley-print-blue-ceruleum"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/02/cc6fd3cf-51a0-46bf-a46c-417c85d76950.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "ICODE Blue paisley wrap dress Otrium",
+   "tallas": [
+    "42"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "30,99 €",
+   "precioAntes": "125 €",
+   "precioEUR": 30.99,
+   "link": "https://www.otrium.es/product/blue-wrap-dress-with-floral-paisley-print-blue-ceruleum",
+   "region": "eu",
+   "imgCut": "cut/otr-icode-paisley-wrap.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/02/cc6fd3cf-51a0-46bf-a46c-417c85d76950.jpeg"
+  },
+  {
+   "id": "otr-im-lokeya-dress",
+   "marca": "Isabel Marant",
+   "nombre": "Vestido Lokeya estampado",
+   "nombreEn": "Lokeya printed dress",
+   "categoria": "vestido",
+   "color": "negro estampado",
+   "precios": {
+    "eu": {
+     "precio": "125 €",
+     "antes": "750 €",
+     "eur": 125.0,
+     "link": "https://www.otrium.es/product/lokeya-dress-black"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/c8b832cf-094e-48d5-8863-0cef070b2477.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Isabel Marant Lokeya printed dress Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-83%",
+   "visto": "2026-12-21",
+   "precio": "125 €",
+   "precioAntes": "750 €",
+   "precioEUR": 125.0,
+   "link": "https://www.otrium.es/product/lokeya-dress-black",
+   "region": "eu",
+   "imgCut": "cut/otr-im-lokeya-dress.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/c8b832cf-094e-48d5-8863-0cef070b2477.jpeg"
+  },
+  {
+   "id": "otr-lkb-ruby-stripe",
+   "marca": "LK Bennett",
+   "nombre": "Vestido midi Ruby de rayas",
+   "nombreEn": "Ruby bold stripe midi dress",
+   "categoria": "vestido",
+   "color": "rojo y blanco",
+   "precios": {
+    "eu": {
+     "precio": "76,99 €",
+     "antes": "495 €",
+     "eur": 76.99,
+     "link": "https://www.otrium.es/product/ruby-bold-midi-dress-multicolor"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/03/43023d27-22c4-4497-b0d6-03cf5cfd767e.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "LK Bennett Ruby bold stripe midi dress Otrium",
+   "tallas": [
+    "12",
+    "14"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "76,99 €",
+   "precioAntes": "495 €",
+   "precioEUR": 76.99,
+   "link": "https://www.otrium.es/product/ruby-bold-midi-dress-multicolor",
+   "region": "eu",
+   "imgCut": "cut/otr-lkb-ruby-stripe.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2025/03/43023d27-22c4-4497-b0d6-03cf5cfd767e.jpg"
+  },
+  {
+   "id": "otr-lm-guananina-daisy",
+   "marca": "Louise Misha",
+   "nombre": "Vestido Guananina de flores",
+   "nombreEn": "Guananina daisy garden dress",
+   "categoria": "vestido",
+   "color": "rosa estampado",
+   "precios": {
+    "eu": {
+     "precio": "40,99 €",
+     "antes": "165 €",
+     "eur": 40.99,
+     "link": "https://www.otrium.es/product/dress-guananina-pink-daisy-garden"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/05/7066a5a0-fdaa-4269-9959-59b4565b294c.jpg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Louise Misha Guananina daisy garden dress Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "44"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "40,99 €",
+   "precioAntes": "165 €",
+   "precioEUR": 40.99,
+   "link": "https://www.otrium.es/product/dress-guananina-pink-daisy-garden",
+   "region": "eu"
+  },
+  {
+   "id": "otr-paige-barbarella-poppy",
+   "marca": "PAIGE",
+   "nombre": "Vestido Barbarella de amapolas",
+   "nombreEn": "Barbarella poppy dress",
+   "categoria": "vestido",
+   "color": "azul estampado",
+   "precios": {
+    "eu": {
+     "precio": "74,99 €",
+     "antes": "478 €",
+     "eur": 74.99,
+     "link": "https://www.otrium.es/product/barbarella-dress-dream-blue-poppy-meadow"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2021/06/6246G18-7964_01.jpeg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "PAIGE Barbarella poppy dress Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "74,99 €",
+   "precioAntes": "478 €",
+   "precioEUR": 74.99,
+   "link": "https://www.otrium.es/product/barbarella-dress-dream-blue-poppy-meadow",
+   "region": "eu"
+  },
+  {
+   "id": "otr-stenstroms-cissi-paisley",
+   "marca": "Stenströms",
+   "nombre": "Vestido Cissi paisley",
+   "nombreEn": "Cissi paisley dress",
+   "categoria": "vestido",
+   "color": "azul marino paisley",
+   "precios": {
+    "eu": {
+     "precio": "32,99 €",
+     "antes": "209 €",
+     "eur": 32.99,
+     "link": "https://www.otrium.es/product/cissi-dress-navy-pattern"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/04/6c549f4d-12e8-445f-94e5-dd29ef0eb051.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Stenströms Cissi paisley dress Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "32,99 €",
+   "precioAntes": "209 €",
+   "precioEUR": 32.99,
+   "link": "https://www.otrium.es/product/cissi-dress-navy-pattern",
+   "region": "eu",
+   "imgCut": "cut/otr-stenstroms-cissi-paisley.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2025/04/6c549f4d-12e8-445f-94e5-dd29ef0eb051.jpg"
+  },
+  {
+   "id": "otr-stinegoya-magnolia-tie",
+   "marca": "Stine Goya",
+   "nombre": "Vestido midi con lazada Magnolia",
+   "nombreEn": "Waist tie midi dress Magnolia garden",
+   "categoria": "vestido",
+   "color": "negro de flores",
+   "precios": {
+    "eu": {
+     "precio": "83,99 €",
+     "antes": "335 €",
+     "eur": 83.99,
+     "link": "https://www.otrium.es/product/waist-tie-ruffle-midi-dress-magnolia-garden"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/d83d1c1c-ddde-4d28-bbd0-95233200d332.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Stine Goya Waist tie midi dress Magnolia garden Otrium",
+   "tallas": [
+    "XXS",
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "83,99 €",
+   "precioAntes": "335 €",
+   "precioEUR": 83.99,
+   "link": "https://www.otrium.es/product/waist-tie-ruffle-midi-dress-magnolia-garden",
+   "region": "eu",
+   "imgCut": "cut/otr-stinegoya-magnolia-tie.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/d83d1c1c-ddde-4d28-bbd0-95233200d332.jpeg"
+  },
+  {
+   "id": "otr-amaya-nora-fucsia",
+   "marca": "Studio Amaya",
+   "nombre": "Vestido Nora estampado",
+   "nombreEn": "Nora printed dress",
+   "categoria": "vestido",
+   "color": "fucsia estampado",
+   "precios": {
+    "eu": {
+     "precio": "27,99 €",
+     "antes": "79,95 €",
+     "eur": 27.99,
+     "link": "https://www.otrium.es/product/nora-dress-fuchsia"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/08/9b79bb35-6029-443b-9bd2-8f893d5df6fb.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Studio Amaya Nora printed dress Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-65%",
+   "visto": "2026-12-21",
+   "precio": "27,99 €",
+   "precioAntes": "79,95 €",
+   "precioEUR": 27.99,
+   "link": "https://www.otrium.es/product/nora-dress-fuchsia",
+   "region": "eu",
+   "imgCut": "cut/otr-amaya-nora-fucsia.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/08/9b79bb35-6029-443b-9bd2-8f893d5df6fb.jpeg"
+  },
+  {
+   "id": "otr-apc-ginny-beige",
+   "marca": "A.P.C.",
+   "nombre": "Pantalón Ginny",
+   "nombreEn": "Ginny trousers",
+   "categoria": "bottom",
+   "color": "beige",
+   "precios": {
+    "eu": {
+     "precio": "75,99 €",
+     "antes": "270 €",
+     "eur": 75.99,
+     "link": "https://www.otrium.es/product/trousers-ginny-beige"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/bd2e8b30-a3a4-4507-954b-b7aed393d85f.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "A.P.C. Ginny trousers Otrium",
+   "tallas": [
+    "34"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-72%",
+   "visto": "2026-12-21",
+   "precio": "75,99 €",
+   "precioAntes": "270 €",
+   "precioEUR": 75.99,
+   "link": "https://www.otrium.es/product/trousers-ginny-beige",
+   "region": "eu",
+   "imgCut": "cut/otr-apc-ginny-beige.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/bd2e8b30-a3a4-4507-954b-b7aed393d85f.jpeg"
+  },
+  {
+   "id": "otr-brooks-pleated-grey",
+   "marca": "Brooks Brothers",
+   "nombre": "Pantalón de pinzas de lana",
+   "nombreEn": "Wool blend pleated trousers",
+   "categoria": "bottom",
+   "color": "gris claro",
+   "precios": {
+    "eu": {
+     "precio": "86,99 €",
+     "antes": "250 €",
+     "eur": 86.99,
+     "link": "https://www.otrium.es/product/wool-blend-stretch-pleated-trousers-light-grey"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/05/5d5ea759-851f-4c9c-a239-36fc1de4fb02.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Brooks Brothers Wool blend pleated trousers Otrium",
+   "tallas": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-65%",
+   "visto": "2026-12-21",
+   "precio": "86,99 €",
+   "precioAntes": "250 €",
+   "precioEUR": 86.99,
+   "link": "https://www.otrium.es/product/wool-blend-stretch-pleated-trousers-light-grey",
+   "region": "eu",
+   "imgCut": "cut/otr-brooks-pleated-grey.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/05/5d5ea759-851f-4c9c-a239-36fc1de4fb02.jpeg"
+  },
+  {
+   "id": "otr-fc-crepe-wide-mocha",
+   "marca": "French Connection",
+   "nombre": "Pantalón ancho de crepé",
+   "nombreEn": "Crepe wide-leg trousers",
+   "categoria": "bottom",
+   "color": "rosa moca",
+   "precios": {
+    "eu": {
+     "precio": "12,99 €",
+     "antes": "80 €",
+     "eur": 12.99,
+     "link": "https://www.otrium.es/product/crepe-wide-leg-stripe-sz18-mocha-summer"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/03/d3953648-0a3e-4bfb-9f77-5a057330db1f.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "French Connection Crepe wide-leg trousers Otrium",
+   "tallas": [
+    "6"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "12,99 €",
+   "precioAntes": "80 €",
+   "precioEUR": 12.99,
+   "link": "https://www.otrium.es/product/crepe-wide-leg-stripe-sz18-mocha-summer",
+   "region": "eu",
+   "imgCut": "cut/otr-fc-crepe-wide-mocha.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2025/03/d3953648-0a3e-4bfb-9f77-5a057330db1f.jpg"
+  },
+  {
+   "id": "otr-gestuz-linen-pant",
+   "marca": "Gestuz",
+   "nombre": "Pantalón de lino Elarah",
+   "nombreEn": "Elarah linen trousers",
+   "categoria": "bottom",
+   "color": "crudo",
+   "precios": {
+    "eu": {
+     "precio": "55,99 €",
+     "antes": "140 €",
+     "eur": 55.99,
+     "link": "https://www.otrium.es/product/elarahgz-linen-hw-pants-ancient-scroll"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/11/10352361-9291-4c7a-8ae5-4379e6979afb.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Gestuz Elarah linen trousers Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-60%",
+   "visto": "2026-12-21",
+   "precio": "55,99 €",
+   "precioAntes": "140 €",
+   "precioEUR": 55.99,
+   "link": "https://www.otrium.es/product/elarahgz-linen-hw-pants-ancient-scroll",
+   "region": "eu",
+   "imgCut": "cut/otr-gestuz-linen-pant.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/11/10352361-9291-4c7a-8ae5-4379e6979afb.jpeg"
+  },
+  {
+   "id": "otr-josephine-serge-green",
+   "marca": "Josephine & Co",
+   "nombre": "Pantalón Serge",
+   "nombreEn": "Serge trousers",
+   "categoria": "bottom",
+   "color": "verde",
+   "precios": {
+    "eu": {
+     "precio": "23,99 €",
+     "antes": "149,90 €",
+     "eur": 23.99,
+     "link": "https://www.otrium.es/product/serge-pants-parrot-green"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/11/8719547301816_01K9S2YEJSYDMEHG5N46HGACEN.jpg",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Josephine & Co Serge trousers Otrium",
+   "tallas": [
+    "34",
+    "36"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "23,99 €",
+   "precioAntes": "149,90 €",
+   "precioEUR": 23.99,
+   "link": "https://www.otrium.es/product/serge-pants-parrot-green",
+   "region": "eu"
+  },
+  {
+   "id": "otr-lkb-almeida-mostaza",
+   "marca": "LK Bennett",
+   "nombre": "Pantalón ancho Almeida",
+   "nombreEn": "Almeida wide-leg trousers",
+   "categoria": "bottom",
+   "color": "mostaza",
+   "precios": {
+    "eu": {
+     "precio": "53,99 €",
+     "antes": "345 €",
+     "eur": 53.99,
+     "link": "https://www.otrium.es/product/almeida-wide-leg--flared-jeans-tan"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2024/02/aca557f6-e407-4b3e-8c06-bcfc44504a7c.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "LK Bennett Almeida wide-leg trousers Otrium",
+   "tallas": [
+    "20"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "53,99 €",
+   "precioAntes": "345 €",
+   "precioEUR": 53.99,
+   "link": "https://www.otrium.es/product/almeida-wide-leg--flared-jeans-tan",
+   "region": "eu",
+   "imgCut": "cut/otr-lkb-almeida-mostaza.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2024/02/aca557f6-e407-4b3e-8c06-bcfc44504a7c.jpg"
+  },
+  {
+   "id": "otr-motivi-kick-flare",
+   "marca": "Motivi",
+   "nombre": "Pantalón kick flare",
+   "nombreEn": "Kick flare trousers",
+   "categoria": "bottom",
+   "color": "negro",
+   "precios": {
+    "eu": {
+     "precio": "32,99 €",
+     "antes": "140 €",
+     "eur": 32.99,
+     "link": "https://www.otrium.es/product/kick-flare-trousers-with-strap-black-2"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/09/764fc67f-2e04-445d-bada-f67130b14b6f.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Motivi Kick flare trousers Otrium",
+   "tallas": [
+    "36",
+    "46"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-76%",
+   "visto": "2026-12-21",
+   "precio": "32,99 €",
+   "precioAntes": "140 €",
+   "precioEUR": 32.99,
+   "link": "https://www.otrium.es/product/kick-flare-trousers-with-strap-black-2",
+   "region": "eu",
+   "imgCut": "cut/otr-motivi-kick-flare.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2025/09/764fc67f-2e04-445d-bada-f67130b14b6f.jpg"
+  },
+  {
+   "id": "otr-kooples-houndstooth-flare",
+   "marca": "The Kooples",
+   "nombre": "Pantalón flare de pata de gallo",
+   "nombreEn": "Long flare trousers",
+   "categoria": "bottom",
+   "color": "negro y blanco",
+   "precios": {
+    "eu": {
+     "precio": "37,99 €",
+     "antes": "245 €",
+     "eur": 37.99,
+     "link": "https://www.otrium.es/product/straight-long-flare-trousers-black-white"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/07/927aea90-9f35-4a52-b676-0bea21825ced.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "The Kooples Long flare trousers Otrium",
+   "tallas": [
+    "34",
+    "40"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "37,99 €",
+   "precioAntes": "245 €",
+   "precioEUR": 37.99,
+   "link": "https://www.otrium.es/product/straight-long-flare-trousers-black-white",
+   "region": "eu",
+   "imgCut": "cut/otr-kooples-houndstooth-flare.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/07/927aea90-9f35-4a52-b676-0bea21825ced.jpeg"
+  },
+  {
+   "id": "otr-apc-redwood-skirt",
+   "marca": "A.P.C.",
+   "nombre": "Falda vaquera Redwood",
+   "nombreEn": "Redwood denim skirt",
+   "categoria": "falda",
+   "color": "azul índigo",
+   "precios": {
+    "eu": {
+     "precio": "62,99 €",
+     "antes": "250 €",
+     "eur": 62.99,
+     "link": "https://www.otrium.es/product/skirt-redwood-washed-indigo"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/76fe97db-5b3b-4692-8e5d-95570bc9ebf9.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "A.P.C. Redwood denim skirt Otrium",
+   "tallas": [
+    "36"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "62,99 €",
+   "precioAntes": "250 €",
+   "precioEUR": 62.99,
+   "link": "https://www.otrium.es/product/skirt-redwood-washed-indigo",
+   "region": "eu",
+   "imgCut": "cut/otr-apc-redwood-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/76fe97db-5b3b-4692-8e5d-95570bc9ebf9.jpeg"
+  },
+  {
+   "id": "otr-bash-kiko-skirt",
+   "marca": "Ba&sh",
+   "nombre": "Falda plisada Kiko",
+   "nombreEn": "Kiko pleated skirt",
+   "categoria": "falda",
+   "color": "crudo y rojo",
+   "precios": {
+    "eu": {
+     "precio": "34,99 €",
+     "antes": "225 €",
+     "eur": 34.99,
+     "link": "https://www.otrium.es/product/jupe-kiko-ecru"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/06/8eae6092-a95a-4a73-92b0-990920f4c622.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ba&sh Kiko pleated skirt Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "34,99 €",
+   "precioAntes": "225 €",
+   "precioEUR": 34.99,
+   "link": "https://www.otrium.es/product/jupe-kiko-ecru",
+   "region": "eu",
+   "imgCut": "cut/otr-bash-kiko-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/06/8eae6092-a95a-4a73-92b0-990920f4c622.jpeg"
+  },
+  {
+   "id": "otr-lkb-isabella-stripe",
+   "marca": "LK Bennett",
+   "nombre": "Falda midi de punto Isabella",
+   "nombreEn": "Isabella stripe midi skirt",
+   "categoria": "falda",
+   "color": "crudo y teja",
+   "precios": {
+    "eu": {
+     "precio": "41,99 €",
+     "antes": "270 €",
+     "eur": 41.99,
+     "link": "https://www.otrium.es/product/isabella-midi-skirt-cream"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2023/11/5054760784286_01HFF6HDZBAWJ6HEE2RCB7BQ9J.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "LK Bennett Isabella stripe midi skirt Otrium",
+   "tallas": [
+    "XL"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "41,99 €",
+   "precioAntes": "270 €",
+   "precioEUR": 41.99,
+   "link": "https://www.otrium.es/product/isabella-midi-skirt-cream",
+   "region": "eu",
+   "imgCut": "cut/otr-lkb-isabella-stripe.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2023/11/5054760784286_01HFF6HDZBAWJ6HEE2RCB7BQ9J.jpg"
+  },
+  {
+   "id": "otr-lm-lucia-raspberry",
+   "marca": "Louise Misha",
+   "nombre": "Falda Lucia de flores",
+   "nombreEn": "Lucia raspberry flowers skirt",
+   "categoria": "falda",
+   "color": "crudo y frambuesa",
+   "precios": {
+    "eu": {
+     "precio": "31,99 €",
+     "antes": "129 €",
+     "eur": 31.99,
+     "link": "https://www.otrium.es/product/skirt-lucia-raspberry-flowers"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/10/3664368269430_01K74GPSRF4QHB75Q14K76THFA.jpg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Louise Misha Lucia raspberry flowers skirt Otrium",
+   "tallas": [
+    "32"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "31,99 €",
+   "precioAntes": "129 €",
+   "precioEUR": 31.99,
+   "link": "https://www.otrium.es/product/skirt-lucia-raspberry-flowers",
+   "region": "eu"
+  },
+  {
+   "id": "otr-motivi-floral-long-skirt",
+   "marca": "Motivi",
+   "nombre": "Falda larga de flores",
+   "nombreEn": "Long floral flounced skirt",
+   "categoria": "falda",
+   "color": "rosa empolvado",
+   "precios": {
+    "eu": {
+     "precio": "46,99 €",
+     "antes": "139,90 €",
+     "eur": 46.99,
+     "link": "https://www.otrium.es/product/long-flounced-skirt-with-floral-pattern-powder-pink"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/04/3f1eb579-fd24-49bc-9fa5-9d75b3008c05.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Motivi Long floral flounced skirt Otrium",
+   "tallas": [
+    "XS"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-66%",
+   "visto": "2026-12-21",
+   "precio": "46,99 €",
+   "precioAntes": "139,90 €",
+   "precioEUR": 46.99,
+   "link": "https://www.otrium.es/product/long-flounced-skirt-with-floral-pattern-powder-pink",
+   "region": "eu",
+   "imgCut": "cut/otr-motivi-floral-long-skirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/04/3f1eb579-fd24-49bc-9fa5-9d75b3008c05.jpeg"
+  },
+  {
+   "id": "otr-amaya-juliette-zebra",
+   "marca": "Studio Amaya",
+   "nombre": "Falda Juliette de cebra",
+   "nombreEn": "Juliette zebra-print skirt",
+   "categoria": "falda",
+   "color": "marrón y negro",
+   "precios": {
+    "eu": {
+     "precio": "24,99 €",
+     "antes": "69,95 €",
+     "eur": 24.99,
+     "link": "https://www.otrium.es/product/juliette-skirt-multi-print"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/08/39bf53e2-b608-4f46-9d87-bd2c159d6ebb.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Studio Amaya Juliette zebra-print skirt Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-64%",
+   "visto": "2026-12-21",
+   "precio": "24,99 €",
+   "precioAntes": "69,95 €",
+   "precioEUR": 24.99,
+   "link": "https://www.otrium.es/product/juliette-skirt-multi-print",
+   "region": "eu",
+   "imgCut": "cut/otr-amaya-juliette-zebra.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/08/39bf53e2-b608-4f46-9d87-bd2c159d6ebb.jpeg"
+  },
+  {
+   "id": "otr-av-bazybay-coat",
+   "marca": "American Vintage",
+   "nombre": "Abrigo Bazybay con capucha",
+   "nombreEn": "Bazybay hooded coat",
+   "categoria": "abrigo",
+   "color": "avellana",
+   "precios": {
+    "eu": {
+     "precio": "110 €",
+     "antes": "375 €",
+     "eur": 110.0,
+     "link": "https://www.otrium.es/product/bazybay-coat-noisetier"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/0aac9b7e-4dd7-4f45-89e8-37bd7a4da72b.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "American Vintage Bazybay hooded coat Otrium",
+   "tallas": [
+    "M/L",
+    "XS/S"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-71%",
+   "visto": "2026-12-21",
+   "precio": "110 €",
+   "precioAntes": "375 €",
+   "precioEUR": 110.0,
+   "link": "https://www.otrium.es/product/bazybay-coat-noisetier",
+   "region": "eu",
+   "imgCut": "cut/otr-av-bazybay-coat.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/0aac9b7e-4dd7-4f45-89e8-37bd7a4da72b.jpeg"
+  },
+  {
+   "id": "otr-fc-herringbone-coat",
+   "marca": "French Connection",
+   "nombre": "Abrigo de espiga",
+   "nombreEn": "Herringbone coat",
+   "categoria": "abrigo",
+   "color": "negro y blanco",
+   "precios": {
+    "eu": {
+     "precio": "92,99 €",
+     "antes": "230 €",
+     "eur": 92.99,
+     "link": "https://www.otrium.es/product/herringbone-coat-w-black-white"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/10/198908042274_01K8J28Q921C9J0N7774S4FX68.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "French Connection Herringbone coat Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-60%",
+   "visto": "2026-12-21",
+   "precio": "92,99 €",
+   "precioAntes": "230 €",
+   "precioEUR": 92.99,
+   "link": "https://www.otrium.es/product/herringbone-coat-w-black-white",
+   "region": "eu",
+   "imgCut": "cut/otr-fc-herringbone-coat.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2025/10/198908042274_01K8J28Q921C9J0N7774S4FX68.jpg"
+  },
+  {
+   "id": "otr-fc-dasha-trench",
+   "marca": "French Connection",
+   "nombre": "Gabardina Dasha",
+   "nombreEn": "Dasha cotton twill trench coat",
+   "categoria": "abrigo",
+   "color": "camel",
+   "precios": {
+    "eu": {
+     "precio": "99,99 €",
+     "antes": "230 €",
+     "eur": 99.99,
+     "link": "https://www.otrium.es/product/dasha-cotton-twill-trench-coat-camel"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/65dd6f92-a885-4e53-b310-c4aa0d959658.jpeg",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "French Connection Dasha cotton twill trench coat Otrium",
+   "tallas": [
+    "6",
+    "8",
+    "10",
+    "18"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-57%",
+   "visto": "2026-12-21",
+   "precio": "99,99 €",
+   "precioAntes": "230 €",
+   "precioEUR": 99.99,
+   "link": "https://www.otrium.es/product/dasha-cotton-twill-trench-coat-camel",
+   "region": "eu"
+  },
+  {
+   "id": "otr-icode-grey-check-coat",
+   "marca": "ICODE",
+   "nombre": "Abrigo de cuadros",
+   "nombreEn": "Light grey check coat",
+   "categoria": "abrigo",
+   "color": "gris",
+   "precios": {
+    "eu": {
+     "precio": "69,99 €",
+     "antes": "250 €",
+     "eur": 69.99,
+     "link": "https://www.otrium.es/product/light-grey-check-coat"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/01/3606391038058_01JJR76FA5AZC1D5SB7D0QV7H4.jpg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "ICODE Light grey check coat Otrium",
+   "tallas": [
+    "34"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-72%",
+   "visto": "2026-12-21",
+   "precio": "69,99 €",
+   "precioAntes": "250 €",
+   "precioEUR": 69.99,
+   "link": "https://www.otrium.es/product/light-grey-check-coat",
+   "region": "eu"
+  },
+  {
+   "id": "otr-motivi-db-coat",
+   "marca": "Motivi",
+   "nombre": "Abrigo cruzado",
+   "nombreEn": "Double-breasted coat",
+   "categoria": "abrigo",
+   "color": "beige",
+   "precios": {
+    "eu": {
+     "precio": "78,99 €",
+     "antes": "295 €",
+     "eur": 78.99,
+     "link": "https://www.otrium.es/product/double-breasted-coat-with-collar-beige"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/12/8300739876740_01KBHQCVFJABBBZW8Z5KWPRK4F.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Motivi Double-breasted coat Otrium",
+   "tallas": [
+    "46"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-73%",
+   "visto": "2026-12-21",
+   "precio": "78,99 €",
+   "precioAntes": "295 €",
+   "precioEUR": 78.99,
+   "link": "https://www.otrium.es/product/double-breasted-coat-with-collar-beige",
+   "region": "eu",
+   "imgCut": "cut/otr-motivi-db-coat.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2025/12/8300739876740_01KBHQCVFJABBBZW8Z5KWPRK4F.jpg"
+  },
+  {
+   "id": "otr-tedbaker-kinmo-trench",
+   "marca": "Ted Baker",
+   "nombre": "Gabardina midi Kinmo",
+   "nombreEn": "Kinmo midi trench coat",
+   "categoria": "abrigo",
+   "color": "beige",
+   "precios": {
+    "eu": {
+     "precio": "153 €",
+     "antes": "399 €",
+     "eur": 153.0,
+     "link": "https://www.otrium.es/product/kinmo-midi-trench-coat-khaki"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/a1aa4dad-1011-4eaa-b758-a0cc2d5a4eb6.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Ted Baker Kinmo midi trench coat Otrium",
+   "tallas": [
+    "38"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-62%",
+   "visto": "2026-12-21",
+   "precio": "153 €",
+   "precioAntes": "399 €",
+   "precioEUR": 153.0,
+   "link": "https://www.otrium.es/product/kinmo-midi-trench-coat-khaki",
+   "region": "eu",
+   "imgCut": "cut/otr-tedbaker-kinmo-trench.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/a1aa4dad-1011-4eaa-b758-a0cc2d5a4eb6.jpeg"
+  },
+  {
+   "id": "otr-allsaints-aleida-blazer",
+   "marca": "AllSaints",
+   "nombre": "Blazer Aleida",
+   "nombreEn": "Aleida tri blazer",
+   "categoria": "chaqueta",
+   "color": "verde oliva",
+   "precios": {
+    "eu": {
+     "precio": "62,99 €",
+     "antes": "199 €",
+     "eur": 62.99,
+     "link": "https://www.otrium.es/product/aleida-tri-blazer-olive-green"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2024/04/5063320005914_01HWC3B2ST8S9MKFHD046YD114.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "AllSaints Aleida tri blazer Otrium",
+   "tallas": [
+    "2",
+    "4",
+    "10",
+    "12"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-68%",
+   "visto": "2026-12-21",
+   "precio": "62,99 €",
+   "precioAntes": "199 €",
+   "precioEUR": 62.99,
+   "link": "https://www.otrium.es/product/aleida-tri-blazer-olive-green",
+   "region": "eu",
+   "imgCut": "cut/otr-allsaints-aleida-blazer.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2024/04/5063320005914_01HWC3B2ST8S9MKFHD046YD114.jpg"
+  },
+  {
+   "id": "otr-im-nevim-pink",
+   "marca": "Isabel Marant",
+   "nombre": "Blazer cruzado Nevim",
+   "nombreEn": "Nevim jacket",
+   "categoria": "chaqueta",
+   "color": "rosa",
+   "precios": {
+    "eu": {
+     "precio": "154 €",
+     "antes": "990 €",
+     "eur": 154.0,
+     "link": "https://www.otrium.es/product/nevim-jacket-pink"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://cdn-images.farfetch-contents.com/19/47/78/70/19477870_43453870_1000.jpg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Isabel Marant Nevim jacket Otrium",
+   "tallas": [
+    "34",
+    "36"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "154 €",
+   "precioAntes": "990 €",
+   "precioEUR": 154.0,
+   "link": "https://www.otrium.es/product/nevim-jacket-pink",
+   "region": "eu",
+   "imgFuente": "https://www.farfetch.com/qa/shopping/women/isabel-marant-nevim-double-breasted-blazer-item-19477870.aspx",
+   "imgCut": "cut/otr-im-nevim-pink.webp",
+   "imgCutDe": "https://cdn-images.farfetch-contents.com/19/47/78/70/19477870_43453870_1000.jpg"
+  },
+  {
+   "id": "otr-josephine-donna-jade",
+   "marca": "Josephine & Co",
+   "nombre": "Blazer Donna",
+   "nombreEn": "Donna blazer",
+   "categoria": "chaqueta",
+   "color": "verde jade",
+   "precios": {
+    "eu": {
+     "precio": "37,99 €",
+     "antes": "229,90 €",
+     "eur": 37.99,
+     "link": "https://www.otrium.es/product/donna-blazer-jade"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/11/8719547316605_01K9S301H4Z4NSYCB5Y37RDBR1.jpg",
+   "foto": "modelo",
+   "estampado": false,
+   "q": "Josephine & Co Donna blazer Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "44"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-83%",
+   "visto": "2026-12-21",
+   "precio": "37,99 €",
+   "precioAntes": "229,90 €",
+   "precioEUR": 37.99,
+   "link": "https://www.otrium.es/product/donna-blazer-jade",
+   "region": "eu"
+  },
+  {
+   "id": "otr-lm-marceau-daisy",
+   "marca": "Louise Misha",
+   "nombre": "Chaqueta Marceau de flores",
+   "nombreEn": "Marceau daisy garden jacket",
+   "categoria": "chaqueta",
+   "color": "rosa estampado",
+   "precios": {
+    "eu": {
+     "precio": "60,99 €",
+     "antes": "245 €",
+     "eur": 60.99,
+     "link": "https://www.otrium.es/product/jacket-marceau-pink-daisy-garden"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/06/0a2e08c5-8a3b-4dc3-8537-014319282d6f.jpeg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Louise Misha Marceau daisy garden jacket Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "60,99 €",
+   "precioAntes": "245 €",
+   "precioEUR": 60.99,
+   "link": "https://www.otrium.es/product/jacket-marceau-pink-daisy-garden",
+   "region": "eu"
+  },
+  {
+   "id": "otr-apc-selma-sweater",
+   "marca": "A.P.C.",
+   "nombre": "Jersey Selma de punto",
+   "nombreEn": "Selma sweater",
+   "categoria": "top",
+   "color": "blanco roto",
+   "precios": {
+    "eu": {
+     "precio": "69,99 €",
+     "antes": "275 €",
+     "eur": 69.99,
+     "link": "https://www.otrium.es/product/sweater-selma-white"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/bf64b5e8-a006-4551-978d-6f8d23db2296.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "A.P.C. Selma sweater Otrium",
+   "tallas": [
+    "XS"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-75%",
+   "visto": "2026-12-21",
+   "precio": "69,99 €",
+   "precioAntes": "275 €",
+   "precioEUR": 69.99,
+   "link": "https://www.otrium.es/product/sweater-selma-white",
+   "region": "eu",
+   "imgCut": "cut/otr-apc-selma-sweater.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/bf64b5e8-a006-4551-978d-6f8d23db2296.jpeg"
+  },
+  {
+   "id": "otr-apc-noa-blouse",
+   "marca": "A.P.C.",
+   "nombre": "Blusa Noa estampada",
+   "nombreEn": "Noa blouse",
+   "categoria": "top",
+   "color": "azul marino estampado",
+   "precios": {
+    "eu": {
+     "precio": "66,99 €",
+     "antes": "260 €",
+     "eur": 66.99,
+     "link": "https://www.otrium.es/product/blouse-noa-navy"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/18233134-4d7e-46f6-b143-3c83f253fd28.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "A.P.C. Noa blouse Otrium",
+   "tallas": [
+    "38"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-74%",
+   "visto": "2026-12-21",
+   "precio": "66,99 €",
+   "precioAntes": "260 €",
+   "precioEUR": 66.99,
+   "link": "https://www.otrium.es/product/blouse-noa-navy",
+   "region": "eu",
+   "imgCut": "cut/otr-apc-noa-blouse.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/09/18233134-4d7e-46f6-b143-3c83f253fd28.jpeg"
+  },
+  {
+   "id": "otr-brooks-silk-knit-red",
+   "marca": "Brooks Brothers",
+   "nombre": "Jersey de seda de manga corta",
+   "nombreEn": "Silk blend knit top",
+   "categoria": "top",
+   "color": "rojo",
+   "precios": {
+    "eu": {
+     "precio": "51,99 €",
+     "antes": "150 €",
+     "eur": 51.99,
+     "link": "https://www.otrium.es/product/silk-blend-cardigan-red-2"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/05/390f7781-a3f0-4bdd-ae29-9069acb25237.jpeg",
+   "foto": "producto",
+   "estampado": false,
+   "q": "Brooks Brothers Silk blend knit top Otrium",
+   "tallas": [
+    "XL"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-65%",
+   "visto": "2026-12-21",
+   "precio": "51,99 €",
+   "precioAntes": "150 €",
+   "precioEUR": 51.99,
+   "link": "https://www.otrium.es/product/silk-blend-cardigan-red-2",
+   "region": "eu",
+   "imgCut": "cut/otr-brooks-silk-knit-red.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/05/390f7781-a3f0-4bdd-ae29-9069acb25237.jpeg"
+  },
+  {
+   "id": "otr-dkny-leopard-sweater",
+   "marca": "DKNY",
+   "nombre": "Jersey de leopardo y rayas",
+   "nombreEn": "Leopard crew neck sweater",
+   "categoria": "top",
+   "color": "marrón leopardo",
+   "precios": {
+    "eu": {
+     "precio": "55,99 €",
+     "antes": "139 €",
+     "eur": 55.99,
+     "link": "https://www.otrium.es/product/long-sleeve-crew-neck-sweater-travertn-combo"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/12/f59f3a42-e63f-4288-8cd3-d6076dc93c20.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "DKNY Leopard crew neck sweater Otrium",
+   "tallas": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-60%",
+   "visto": "2026-12-21",
+   "precio": "55,99 €",
+   "precioAntes": "139 €",
+   "precioEUR": 55.99,
+   "link": "https://www.otrium.es/product/long-sleeve-crew-neck-sweater-travertn-combo",
+   "region": "eu",
+   "imgCut": "cut/otr-dkny-leopard-sweater.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/12/f59f3a42-e63f-4288-8cd3-d6076dc93c20.jpeg"
+  },
+  {
+   "id": "otr-fchapot-lot-blouse",
+   "marca": "Fabienne Chapot",
+   "nombre": "Blusa Lot de flores",
+   "nombreEn": "Lot floral blouse",
+   "categoria": "top",
+   "color": "negro y lila",
+   "precios": {
+    "eu": {
+     "precio": "24,99 €",
+     "antes": "129,99 €",
+     "eur": 24.99,
+     "link": "https://www.otrium.es/product/lot-blouse-black-grape"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/03/8719561299816_01JNQFGRXKBX4EM29MZAKXRGJT.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Fabienne Chapot Lot floral blouse Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38",
+    "40"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-81%",
+   "visto": "2026-12-21",
+   "precio": "24,99 €",
+   "precioAntes": "129,99 €",
+   "precioEUR": 24.99,
+   "link": "https://www.otrium.es/product/lot-blouse-black-grape",
+   "region": "eu",
+   "imgCut": "cut/otr-fchapot-lot-blouse.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2025/03/8719561299816_01JNQFGRXKBX4EM29MZAKXRGJT.jpg"
+  },
+  {
+   "id": "otr-inwear-viksa-top",
+   "marca": "InWear",
+   "nombre": "Blusa Viksa estampada",
+   "nombreEn": "Viksa printed top",
+   "categoria": "top",
+   "color": "verde estampado",
+   "precios": {
+    "eu": {
+     "precio": "10,99 €",
+     "antes": "59,95 €",
+     "eur": 10.99,
+     "link": "https://www.otrium.es/product/viksaiw-top-beetle-green-springels"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2021/06/30106405_300793_100.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "InWear Viksa printed top Otrium",
+   "tallas": [
+    "32",
+    "34"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-82%",
+   "visto": "2026-12-21",
+   "precio": "10,99 €",
+   "precioAntes": "59,95 €",
+   "precioEUR": 10.99,
+   "link": "https://www.otrium.es/product/viksaiw-top-beetle-green-springels",
+   "region": "eu",
+   "imgCut": "cut/otr-inwear-viksa-top.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2021/06/30106405_300793_100.jpg"
+  },
+  {
+   "id": "otr-im-lidiane-blouse",
+   "marca": "Isabel Marant",
+   "nombre": "Blusa Lidiane estampada",
+   "nombreEn": "Lidiane printed blouse",
+   "categoria": "top",
+   "color": "azul estampado",
+   "precios": {
+    "eu": {
+     "precio": "107 €",
+     "antes": "690 €",
+     "eur": 107.0,
+     "link": "https://www.otrium.es/product/lidiane-blouse-blue"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/03/e05e5c68-0eaf-4271-b088-b2f13d2d3d24.jpeg",
+   "foto": "modelo",
+   "estampado": true,
+   "q": "Isabel Marant Lidiane printed blouse Otrium",
+   "tallas": [
+    "34",
+    "36"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "107 €",
+   "precioAntes": "690 €",
+   "precioEUR": 107.0,
+   "link": "https://www.otrium.es/product/lidiane-blouse-blue",
+   "region": "eu"
+  },
+  {
+   "id": "otr-stenstroms-sofie-shirt",
+   "marca": "Stenströms",
+   "nombre": "Camisa Sofie estampada",
+   "nombreEn": "Sofie printed shirt",
+   "categoria": "top",
+   "color": "azul estampado",
+   "precios": {
+    "eu": {
+     "precio": "34,99 €",
+     "antes": "199 €",
+     "eur": 34.99,
+     "link": "https://www.otrium.es/product/sofie-shirt-blue-pattern"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2025/09/0c3c01ea-f716-4149-8c6e-0c031bed4f4d.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Stenströms Sofie printed shirt Otrium",
+   "tallas": [
+    "34",
+    "36",
+    "38"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-82%",
+   "visto": "2026-12-21",
+   "precio": "34,99 €",
+   "precioAntes": "199 €",
+   "precioEUR": 34.99,
+   "link": "https://www.otrium.es/product/sofie-shirt-blue-pattern",
+   "region": "eu",
+   "imgCut": "cut/otr-stenstroms-sofie-shirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2025/09/0c3c01ea-f716-4149-8c6e-0c031bed4f4d.jpg"
+  },
+  {
+   "id": "otr-tedbaker-puff-floral",
+   "marca": "Ted Baker",
+   "nombre": "Blusa de flores con manga abullonada",
+   "nombreEn": "Printed puff sleeve top",
+   "categoria": "top",
+   "color": "negro de flores",
+   "precios": {
+    "eu": {
+     "precio": "53,99 €",
+     "antes": "179 €",
+     "eur": 53.99,
+     "link": "https://www.otrium.es/product/printed-puff-sleeve-top-black"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/a5e77fce-5b4c-476f-83c3-4b3123a9cba6.jpeg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "Ted Baker Printed puff sleeve top Otrium",
+   "tallas": [
+    "36",
+    "38",
+    "40",
+    "42"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-70%",
+   "visto": "2026-12-21",
+   "precio": "53,99 €",
+   "precioAntes": "179 €",
+   "precioEUR": 53.99,
+   "link": "https://www.otrium.es/product/printed-puff-sleeve-top-black",
+   "region": "eu",
+   "imgCut": "cut/otr-tedbaker-puff-floral.webp",
+   "imgCutDe": "https://lookbook.otrium.com/product-visuals/uploads/2026/10/a5e77fce-5b4c-476f-83c3-4b3123a9cba6.jpeg"
+  },
+  {
+   "id": "otr-kooples-python-shirt",
+   "marca": "The Kooples",
+   "nombre": "Camisa de serpiente",
+   "nombreEn": "Python print shirt",
+   "categoria": "top",
+   "color": "beige serpiente",
+   "precios": {
+    "eu": {
+     "precio": "37,99 €",
+     "antes": "245 €",
+     "eur": 37.99,
+     "link": "https://www.otrium.es/product/long-sleeve-shirt-beige-3"
+    }
+   },
+   "tienda": "Otrium",
+   "boutique": true,
+   "linkVerificado": true,
+   "img": "https://lookbook.otrium.com/wp-content/uploads/2025/09/13615872176165_01K4F2RG8VS5AKZS5DVXDG69EP.jpg",
+   "foto": "producto",
+   "estampado": true,
+   "q": "The Kooples Python print shirt Otrium",
+   "tallas": [
+    "34"
+   ],
+   "alta": "2026-12-21",
+   "descuento": "-84%",
+   "visto": "2026-12-21",
+   "precio": "37,99 €",
+   "precioAntes": "245 €",
+   "precioEUR": 37.99,
+   "link": "https://www.otrium.es/product/long-sleeve-shirt-beige-3",
+   "region": "eu",
+   "imgCut": "cut/otr-kooples-python-shirt.webp",
+   "imgCutDe": "https://lookbook.otrium.com/wp-content/uploads/2025/09/13615872176165_01K4F2RG8VS5AKZS5DVXDG69EP.jpg"
   }
  ]
 }
